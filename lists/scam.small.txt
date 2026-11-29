@@ -1,12 +1,11 @@
 ! Title: Blocklist Hub - scam.small
 ! Description: Scam, fraud, spam, fake shops [small]
-! Last modified: 2026-11-28 10:47 UTC
-! Entries: 62
+! Last modified: 2026-11-29 10:52 UTC
+! Entries: 66
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||602a84.myshopify.com^
 ||638f474304a2b.site123.me^
-||746fr229.com^
 ||aliceblue-alligator-117543.hostingersite.com^
 ||allinstockgmbh.company.site^
 ||awsea.eu.cc^
@@ -14,9 +13,9 @@
 ||brenholz-karl.de^
 ||cfd.eliteai-t.com^
 ||charj7.myshopify.com^
-||chimballsas.com^
 ||eco-pellet.company.site^
 ||elektro-outlet24.myshopify.com^
+||epicooler.checkoutera.com^
 ||erix9.myshopify.com^
 ||fr-totalenergiesinvest.com^
 ||fr.fundiza.com^
@@ -42,14 +41,19 @@
 ||pellet-ecos.company.site^
 ||playstation-boome.myshopify.com^
 ||pp-handels-gmbh.myshopify.com^
+||qanwysld.shop^
 ||reifendienst-notdienst.jimdosite.com^
+||smartwaerme.com^
 ||sparfuchs-vergleich.base44.app^
 ||spontaneous-bubblegum-6d5740.netlify.app^
 ||sunsoilshop.myshopify.com^
 ||tandexo.com^
 ||temp-dxvrqxhirzbigzysagqp.webadorsite.com^
 ||the-garden-pavilions-of-sobranie-russian.eshop.t-online.de^
+||vip-vision.za.com^
+||web13741.cweb05.gamingcontrol.de^
 ||webtrader.quantiumax.net^
+||weleda.sa.com^
 ||wilhelm-daume-gmbh.myshopify.com^
 ||www.5fdb2331d9d15.site123.me^
 ||www.bnp-coin.com^

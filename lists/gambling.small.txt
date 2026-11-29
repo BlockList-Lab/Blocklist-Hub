@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-11-26 11:23 UTC
-! Entries: 4333
+! Last modified: 2026-11-29 10:52 UTC
+! Entries: 4326
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||007win.com^
@@ -64,6 +64,7 @@
 ||123bong.vg^
 ||123win.pro^
 ||12b99.com^
+||12bet.com^
 ||12betvnd.com^
 ||12fifa2018.com^
 ||1337bid.com^
@@ -128,6 +129,7 @@
 ||33betc.com^
 ||33betx.com^
 ||33win.to^
+||33win9.com^
 ||33winz.com^
 ||3549900.com^
 ||368bet.com^
@@ -166,6 +168,7 @@
 ||555win.mobi^
 ||5566688.com^
 ||5566688.net^
+||58win.com^
 ||58win.cool^
 ||5g.moneyyellow.com^
 ||608822.com^
@@ -311,6 +314,7 @@
 ||8k88.plus^
 ||8kbet.com^
 ||8live.club^
+||8live.com^
 ||8live.fun^
 ||8live.mobi^
 ||8live.net^
@@ -383,12 +387,11 @@
 ||actionbets.com^
 ||actiononsports.com^
 ||acttab.com.au^
-||ad.8live.com^
 ||ad.app8.top^
 ||adqc.net^
-||ads.8live.com^
 ||ae2888.com^
 ||ae58888.com^
+||ae888.com^
 ||ae888.men^
 ||ae888.run^
 ||ae88827.com^
@@ -434,9 +437,7 @@
 ||aoays.xyz^
 ||api.33beta.com^
 ||api.9bet.build^
-||api.ae888.com^
 ||api.mu9.com^
-||api.oppa888.com^
 ||api.red88.com^
 ||api.shbet3.com^
 ||api.shbetvv.com^
@@ -463,6 +464,7 @@
 ||b29.pub^
 ||b369.com^
 ||b52.cc^
+||b52.club^
 ||b52.game^
 ||b52.me^
 ||b52.mobi^
@@ -1212,6 +1214,7 @@
 ||dimeline.eu^
 ||dinobingo.com^
 ||divabingo.com^
+||dk802.com^
 ||dkbet8casino.com^
 ||dlb.lk^
 ||dobet.com^
@@ -1297,7 +1300,6 @@
 ||emeraldbet.com^
 ||empire.casino^
 ||en.expekt.com^
-||en.oppa888.com^
 ||en.topsport.lt^
 ||energybet.com^
 ||enterbet.com^
@@ -1705,7 +1707,6 @@
 ||herobet.com.br^
 ||heypoker.com^
 ||heyspin.com^
-||hi.oppa888.com^
 ||hi88.chat^
 ||hi88.de^
 ||hi88.gd^
@@ -1770,8 +1771,6 @@
 ||hunkybingo.com^
 ||hypedrop.com^
 ||hypercasino.com^
-||i.b52.club^
-||i.rik.vip^
 ||i9-bet.com^
 ||i9.bet^
 ||i9.hethongxacthuc.com^
@@ -1894,7 +1893,6 @@
 ||ibet789.com^
 ||ibet889.com^
 ||ibetcasino.com^
-||id.oppa888.com^
 ||iforbet.cz^
 ||iforbet.pl^
 ||ifortuna.cz^
@@ -2389,7 +2387,6 @@
 ||m.klik4d.com^
 ||m.mig8vn.com^
 ||m.nova88.com^
-||m.oppa888.com^
 ||m.red88.com^
 ||m.viva88.com^
 ||m.vn88vui.live^
@@ -2566,12 +2563,12 @@
 ||mrringo.com^
 ||mrslot.com^
 ||mrwin.com^
-||ms.oppa888.com^
 ||ms3388.com^
 ||ms88asia.com^
 ||ms88ca.com^
 ||msl.ua^
 ||mu88.black^
+||mu88.com^
 ||mu88.mu^
 ||mu88ads.com^
 ||mu88daily.com^
@@ -2784,6 +2781,7 @@
 ||opap.gr^
 ||opcrates.com^
 ||open88.com^
+||oppa888.com^
 ||oppa88888888.com^
 ||oppo96.com^
 ||optibet.com^
@@ -2955,6 +2953,7 @@
 ||rik.club^
 ||rik.fun^
 ||rik.top^
+||rik.vip^
 ||rik6.com^
 ||rik88.life^
 ||rikbet.red^
@@ -3115,7 +3114,6 @@
 ||slotv.com^
 ||sloty.com^
 ||smarkets.com^
-||smart.8live.com^
 ||smashsportsbetting.com^
 ||snabbare.com^
 ||so79.com^
@@ -3136,6 +3134,7 @@
 ||sodo109.com^
 ||sodo14.com^
 ||sodo66.app^
+||sodo66.com^
 ||sodo66.game^
 ||sodo66.tours^
 ||sodo678.com^
@@ -3208,7 +3207,6 @@
 ||stakes.com^
 ||stanjames.com^
 ||starlottosport.com^
-||static2.8live.com^
 ||statusbet.com^
 ||stby.com^
 ||stoloto.ru^
@@ -3642,7 +3640,6 @@
 ||vg99.com^
 ||vgame365.com^
 ||vh79.com^
-||vi.oppa888.com^
 ||vi68.org^
 ||vibet.com^
 ||vic.boutique^
@@ -3977,7 +3974,6 @@
 ||www.11zalo.com^
 ||www.123b.com^
 ||www.123b.org^
-||www.12bet.com^
 ||www.12bet.uk^
 ||www.157win.com^
 ||www.168kbet.com^
@@ -3989,7 +3985,6 @@
 ||www.331725.com^
 ||www.338kbet.com^
 ||www.33beta.com^
-||www.33win9.com^
 ||www.3547711.com^
 ||www.3650011.com^
 ||www.3650022.com^
@@ -4008,7 +4003,6 @@
 ||www.acewin999.top^
 ||www.admiralspot.com^
 ||www.ae788.bet^
-||www.ae888.com^
 ||www.ae88840.com^
 ||www.ae9888.com^
 ||www.ae988bet.com^
@@ -4130,7 +4124,6 @@
 ||www.nowbetvn.com^
 ||www.oddsshark.com^
 ||www.offtrackbetting.com^
-||www.oppa888.com^
 ||www.optibet.lt^
 ||www.oxbet.com^
 ||www.paldocrown94.xyz^
@@ -4199,7 +4192,6 @@
 ||www.wagerweb.eu^
 ||www.winner.co.uk^
 ||www.ww88club.com^
-||www.xoso5678.com^
 ||www.xoso6.com^
 ||www.z17phwin.cc^
 ||www.zzzhhhhwoog488.cyou^
@@ -4250,6 +4242,7 @@
 ||xoso12345.com^
 ||xoso345.com^
 ||xoso55.com^
+||xoso5678.com^
 ||xoso66.info^
 ||xoso66.io^
 ||xoso66.life^

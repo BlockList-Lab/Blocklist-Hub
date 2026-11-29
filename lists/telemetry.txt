@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - telemetry
 ! Description: Smart TV, Android, Windows telemetry
-! Last modified: 2026-11-26 11:23 UTC
-! Entries: 753
+! Last modified: 2026-11-29 10:52 UTC
+! Entries: 761
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0077777700140002.myhomescreen.tv^
@@ -28,6 +28,7 @@
 ||ads1.msads.net^
 ||adservice.google.de^
 ||advertising.com^
+||ae.nextlgsdp.com^
 ||af.nextlgsdp.com^
 ||ag.nextlgsdp.com^
 ||ai.nextlgsdp.com^
@@ -50,6 +51,7 @@
 ||api.euro.hismarttv.com^
 ||api.us.hismarttv.com^
 ||app.adjust.com^
+||app.hbbtv.hse24.com^
 ||appspot-preview.l.google.com^
 ||aq.nextlgsdp.com^
 ||ar.nextlgsdp.com^
@@ -60,6 +62,7 @@
 ||au.nextlgsdp.com^
 ||austin.logs.roku.com^
 ||aw.nextlgsdp.com^
+||az.nextlgsdp.com^
 ||az43064.vo.msecnd.net^
 ||azwancan.trafficmanager.net^
 ||b.ads1.msn.com^
@@ -263,6 +266,7 @@
 ||config.ioam.de^
 ||connect.tapjoy.com^
 ||control-zoo-dai-default.tvinteractive.tv^
+||control.tvinteractive.tv^
 ||cooper.logs.roku.com^
 ||coordinator-production-28516768.us-east-1.elb.amazonaws.com^
 ||corp.sts.microsoft.com^
@@ -353,6 +357,7 @@
 ||graph.accountkit.com^
 ||graph.instagram.com^
 ||gs.nextlgsdp.com^
+||gt.nextlgsdp.com^
 ||gu.nextlgsdp.com^
 ||gw.nextlgsdp.com^
 ||gy.nextlgsdp.com^
@@ -448,6 +453,7 @@
 ||hm.nextlgsdp.com^
 ||hn.nextlgsdp.com^
 ||hr.nextlgsdp.com^
+||hse-ctv.com^
 ||hse24.tvtelemetrie.de^
 ||ht.nextlgsdp.com^
 ||hu.nextlgsdp.com^
@@ -507,6 +513,7 @@
 ||ls.nextlgsdp.com^
 ||lt.nextlgsdp.com^
 ||lu.nextlgsdp.com^
+||lv.nextlgsdp.com^
 ||ly.nextlgsdp.com^
 ||m.adnxs.com^
 ||m.quantcount.com^
@@ -523,6 +530,7 @@
 ||mhc-sec-us.myhomescreen.tv^
 ||midland.logs.roku.com^
 ||mitv.tracking.intl.miui.com^
+||mk.nextlgsdp.com^
 ||ml.nextlgsdp.com^
 ||mm.nextlgsdp.com^
 ||mn.nextlgsdp.com^

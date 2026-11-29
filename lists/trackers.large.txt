@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-11-28 10:47 UTC
-! Entries: 103505
+! Last modified: 2026-11-29 10:52 UTC
+! Entries: 103478
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -3631,6 +3631,7 @@
 ||a8cv.lear-caree.com^
 ||a8cv.mansiontech.com^
 ||a8cv.marumochiya.net^
+||a8cv.mashumaro-bra.com^
 ||a8cv.mi-vision.co.jp^
 ||a8cv.minnano-eikaiwa.com^
 ||a8cv.mokumokumarket.com^
@@ -4814,7 +4815,6 @@
 ||app.powerwatch.io^
 ||app.priceoff.com.br^
 ||app.primeconcept.co.uk^
-||app.primexbt.com^
 ||app.pro-vision.com^
 ||app.producttube.com^
 ||app.progressive.com^
@@ -5136,7 +5136,6 @@
 ||assets.harlandclarke.com^
 ||assets.lbc.io^
 ||assets.mikeroulston.com^
-||assets.modeathletics.com^
 ||assets.modehypertext.com^
 ||assets.nappycare.co.za^
 ||assets.signup.ifxpayments.com^
@@ -5184,6 +5183,7 @@
 ||athlete.uninterrupted.com^
 ||aticti.actonservice.com^
 ||atis.mapturtle.com^
+||atiteasexam.quantresear.ch^
 ||atlantablackstar.black.news^
 ||atlanticbaymortgageg.tt.omtrdc.net^
 ||atlantichealth.tt.omtrdc.net^
@@ -5290,6 +5290,7 @@
 ||aventools.actonservice.com^
 ||avenue-inc.actonservice.com^
 ||avertium.actonservice.com^
+||aveva.tt.omtrdc.net^
 ||avexcas01.tt.omtrdc.net^
 ||avg.com.ssl.d1.sc.tt.omtrdc.net^
 ||avg.tt.omtrdc.net^
@@ -5326,6 +5327,7 @@
 ||awmonitor.com^
 ||awseatlas135.tt.omtrdc.net^
 ||awsevents.tt.omtrdc.net^
+||awsexam.quantresear.ch^
 ||awwal.joinrunit.com^
 ||ax.cryptohome.me^
 ||ax.fiffly.com^
@@ -6127,7 +6129,6 @@
 ||bbk-moodle-sandbox-4-3.tt-qe2.omtrdc.net^
 ||bbkayak.eus.ssl.sc.tt.omtrdc.net^
 ||bbkb2.hub.tt.omtrdc.net^
-||bbs.insightenterprises.tt.omtrdc.net^
 ||bbs.jro.tt.omtrdc.net^
 ||bbs.mboxedge38-02.tt.omtrdc.net^
 ||bbs.mboxedge38-alb.tt.omtrdc.net^
@@ -6776,7 +6777,6 @@
 ||bit.beformance.com^
 ||bitdefender.tt.omtrdc.net^
 ||biworldwide.actonservice.com^
-||biz-app.us.aveva.tt.omtrdc.net^
 ||biz-app.us.schwanshomeservice.tt.omtrdc.net^
 ||biz-evt.tales.tt.omtrdc.net^
 ||biz-manage.tt.omtrdc.net^
@@ -7847,6 +7847,7 @@
 ||branch-tradie.hipages.com.au^
 ||branch-uutisvahti.yle.fi^
 ||branch-ylefi.yle.fi^
+||branch.365soup.bibsolution.net^
 ||branch.agmt.it^
 ||branch.appryse.com^
 ||branch.att.llabs.io^
@@ -8907,7 +8908,6 @@
 ||businessdigital.tt.omtrdc.net^
 ||businessgrouphealth.actonservice.com^
 ||businessharrow.tt.omtrdc.net^
-||businesshelp.aveva.tt.omtrdc.net^
 ||businessmedia.americanexpress.com^
 ||businessmedio.tt.omtrdc.net^
 ||businessonline.tt.omtrdc.net^
@@ -9962,6 +9962,7 @@
 ||cancerdiscovery.eresources.tt.omtrdc.net^
 ||cancertreatmentcente.tt.omtrdc.net^
 ||cand.tt.omtrdc.net^
+||canda.spectrumenterprise.tt.omtrdc.net^
 ||candb.tt.omtrdc.net^
 ||canderson2.vanaert.tt.omtrdc.net^
 ||candida.tt.omtrdc.net^
@@ -10612,7 +10613,6 @@
 ||cbsnews.hb-api.tt.omtrdc.net^
 ||cbspaywall.hb-api.tt.omtrdc.net^
 ||cbsqa.tt.omtrdc.net^
-||cbsrvc-us-p.iirexhibitionslimite.tt.omtrdc.net^
 ||cbssports.com.sc.tt.omtrdc.net^
 ||cbswildcard.tt.omtrdc.net^
 ||cbt-4.ddns.tt.omtrdc.net^
@@ -11562,7 +11562,6 @@
 ||centuryalismedia3.tt.omtrdc.net^
 ||centurylink.com.ssl.sc.tt.omtrdc.net^
 ||centurylink.hb-api.tt.omtrdc.net^
-||centurylink.nwfbr.tt.omtrdc.net^
 ||centurylink.sc.tt.omtrdc.net^
 ||centurylink.tt.omtrdc.net^
 ||centvpn80test.tt.omtrdc.net^
@@ -11585,7 +11584,6 @@
 ||cerberus-api.cmhqa.k8s.tt.omtrdc.net^
 ||cerberus.phys.tt.omtrdc.net^
 ||cerberus.tt.omtrdc.net^
-||cercalavoro.insightenterprises.tt.omtrdc.net^
 ||cercameccanico.tt.omtrdc.net^
 ||cercontepietrobiuro.tt.omtrdc.net^
 ||cerebellum-api.tt.omtrdc.net^
@@ -11708,6 +11706,7 @@
 ||cfa.mystreetscape.com^
 ||cfa.streetscape.com^
 ||cfaa1480ce3ec2aef1f3bf753c236298.administracion2.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
+||cfaexam.quantresear.ch^
 ||cfainstitutemboxedge37-02.tt.omtrdc.net^
 ||cfamstress.idev.tt.omtrdc.net^
 ||cfapdev06.psb.tt.omtrdc.net^
@@ -12560,6 +12559,7 @@
 ||ci-cbanet.tt.omtrdc.net^
 ||ci-cdn-origin-aws.tt.omtrdc.net^
 ||ci-csr31.net.home24.de^
+||ci-ios-sq-mobile.spectrumenterprise.tt.omtrdc.net^
 ||ci-jp.int.tt.omtrdc.net^
 ||ci-mboxedge22.tt.omtrdc.net^
 ||ci-mboxedge30.tt.omtrdc.net^
@@ -12779,6 +12779,7 @@
 ||citizen-02.tt.omtrdc.net^
 ||citizensbank.tt.omtrdc.net^
 ||citizensclimate.actonservice.com^
+||citizenship.quantresear.ch^
 ||citrix.login.fr.tt.omtrdc.net^
 ||citrix.nxtdev.tt.omtrdc.net^
 ||citrix15.tt.omtrdc.net^
@@ -12882,7 +12883,6 @@
 ||cjmsolutionsllcsonicminerva.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||cjmsolutionsllcsoniwebhost.tt-stage-ci1.omtrdc.net^
 ||cjp3qzu4rx8dltyw.tt.omtrdc.net^
-||cjrose.aveva.tt.omtrdc.net^
 ||cjsad.ae.tt.omtrdc.net^
 ||cjthdhttrhvv0ao392r0.tt-stage1.omtrdc.net^
 ||cjvznggxu5qw30g.tt.omtrdc.net^
@@ -13276,7 +13276,6 @@
 ||clincierge-butler.hwmail.tt.omtrdc.net^
 ||clindg.tt.omtrdc.net^
 ||cling721.tt.omtrdc.net^
-||clingest.aveva.tt.omtrdc.net^
 ||clingestgrpc.aaas.tt.omtrdc.net^
 ||clinic-api.accountchef-api-backup-s3-cache-production.tt.omtrdc.net^
 ||clinic-app-dev.tt-stage-ci1.omtrdc.net^
@@ -13293,7 +13292,6 @@
 ||clkcv.biglobehikari-kaisen.com^
 ||clockworks-api.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||cloclo26.tt.omtrdc.net^
-||clogin.aveva.tt.omtrdc.net^
 ||clone18.tt.omtrdc.net^
 ||clone7.tt.omtrdc.net^
 ||clonecoin-qt.tt.omtrdc.net^
@@ -14230,7 +14228,6 @@
 ||collect-dev.rto.tt.omtrdc.net^
 ||collect-master.tt.omtrdc.net^
 ||collect-paid-3.new.tt.omtrdc.net^
-||collect.aveva.tt.omtrdc.net^
 ||collect.ezidox.com^
 ||collect.foodango.pl^
 ||collect.jakubnowak.eu^
@@ -16024,6 +16021,7 @@
 ||csb.ops.fb.tt.omtrdc.net^
 ||csbgsp-dev.tt.omtrdc.net^
 ||csbi.tt.omtrdc.net^
+||cscsexam.quantresear.ch^
 ||cse-z59i2kerisere80dvkv-premiertytcosvpnfile-cse-v3.tt.omtrdc.net^
 ||cse.cast.tt.omtrdc.net^
 ||cse1.learn.tt.omtrdc.net^
@@ -17307,7 +17305,6 @@
 ||datt-sms.tt-qe2.omtrdc.net^
 ||datt.hb-api.tt.omtrdc.net^
 ||datum.incyt.xyz^
-||daudience.nwfbr.tt.omtrdc.net^
 ||daufne.tt.omtrdc.net^
 ||daum.tt.omtrdc.net^
 ||daunalodge.tt.omtrdc.net^
@@ -17836,7 +17833,6 @@
 ||demo6bucket.tt.omtrdc.net^
 ||demo6cms.tt.omtrdc.net^
 ||demo6gh.tt.omtrdc.net^
-||demo8.insightenterprises.tt.omtrdc.net^
 ||demoa.americanairlines.tt.omtrdc.net^
 ||demoaapi.tt.omtrdc.net^
 ||demoadobeintmuditrastogi.tt.omtrdc.net^
@@ -18499,7 +18495,6 @@
 ||development.dot.tt.omtrdc.net^
 ||development.mboxedge34-02.tt.omtrdc.net^
 ||development.me.thequad.com^
-||developpement-durable.aveva.tt.omtrdc.net^
 ||develsteffen.tt.omtrdc.net^
 ||devempleadosdev.tt.omtrdc.net^
 ||devems-qa.nccap.tt.omtrdc.net^
@@ -20703,7 +20698,6 @@
 ||dl-test.myathath.com^
 ||dl-test.rivafashion.com^
 ||dl-vip.tt.omtrdc.net^
-||dl.4buy.net^
 ||dl.6thstreet.com^
 ||dl.activityconnection.com^
 ||dl.amazonmusic.com^
@@ -20969,6 +20963,7 @@
 ||dnsfilter.tt.omtrdc.net^
 ||dnsminds.tt.omtrdc.net^
 ||dnsv-vy-000.tt.omtrdc.net^
+||dnx.spectrumenterprise.tt.omtrdc.net^
 ||do-15.tt.omtrdc.net^
 ||do-centertel.tt.omtrdc.net^
 ||do.exaai.chat^
@@ -21555,7 +21550,6 @@
 ||dpmebabysquirt.asiansluts.tt.omtrdc.net^
 ||dpmebabytrannystmilf.tt.omtrdc.net^
 ||dpmrc-data2.civ.tt.omtrdc.net^
-||dpnrtpnr.insightenterprises.tt.omtrdc.net^
 ||dpo-api.yourpix.tt.omtrdc.net^
 ||dpo.metropcs.tt.omtrdc.net^
 ||dpod.accountcatalogue.tt.omtrdc.net^
@@ -23302,6 +23296,7 @@
 ||e.onefiler.co.uk^
 ||e.onequest.in^
 ||e.oniri.io^
+||e.openathlete.org^
 ||e.openforest.co^
 ||e.openfundraise.org^
 ||e.openprofit.dev^
@@ -23979,7 +23974,6 @@
 ||e2e-test-rdov.accountaccess-internal-devaltproduction.tt-stage-ci1.omtrdc.net^
 ||e2e.ycphoto.ca^
 ||e2e0f5460361c4847d6d019f6fb7c3ff.accountapilegacy-databasevpn.tt-stage3.omtrdc.net^
-||e2e1.aveva.tt.omtrdc.net^
 ||e2e2.marriottinternationa.tt.omtrdc.net^
 ||e2e2e17f1206b887d9d967b685c9dbe1.accountariemonn.tt-qe-ci1.omtrdc.net^
 ||e2ebe490416c5e80ec6ada27a5f39f21.accountbac2.tt-stage-ci1.omtrdc.net^
@@ -24361,7 +24355,6 @@
 ||easyp.tt.omtrdc.net^
 ||easypasshideip.abcnews.tt.omtrdc.net^
 ||easypasshideip.americanairlines.tt.omtrdc.net^
-||easyphphideip.nwfbr.tt.omtrdc.net^
 ||easyprojects.insights.tt.omtrdc.net^
 ||easyredirectorhideip.bbraunmelsungenag.tt.omtrdc.net^
 ||easyride.tt.omtrdc.net^
@@ -25146,7 +25139,6 @@
 ||edge.wowcart.helixo.co^
 ||edge.yourfrontdoor.co^
 ||edge1-staging.verizontelecom.tt.omtrdc.net^
-||edge1-test.aveva.tt.omtrdc.net^
 ||edge127.tt-stage-ci1.omtrdc.net^
 ||edge13-b.tt.omtrdc.net^
 ||edge145.tt.omtrdc.net^
@@ -25439,7 +25431,6 @@
 ||egr2-2-seb.sc.tt.omtrdc.net^
 ||egr217-pda.tt-qe-ci1.omtrdc.net^
 ||egr3-3-grc.tt.omtrdc.net^
-||egr3.insightenterprises.tt.omtrdc.net^
 ||egr4-4-pdc.ahl.tt.omtrdc.net^
 ||egr4-4-pdd.virginmedia.tt.omtrdc.net^
 ||egr4-4-seb.tt.omtrdc.net^
@@ -25495,7 +25486,6 @@
 ||ehu87.dev.network-auth.tt.omtrdc.net^
 ||ehz.tt.omtrdc.net^
 ||ei-api.tt-stage1.omtrdc.net^
-||ei-stage-a.aveva.tt.omtrdc.net^
 ||ei-stage-a.farrowandballlimited.tt.omtrdc.net^
 ||ei-webmail.tt.omtrdc.net^
 ||ei.mycontent.academy^
@@ -26735,6 +26725,7 @@
 ||emsdcentral.tt.omtrdc.net^
 ||emsdr0.tt.omtrdc.net^
 ||emse1-opsinsights.tt-qe2.omtrdc.net^
+||emsexam.quantresear.ch^
 ||emsmobile.tt-stage3.omtrdc.net^
 ||emsmta2.adminlb.accountfcanr.tt.omtrdc.net^
 ||emsops-bb.adminhosting.accountart-of-falco.tt-qe-ci1.omtrdc.net^
@@ -29234,7 +29225,6 @@
 ||extmet-1.tt.omtrdc.net^
 ||extmg02.tt.omtrdc.net^
 ||extmtb.tt.omtrdc.net^
-||extnp.aveva.tt.omtrdc.net^
 ||extol.actonservice.com^
 ||extra-be.forum.forum.forum.tt.omtrdc.net^
 ||extra-de.extra-de-de.forum.forum.tt.omtrdc.net^
@@ -29834,7 +29824,6 @@
 ||f9bde3d274b138768658065f0ceebb78.admins1.accountfcanr.tt.omtrdc.net^
 ||f9dbb4d2e451145968b89d15331639f9.adminhosting.accountfcanr.tt.omtrdc.net^
 ||f9e17609c02a6220b7d195d46506919b.adminfo-vs.accountart-of-falco.tt-qe-ci1.omtrdc.net^
-||f9k.insightenterprises.tt.omtrdc.net^
 ||f9sbmadgmi44c.accountchef-api-backup-s3-cache-production.tt.omtrdc.net^
 ||f9ynb7hn.tt.omtrdc.net^
 ||fa-11.tt.omtrdc.net^
@@ -31127,7 +31116,6 @@
 ||finpoa.tt-qe2.omtrdc.net^
 ||finselect4.tt.omtrdc.net^
 ||finsys-action.tt.omtrdc.net^
-||finsys.nwfbr.tt.omtrdc.net^
 ||fintech-7-8.tt.omtrdc.net^
 ||fintech16-0.tt.omtrdc.net^
 ||fints.jcb.tt.omtrdc.net^
@@ -31282,7 +31270,6 @@
 ||firsttechfederalsoar.tt.omtrdc.net^
 ||firstthink.tt.omtrdc.net^
 ||firsttimemvvmtestapp.tt.omtrdc.net^
-||firsttimers.nwfbr.tt.omtrdc.net^
 ||firstyle-web-staging.tt-qe5.omtrdc.net^
 ||firstyle.tt.omtrdc.net^
 ||firtreeportal-hcportal.tt.omtrdc.net^
@@ -32526,7 +32513,6 @@
 ||freezered-1boys.tt.omtrdc.net^
 ||freezered.tt.omtrdc.net^
 ||frei-storybook-master.accountdatastatusorigin.tt.omtrdc.net^
-||freight-rpa-web-staging.nwfbr.tt.omtrdc.net^
 ||freight-support.maserati.tt.omtrdc.net^
 ||freight1.webemail2.tt.omtrdc.net^
 ||freightfarm3butor.tt.omtrdc.net^
@@ -33538,7 +33524,6 @@
 ||g17h03.accountchef-api-backup-s3-cache-production.tt.omtrdc.net^
 ||g186.ip1.tt.omtrdc.net^
 ||g1imoveis.tt.omtrdc.net^
-||g1pas1.nwfbr.tt.omtrdc.net^
 ||g1pas3.bamboohr.tt.omtrdc.net^
 ||g1sicz122gar3dcr.tt.omtrdc.net^
 ||g1t4682.austin.tt.omtrdc.net^
@@ -34092,7 +34077,6 @@
 ||gateway-doc.50below.tt.omtrdc.net^
 ||gateway-emea.tt.omtrdc.net^
 ||gateway-eu-ica.lab.tt.omtrdc.net^
-||gateway-eu.nwfbr.tt.omtrdc.net^
 ||gateway-eu.tataunistore.tt.omtrdc.net^
 ||gateway-firestonebp.tt.omtrdc.net^
 ||gateway-gateway-unstable-stable.fallguys-dev.tt.omtrdc.net^
@@ -34476,6 +34460,7 @@
 ||ge-micrel.ge.tt.omtrdc.net^
 ||ge-migrate-nego-bills.accountdatastatusorigin.tt.omtrdc.net^
 ||gea-exchange-03.net.jumia.ug^
+||gea.spectrumenterprise.tt.omtrdc.net^
 ||gea.tt.omtrdc.net^
 ||geacproof.tt.omtrdc.net^
 ||geaerospace.tt-qe2.omtrdc.net^
@@ -34498,7 +34483,6 @@
 ||gebouwenpas.data.tt.omtrdc.net^
 ||gebr-wroclaw.tt.omtrdc.net^
 ||gebrauchtwagen.allstate.tt.omtrdc.net^
-||gebrauchtwagen.aveva.tt.omtrdc.net^
 ||gebruikers.tt-qe-ci1.omtrdc.net^
 ||gebruikerwijziging.tt.omtrdc.net^
 ||gec-server1.greatevents.tt.omtrdc.net^
@@ -35640,7 +35624,6 @@
 ||glaxosmithklinebeech.tt.omtrdc.net^
 ||glaxosmithklinebeechwwservices.tt.omtrdc.net^
 ||glazingpowder.tt.omtrdc.net^
-||glb.aveva.tt.omtrdc.net^
 ||glbgil.tt.omtrdc.net^
 ||glcp1.mboxedge1.tt-qe5.omtrdc.net^
 ||glcsc06.tt.omtrdc.net^
@@ -37053,7 +37036,6 @@
 ||gravitymap.tt.omtrdc.net^
 ||gravitytank.acomemerging.tt.omtrdc.net^
 ||gravityzone-able.htz.tt.omtrdc.net^
-||gravityzone.aveva.tt.omtrdc.net^
 ||grawgo4you.tt.omtrdc.net^
 ||gray-bbva.tt.omtrdc.net^
 ||gray-mboxedge34-alb.tt.omtrdc.net^
@@ -37527,7 +37509,6 @@
 ||gsl.tt.omtrdc.net^
 ||gslb-np.tt.omtrdc.net^
 ||gslb.audible.tt.omtrdc.net^
-||gslb.aveva.tt.omtrdc.net^
 ||gslb5.gslb.tt.omtrdc.net^
 ||gslbden-qa.tt.omtrdc.net^
 ||gslbden.defimnet.tt.omtrdc.net^
@@ -39240,6 +39221,7 @@
 ||herndon.account2enipr.tt-stage1.omtrdc.net^
 ||hero-editor.en.tt.omtrdc.net^
 ||hero-webeoc.tt.omtrdc.net^
+||hero.spectrumenterprise.tt.omtrdc.net^
 ||hero5.tt.omtrdc.net^
 ||heroaux-fr.vpn.tt.omtrdc.net^
 ||heroes-localhost.tt.omtrdc.net^
@@ -41338,6 +41320,7 @@
 ||hubspot-noe.tt.omtrdc.net^
 ||hubv.vgs.tt.omtrdc.net^
 ||huck.tt.omtrdc.net^
+||huckberry.spectrumenterprise.tt.omtrdc.net^
 ||hudceprod.tt-qe5.omtrdc.net^
 ||hudebnitricka.tt.omtrdc.net^
 ||hudson-lom.isis.tt.omtrdc.net^
@@ -42461,6 +42444,7 @@
 ||iiq-tasks.tt-stage1.omtrdc.net^
 ||iir-cisstu.tt.omtrdc.net^
 ||iirexhibitionslimite-devs.tt.omtrdc.net^
+||iirexhibitionslimite.tt.omtrdc.net^
 ||iis-sgmnt-prod-usw2.accountfcanr.tt.omtrdc.net^
 ||iisimpel.tt.omtrdc.net^
 ||iitcode.tt.omtrdc.net^
@@ -42972,7 +42956,6 @@
 ||img40-5.tt.omtrdc.net^
 ||img4go.tt.omtrdc.net^
 ||img4inc-adnovatebi.accountdatastatusorigin.tt.omtrdc.net^
-||img5.aveva.tt.omtrdc.net^
 ||img50.administracion-8.accountfcanr.tt.omtrdc.net^
 ||img56hq.tt.omtrdc.net^
 ||img6-0.tt.omtrdc.net^
@@ -43049,7 +43032,6 @@
 ||inaani.actonservice.com^
 ||inbenta.actonservice.com^
 ||inc-word-view.analytics-hs-test.admin-silver-cicd.tt-qe5.omtrdc.net^
-||inc.aveva.tt.omtrdc.net^
 ||inc.gov.tt.omtrdc.net^
 ||inc35.tt.omtrdc.net^
 ||inceleme.diraffe.com^
@@ -43227,7 +43209,6 @@
 ||infineontechnologies.tt.omtrdc.net^
 ||infinitiheliosameric.tt.omtrdc.net^
 ||infinitiheliosamericas.tt.omtrdc.net^
-||infinitiheliosemea.tt.omtrdc.net^
 ||influencer.picklebutnotcucumber.com^
 ||influxdb.actonservice.com^
 ||info-trek.actonservice.com^
@@ -43710,6 +43691,7 @@
 ||insight7.tt.omtrdc.net^
 ||insightapi.tt.omtrdc.net^
 ||insightb-ha.tt.omtrdc.net^
+||insightenterprises.tt.omtrdc.net^
 ||insightesg.tt-stage3.omtrdc.net^
 ||insightinvestments.actonservice.com^
 ||insightnl.extra.tt.omtrdc.net^
@@ -51514,7 +51496,6 @@
 ||load.analytics.ehg.ch^
 ||load.analytics.elisabettasoskic.com^
 ||load.analytics.esim.io^
-||load.analytics.expertstores.co.za^
 ||load.analytics.fanlocks.com^
 ||load.analytics.fdtraders.net^
 ||load.analytics.fieldbee.com^
@@ -51634,7 +51615,6 @@
 ||load.api.blog.bazgus.com^
 ||load.api.blog.brixados.com^
 ||load.api.blog.diarioutil.com^
-||load.api.blog.hakatt.com^
 ||load.api.blog.jcscreens.com^
 ||load.api.blog.lenvatoo.com^
 ||load.api.blog.litrox.com^
@@ -56423,7 +56403,6 @@
 ||load.metrics.hardloop.it^
 ||load.metrics.hardloop.pl^
 ||load.metrics.hardloop.pt^
-||load.metrics.hardloop.se^
 ||load.metrics.harvia.com^
 ||load.metrics.hashlock.com^
 ||load.metrics.hearmore4less.com^
@@ -65783,7 +65762,6 @@
 ||mboxedge37-02.fraserspropertycorporate.tt.omtrdc.net^
 ||mboxedge37-02.fsnecommerce.tt.omtrdc.net^
 ||mboxedge37-02.global.tt.omtrdc.net^
-||mboxedge37-02.iirexhibitionslimite.tt.omtrdc.net^
 ||mboxedge37-02.intuniv.tt.omtrdc.net^
 ||mboxedge37-02.lifetechnologies.tt.omtrdc.net^
 ||mboxedge37-02.maximusinc.tt.omtrdc.net^
@@ -69263,6 +69241,7 @@
 ||nc2es.xr.tt.omtrdc.net^
 ||ncancertreatmente.tt.omtrdc.net^
 ||nccer.actonservice.com^
+||nceexam.quantresear.ch^
 ||ncfp.actonservice.com^
 ||ncheng2.tt-qe2.omtrdc.net^
 ||nchurch22.digitalpublishing.tt.omtrdc.net^
@@ -69534,7 +69513,6 @@
 ||networks-detrick-mil-tac.tt.omtrdc.net^
 ||networks-telesis.tt.omtrdc.net^
 ||networks.balluff.com^
-||networks.insightenterprises.tt.omtrdc.net^
 ||networksadministrador.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||networksmboxedge19.tt.omtrdc.net^
 ||networksmboxedge28.tt.omtrdc.net^
@@ -69978,6 +69956,7 @@
 ||npremierfarnell.tt.omtrdc.net^
 ||nprimetimesolutions.tt.omtrdc.net^
 ||nproductpartnersllc.tt.omtrdc.net^
+||npteptptaexam.quantresear.ch^
 ||nqld.bdoaustralia.bdo.com.au^
 ||nqprdhqakstq.backyarddesignusa.com^
 ||nqyuel589fq5.esgrounding.com^
@@ -70192,6 +70171,7 @@
 ||nvp.actonservice.com^
 ||nvrn37lxwrmbxial7.tt.omtrdc.net^
 ||nwesternunion.tt.omtrdc.net^
+||nwfbr.tt.omtrdc.net^
 ||nwilliamhill.tt.omtrdc.net^
 ||nwjb172d2.tt.omtrdc.net^
 ||nwlocator-nft3.cddilm.tt.omtrdc.net^
@@ -70580,7 +70560,6 @@
 ||oceanautomotive.actonservice.com^
 ||ochre-app.hotdoc.com.au^
 ||ocozzio.actonservice.com^
-||ocs.ameriprise.com^
 ||octannerco.tt.omtrdc.net^
 ||odfl.tt.omtrdc.net^
 ||odhran.tt.omtrdc.net^
@@ -70750,6 +70729,7 @@
 ||okyanustuanaunitedstates.tt.omtrdc.net^
 ||okzprd701.okla.tt.omtrdc.net^
 ||ol-trako.tt.omtrdc.net^
+||olacontent.schwab.com^
 ||oladc.tt.omtrdc.net^
 ||olamagri.tt.omtrdc.net^
 ||olaminformation.tt.omtrdc.net^
@@ -71274,7 +71254,6 @@
 ||originfunzone.tt.omtrdc.net^
 ||originintl.tt.omtrdc.net^
 ||originseconds.glb.tt.omtrdc.net^
-||originserver-beta.aveva.tt.omtrdc.net^
 ||origintest04.tt.omtrdc.net^
 ||origitalpublishingcententradingcentral-stagelabs2.digitalpublishing.tt.omtrdc.net^
 ||orijpaiin.50below.tt.omtrdc.net^
@@ -72653,6 +72632,7 @@
 ||par01-prd-kubmin-01a.tt-stage3.omtrdc.net^
 ||paragon-cutler.park.tt.omtrdc.net^
 ||parallel6.actonservice.com^
+||paramedicexam.quantresear.ch^
 ||parentapp.byjus.com^
 ||parents.app.playosmo.com^
 ||paripia.tt.omtrdc.net^
@@ -73865,6 +73845,7 @@
 ||phiphi51.tt.omtrdc.net^
 ||phish.prd.tt.omtrdc.net^
 ||phl001.accountausflphdisp01-vip.tt-qe2.omtrdc.net^
+||phlebotomyexam.quantresear.ch^
 ||phlexc03.tt.omtrdc.net^
 ||phlog.matador.ai^
 ||phmp.holomq.com^
@@ -75126,6 +75107,7 @@
 ||preprovided.tt.omtrdc.net^
 ||presence.actonservice.com^
 ||presidentscup-mboxedge37-02.tt.omtrdc.net^
+||pressedjuicery.tt.omtrdc.net^
 ||presto.tt.omtrdc.net^
 ||preview-aavi8.agjobs.tt.omtrdc.net^
 ||preview-fedhrnavigator.tt.omtrdc.net^
@@ -76685,7 +76667,6 @@
 ||qualys-wc-22p.tt.omtrdc.net^
 ||qualys-wc-52vs.cable.tt.omtrdc.net^
 ||qualys-wc-64vs.cable.tt.omtrdc.net^
-||qualys.insightenterprises.tt.omtrdc.net^
 ||quan2.tt-stage3.omtrdc.net^
 ||quanbeixiandaivswulinanlian.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
 ||quanli.tt.omtrdc.net^
@@ -76960,6 +76941,7 @@
 ||r.gigpenguin.com^
 ||r.globalgov.io^
 ||r.glolly.com^
+||r.goingapp.org^
 ||r.good-fella.com^
 ||r.govaly.com.bd^
 ||r.gradewithai.com^
@@ -81310,7 +81292,6 @@
 ||slay-divergence.schn3pp3.de^
 ||slb.tt.omtrdc.net^
 ||slb1-1-edg.thenationalexhib.tt.omtrdc.net^
-||slb1-1-lba.insightenterprises.tt.omtrdc.net^
 ||slb1-1-vlt.tt-stage1.omtrdc.net^
 ||slb14-1-pda.tt-qe5.omtrdc.net^
 ||slb2-273-grc.tt-qe2.omtrdc.net^
@@ -81409,7 +81390,6 @@
 ||smartcars.d-car.tt.omtrdc.net^
 ||smartcars3.d-car.tt.omtrdc.net^
 ||smartcert.tt.omtrdc.net^
-||smartcity.iirexhibitionslimite.tt.omtrdc.net^
 ||smartclass.dxp.tt.omtrdc.net^
 ||smartclass3.de.tt.omtrdc.net^
 ||smartcompare-prd.tt.omtrdc.net^
@@ -82330,7 +82310,6 @@
 ||specific.tt.omtrdc.net^
 ||specon-dr-at.vips.its.tt.omtrdc.net^
 ||spectrum.nautilus.tt.omtrdc.net^
-||spectrumenterprise.tt.omtrdc.net^
 ||spectrumreach.tt.omtrdc.net^
 ||speedbumpv2adminstreaming.127.0.0.1bankofamerica.tt.omtrdc.net^
 ||speedlist.carphonewarehouselim.tt.omtrdc.net^
@@ -83279,7 +83258,6 @@
 ||stargate-event-calendar-service-prod.administracion-3.accountbac2.tt-stage-ci1.omtrdc.net^
 ||stargate-event-hub-service-core-app-prod.accountariemonn.tt-qe-ci1.omtrdc.net^
 ||stargate-event-hub-service.tt.omtrdc.net^
-||stargate.insightenterprises.tt.omtrdc.net^
 ||starget.intel.cn^
 ||starget.intel.co.jp^
 ||starget.intel.co.kr^
@@ -84130,7 +84108,6 @@
 ||supercuts.com.ssl.sc.tt.omtrdc.net^
 ||superiorgroup.actonservice.com^
 ||supersizetits.tt.omtrdc.net^
-||superstar4.nwfbr.tt.omtrdc.net^
 ||superstats.observepoint.com^
 ||superstoragemontreal.tt.omtrdc.net^
 ||supersudownloadguide.tt.omtrdc.net^
@@ -84180,7 +84157,6 @@
 ||supports.beta.tt.omtrdc.net^
 ||supports.tt-qe5.omtrdc.net^
 ||supportt.securebusiness.tt.omtrdc.net^
-||supporttext.aveva.tt.omtrdc.net^
 ||supportwww.tt.omtrdc.net^
 ||suprabha.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||suprabha.accountbac2.tt-stage-ci1.omtrdc.net^
@@ -85799,6 +85775,7 @@
 ||t.rubychat.app^
 ||t.rumble-video.download^
 ||t.rumble.sh^
+||t.rumus.ai^
 ||t.rvpme.com^
 ||t.rxtx.io^
 ||t.s2h9.dev^
@@ -86627,7 +86604,6 @@
 ||taxi-exam.tt.omtrdc.net^
 ||taxi-ge-phonereg1.tt.omtrdc.net^
 ||taxi1-2.tt.omtrdc.net^
-||taxjar.iirexhibitionslimite.tt.omtrdc.net^
 ||taxmax2.wieland.tt.omtrdc.net^
 ||taxminv-taxmin.tt.omtrdc.net^
 ||taxonomy-object.tt.omtrdc.net^
@@ -86636,7 +86612,6 @@
 ||taxreturn-dev-py2ap.tt-qe2.omtrdc.net^
 ||taxreturn-iso-prdws-qye.tt-stage3.omtrdc.net^
 ||taxslayer.com.d1.sc.tt.omtrdc.net^
-||taxslayerpro.iirexhibitionslimite.tt.omtrdc.net^
 ||taxsupport4.report.tt.omtrdc.net^
 ||taxsupport6.sjc1.tt.omtrdc.net^
 ||taxvision.tt.omtrdc.net^
@@ -92413,6 +92388,7 @@
 ||uphashapp12a.unix.tt.omtrdc.net^
 ||uphill.tt.omtrdc.net^
 ||upiita.tt.omtrdc.net^
+||upinot-rest-proxy-odin-sandbox-phx.spectrumenterprise.tt.omtrdc.net^
 ||upjobs.tt.omtrdc.net^
 ||uplithim1996.tt.omtrdc.net^
 ||upload-02-stg.tt.omtrdc.net^
@@ -94442,7 +94418,6 @@
 ||vhols-test3.tt-stage-ci1.omtrdc.net^
 ||vhost.3minc.tt.omtrdc.net^
 ||vhost.aaas.tt.omtrdc.net^
-||vhost.iirexhibitionslimite.tt.omtrdc.net^
 ||vhost.tt.omtrdc.net^
 ||vhost2.tt.omtrdc.net^
 ||vhostx.tt.omtrdc.net^
@@ -94908,7 +94883,6 @@
 ||vitagoods57.shopping.tt.omtrdc.net^
 ||vital-cp-app.tt.omtrdc.net^
 ||vital-server.tt.omtrdc.net^
-||vital.aveva.tt.omtrdc.net^
 ||vitaldecisions.actonservice.com^
 ||vitalimages.actonservice.com^
 ||vitalite.tt-qe-ci1.omtrdc.net^
@@ -95201,7 +95175,6 @@
 ||volmert.tt.omtrdc.net^
 ||volmod2.adm.tt.omtrdc.net^
 ||volny.123ie.tt.omtrdc.net^
-||volny.iirexhibitionslimite.tt.omtrdc.net^
 ||volocblog.tt.omtrdc.net^
 ||volocopter.tt-stage-ci1.omtrdc.net^
 ||vologda-tripda3n-innovate-math.tt-stage1.omtrdc.net^
@@ -95223,6 +95196,7 @@
 ||voltrans-olsztyn.tt.omtrdc.net^
 ||voltrans-transu.tt.omtrdc.net^
 ||voltron-payments.tt-qe2.omtrdc.net^
+||voltron.spectrumenterprise.tt.omtrdc.net^
 ||volum-prdall.tt.omtrdc.net^
 ||volume-aic-mtn94.accountcatalogue.tt.omtrdc.net^
 ||volume-response-simulator-dev.accountapilegacy-databasevpn.tt-stage3.omtrdc.net^
@@ -95567,6 +95541,7 @@
 ||vtm-d.tt.omtrdc.net^
 ||vtm-jts.tt.omtrdc.net^
 ||vtm3rmis.tt.omtrdc.net^
+||vtneexam.quantresear.ch^
 ||vto-api-test.tt.omtrdc.net^
 ||vto.tt.omtrdc.net^
 ||vtoocn3ihkqiffpr.sparta.tt.omtrdc.net^
@@ -95912,7 +95887,6 @@
 ||wallet-transactions.adminintpoc.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||wallet-vip.metrics.tt.omtrdc.net^
 ||wallet-web2.tt.omtrdc.net^
-||wallet.aveva.tt.omtrdc.net^
 ||wallet.chain.com^
 ||wallet.saleslink.tt.omtrdc.net^
 ||wallet1-int9.tt.omtrdc.net^
@@ -97069,7 +97043,6 @@
 ||webproteorigin.panduitcorporation.tt.omtrdc.net^
 ||webproxy-fitbit-prod-us-central1-1.tt.omtrdc.net^
 ||webproxy.admins4.accountalpha-s3-chef-status-stagingdefaultproduction.tt-stage3.omtrdc.net^
-||webproxy.aveva.tt.omtrdc.net^
 ||webpub-prod.tt.omtrdc.net^
 ||webq3.zaf.tt.omtrdc.net^
 ||webqa-efdvs.gcamp2000.tt.omtrdc.net^
@@ -97837,6 +97810,7 @@
 ||worksinkhole.tt.omtrdc.net^
 ||workspace-1.tt-stage3.omtrdc.net^
 ||workspace-2.tt.omtrdc.net^
+||workwear.spectrumenterprise.tt.omtrdc.net^
 ||world3.my.tt.omtrdc.net^
 ||worldbank.tt.omtrdc.net^
 ||worldfitnessmmspdistribe.tt.omtrdc.net^
@@ -100204,7 +100178,6 @@
 ||www.preview.metromix.tt.omtrdc.net^
 ||www.preview3.tt.omtrdc.net^
 ||www.prewedding-photos.tt.omtrdc.net^
-||www.pri12mel.com^
 ||www.primallegends.tt.omtrdc.net^
 ||www.primenet.tt.omtrdc.net^
 ||www.principal.enterprise.tt.omtrdc.net^

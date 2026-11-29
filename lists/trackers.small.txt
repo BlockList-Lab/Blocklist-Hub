@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-11-28 10:47 UTC
-! Entries: 40794
+! Last modified: 2026-11-29 10:52 UTC
+! Entries: 40804
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -4158,7 +4158,6 @@
 ||abovechat.com^
 ||abpwqf.lolaflora.com.mx^
 ||abracon.actonservice.com^
-||abs.proxistore.com^
 ||absinfo.eagle.org^
 ||absoft.actonservice.com^
 ||absolutering.com^
@@ -6798,6 +6797,7 @@
 ||ati-a1.946d001b783803c1.xhst.bbci.co.uk^
 ||ati.sazka.cz^
 ||aticti.actonservice.com^
+||atiteasexam.quantresear.ch^
 ||atl-b24-link.ip.twelve99.net.iberostar.com^
 ||atlantablackstar.black.news^
 ||atlanticlabequipment.actonservice.com^
@@ -6907,6 +6907,7 @@
 ||aws-br-cdn.kwai.net.iberostar.com^
 ||aws-br-pic.kwai.net.iberostar.com^
 ||aws.userlogsanalytics.com^
+||awsexam.quantresear.ch^
 ||awuapj.landwatch.com^
 ||awzbijw.com^
 ||ax.babe.today^
@@ -7614,6 +7615,7 @@
 ||branch-tradie.hipages.com.au^
 ||branch-uutisvahti.yle.fi^
 ||branch-ylefi.yle.fi^
+||branch.365soup.bibsolution.net^
 ||branch.agmt.it^
 ||branch.appryse.com^
 ||branch.att.llabs.io^
@@ -8250,6 +8252,7 @@
 ||cf.campagnes-france.com^
 ||cf.overblog.com^
 ||cfa.fidelity.com^
+||cfaexam.quantresear.ch^
 ||cfapi.upstackdata.io^
 ||cfb.8it.me^
 ||cfpwood.actonservice.com^
@@ -8347,6 +8350,7 @@
 ||ciszhp.gesundheitsfrage.net^
 ||ciszhp.motorradfrage.net^
 ||citizensclimate.actonservice.com^
+||citizenship.quantresear.ch^
 ||citydeal.net^
 ||cizzvi.beldona.com^
 ||cjbdme.conquer.org^
@@ -8928,6 +8932,7 @@
 ||connect.labcorp.com^
 ||connect.landy.com^
 ||connect.lgcns.com^
+||connect.liblynx.com^
 ||connect.lightriver.com^
 ||connect.link.boone.health^
 ||connect.lionsclubs.org^
@@ -9349,6 +9354,7 @@
 ||cs43.pikabu.ru^
 ||csalhh.okay.cz^
 ||csbmey.viherpeukalot.fi^
+||cscsexam.quantresear.ch^
 ||cse.rakanto.com^
 ||cse3.chausport.com^
 ||csghyg.reginaclinic.jp^
@@ -12069,6 +12075,7 @@
 ||emrdnt.sumaity.com^
 ||ems-a8net-tracking.easy-myshop.jp^
 ||ems.youku.com^
+||emsexam.quantresear.ch^
 ||emzorz.allergybuyersclub.com^
 ||en-gb.siemensplmevents.com^
 ||en-sg.siemensplmevents.com^
@@ -12539,7 +12546,6 @@
 ||events.trapptechnology.com^
 ||events.tremorhub.com^
 ||events.tryamped.com^
-||events.tubecup.org^
 ||events.turbosquid.com^
 ||events.ubembed.com^
 ||events.verifymy.io^
@@ -18565,7 +18571,6 @@
 ||log.cizion.com^
 ||log.cleandesigner.live^
 ||log.cognex.com^
-||log.collectaction.com^
 ||log.down61.com^
 ||log.dzen.ru^
 ||log.easy39.com^
@@ -23022,6 +23027,7 @@
 ||ncc.nip-col.jp^
 ||nccaf.ncc-mens.com^
 ||nccer.actonservice.com^
+||nceexam.quantresear.ch^
 ||nctrk.abmail.com.br^
 ||ncvsbz.bonds.com.au^
 ||ncxxek.donedeal.ie^
@@ -23310,6 +23316,7 @@
 ||npr.black.news^
 ||nprkvj.mall.sk^
 ||npsopu.clearly.ca^
+||npteptptaexam.quantresear.ch^
 ||nptkpt.vangraaf.com^
 ||npvbjv.yourroom.ru^
 ||nqacsh.boosted.dk^
@@ -24279,6 +24286,7 @@
 ||parallax.askmediagroup.com^
 ||parallel6.actonservice.com^
 ||parallelbulb.com^
+||paramedicexam.quantresear.ch^
 ||pardko.pricerunner.com^
 ||parentapp.byjus.com^
 ||parentpicture.com^
@@ -24434,6 +24442,7 @@
 ||philadelphia-content.cresa.com^
 ||phinnk.airtrip.jp^
 ||phionline.actonservice.com^
+||phlebotomyexam.quantresear.ch^
 ||phoenix-content.cresa.com^
 ||phoenix.thexlife.co^
 ||phonecup.com^
@@ -27520,6 +27529,7 @@
 ||see.yousoon.com^
 ||seedscissors.com^
 ||seek.intel.com^
+||seek.uwa.edu.au^
 ||seekingquest.com^
 ||seekremote.com^
 ||seenvault.com^
@@ -31600,7 +31610,6 @@
 ||spc.personalcreations.com^
 ||spec-sensors.actonservice.com^
 ||specialevent.informaengage.com^
-||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
 ||speedmethod.com^
@@ -38805,6 +38814,7 @@
 ||vstats.me^
 ||vt.mak.com^
 ||vtffnz.blindsdirect.co.uk^
+||vtneexam.quantresear.ch^
 ||vtodss.livenation.com^
 ||vttics.world.co.jp^
 ||vuypew.ikks.com^
