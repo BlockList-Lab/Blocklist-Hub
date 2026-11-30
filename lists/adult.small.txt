@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-11-29 10:52 UTC
-! Entries: 48178
+! Last modified: 2026-11-30 12:07 UTC
+! Entries: 48174
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -262,6 +262,7 @@
 ||19teenmovies.com^
 ||19yoporn.com^
 ||19youngporn.com^
+||1adult.com^
 ||1ashemaletube.com^
 ||1baiser.com^
 ||1banglaporn.com^
@@ -4439,7 +4440,6 @@
 ||belrose.eu^
 ||bemyhole.com^
 ||benbartlettca.com^
-||bend-me-over.com^
 ||bengalisexvideos.com^
 ||bengalivideos.cyou^
 ||bengalixxx.top^
@@ -12114,7 +12114,6 @@
 ||freexxxpages.net^
 ||freexxxporn.org^
 ||freexxxporn.pro^
-||freexxxrodeo.top^
 ||freexxxstream.mobi^
 ||freexxxteeny.com^
 ||freexxxtoon.com^
@@ -29735,7 +29734,6 @@
 ||pornwap.pro^
 ||pornwap.tv^
 ||pornwatch.cc^
-||pornwatch.ws^
 ||pornwatchers.com^
 ||pornwatcho.mom^
 ||pornwatts.com^
@@ -40376,7 +40374,6 @@
 ||www.18t.me^
 ||www.18tube.sex^
 ||www.18yed.net^
-||www.1adult.com^
 ||www.1ebyt.com^
 ||www.1porn.tv^
 ||www.2001positions.com^
@@ -47938,7 +47935,6 @@
 ||zarizem.space^
 ||zasians.com^
 ||zatrahal.online^
-||zazporn.com^
 ||zazporn.com.home^
 ||zazzybabes.com^
 ||zbavsatoho.sk^

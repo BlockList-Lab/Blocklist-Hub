@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-11-29 10:52 UTC
-! Entries: 40804
+! Last modified: 2026-11-30 12:07 UTC
+! Entries: 40802
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -4901,7 +4901,6 @@
 ||allstarfg.actonservice.com^
 ||allsunflowers.com^
 ||allthelogs.com^
-||alltypo.com^
 ||alluringbucket.com^
 ||allycoop.com^
 ||almalasers.actonservice.com^
@@ -5333,7 +5332,6 @@
 ||analytics.paddle.com^
 ||analytics.pagefly.io^
 ||analytics.palitra.ge^
-||analytics.pangle-ads.com^
 ||analytics.pgatour.com^
 ||analytics.pgncs.notion.so^
 ||analytics.phn.com^
@@ -16653,7 +16651,6 @@
 ||irqoqr.industrywest.com^
 ||irs.iperceptions.com^
 ||irurng.wondershare.jp^
-||is-log.furunavi.jp^
 ||is.lg.com^
 ||isac.thermofisher.com^
 ||isbamic.actonservice.com^
@@ -22172,6 +22169,7 @@
 ||metrics.skandia.se^
 ||metrics.skipton.co.uk^
 ||metrics.skistar.com^
+||metrics.sky.com^
 ||metrics.sky.it^
 ||metrics.skynews.com.au^
 ||metrics.sling.com^
@@ -23833,7 +23831,6 @@
 ||onecloud.avaya.com^
 ||onecrow.net^
 ||onedropocean.com^
-||oneid.mmstat.com^
 ||onekindmarket.com^
 ||onelink.taptalk.io^
 ||onelinksmartscript.appsflyersdk.com^
@@ -28250,6 +28247,7 @@
 ||smetrics.advil.com^
 ||smetrics.aegon.co.uk^
 ||smetrics.aelca.es^
+||smetrics.aem.playstation.com^
 ||smetrics.aena.es^
 ||smetrics.aetn.com^
 ||smetrics.aetnamedicare.com^
@@ -32023,6 +32021,7 @@
 ||ssl.o.vitals.com^
 ||ssl.o.webmdrx.com^
 ||ssl.sciencechannel.com^
+||ssl.widgets.webengage.com^
 ||sslanalytics.sixt.co.uk^
 ||sslanalytics.sixt.com^
 ||sslanalytics.sixt.de^
@@ -33663,7 +33662,6 @@
 ||suxqvc.pinksisly.com^
 ||suydnc.wwf.it^
 ||svibeacon.onezapp.com^
-||svmarketing.destinationtoronto.com^
 ||svoywu.autoscout24.de^
 ||svpury.sizeofficial.de^
 ||svpxbr.drsquatch.com^
@@ -33874,6 +33872,8 @@
 ||sxmxpm.nectarsleep.com^
 ||sxp.allianz.de^
 ||sxwxswg8z1xe.www.arnowebtv.com^
+||sy.ameba.jp^
+||sy.amebame.com^
 ||syfwnf.society6.com^
 ||syllablesight.com^
 ||symantec.ecs.arrow.com^
@@ -34763,7 +34763,6 @@
 ||temails.productnotice.thomsonreuters.com^
 ||tempertrick.com^
 ||temsys.temsys.fr^
-||tenant-content.apm.appfolio-analytics.com^
 ||tendertest.com^
 ||tengointernet.actonservice.com^
 ||tenhourweek.com^
@@ -35130,7 +35129,6 @@
 ||tk.salomon.com^
 ||tk.santevet.be^
 ||tk.santevet.com^
-||tk.santevet.de^
 ||tk.santevet.es^
 ||tk.santevet.it^
 ||tk.speedway.fr^

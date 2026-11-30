@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-11-29 10:52 UTC
-! Entries: 4326
+! Last modified: 2026-11-30 12:07 UTC
+! Entries: 4327
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||007win.com^
@@ -2193,6 +2193,7 @@
 ||kubet88.win^
 ||kubet9.com^
 ||kucasino68.net^
+||kucasinovn.asia^
 ||kufun.live^
 ||kufun.me^
 ||kufun.site^
