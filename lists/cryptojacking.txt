@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-11-29 10:52 UTC
-! Entries: 216
+! Last modified: 2026-12-08 13:36 UTC
+! Entries: 223
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -38,6 +38,7 @@
 ||bmst.pw^
 ||brominer.com^
 ||cdn.adless.io^
+||cdn.cloudcoins.co^
 ||cdn1.pebx.pl^
 ||cdnjs.cloudflane.com^
 ||clgserv.pro^
@@ -48,6 +49,7 @@
 ||coinhiveproxy.com^
 ||coinminingonline.com^
 ||coinpirate.cf^
+||coinpot.co^
 ||contribute.to-support.me^
 ||crypto.csgocpu.com^
 ||d.cpufan.club^
@@ -105,6 +107,7 @@
 ||mine.blank.drawpad.org^
 ||mine.nahnoji.cz^
 ||mine.terorie.com^
+||mine.torrent.pw^
 ||minemytraffic.com^
 ||miner.beeppool.org^
 ||miner.cryptobara.com^
@@ -166,7 +169,9 @@
 ||scaleway.ovh^
 ||sea2.authcaptcha.com^
 ||seed.nimiq.by^
+||serie-vostfr.com^
 ||service4refresh.info^
+||statdynamic.com^
 ||static.sparechange.io^
 ||staticsfs.host^
 ||stone2.authcaptcha.com^
@@ -183,6 +188,7 @@
 ||uoldid.ru^
 ||us.cfcdist.loan^
 ||vceilinichego.ru^
+||video.streaming.estream.to^
 ||videoplayer2.xyz^
 ||vmi503011.contaboserver.net^
 ||vuryua.ru^
@@ -194,6 +200,7 @@
 ||wpcdn1.herokuapp.com^
 ||wss.nablabee.com^
 ||wss.rand.com.ru^
+||wtm.monitoringservice.co^
 ||www.authedwebmine.cz^
 ||www.besocial.online^
 ||www.cloudflane.com^

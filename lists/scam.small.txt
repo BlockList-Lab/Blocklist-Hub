@@ -1,77 +1,44 @@
 ! Title: Blocklist Hub - scam.small
 ! Description: Scam, fraud, spam, fake shops [small]
-! Last modified: 2026-11-30 12:07 UTC
-! Entries: 71
+! Last modified: 2026-12-08 13:36 UTC
+! Entries: 38
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||5fdb2331d9d15.site123.me^
 ||602a84.myshopify.com^
 ||638f474304a2b.site123.me^
-||aifundbtc.com^
-||aliceblue-alligator-117543.hostingersite.com^
-||allinstockgmbh.company.site^
 ||awsea.eu.cc^
 ||bakta8.myshopify.com^
-||brenholz-karl.de^
 ||buy-bitcoin.pagedemo.co^
-||cfd.eliteai-t.com^
 ||charj7.myshopify.com^
 ||eco-pellet.company.site^
 ||elektro-outlet24.myshopify.com^
 ||epicooler.checkoutera.com^
 ||erix9.myshopify.com^
-||fr-totalenergiesinvest.com^
-||fr.fundiza.com^
-||gamer-held.b-cdn.net^
 ||gardensvergen30.myshopify.com^
 ||gardensvergen36.myshopify.com^
 ||grunraum.myshopify.com^
 ||gutmahroboter.myshopify.com^
 ||h4g3z1-fake.web.app^
 ||hoeschag.company.site^
-||immediateeuraxai.org^
-||kamagracz.cz^
 ||kleinre.myshopify.com^
 ||larc90.myshopify.com^
-||liverpoolfestivalgardens.shop^
-||lkwpetru-shop.com^
 ||lola58.myshopify.com^
 ||lunaxadv.myshopify.com^
 ||materialde.myshopify.com^
 ||mf-versandhandel-gmbh.myshopify.com^
-||miginvestgr.tiiny.site^
-||novatradecore.com^
 ||nsk-gmbh.myshopify.com^
-||oko-heizung.de^
 ||pellet-bio.company.site^
 ||pellet-ecos.company.site^
 ||playstation-boome.myshopify.com^
 ||pp-handels-gmbh.myshopify.com^
-||qanwysld.shop^
-||reifendienst-notdienst.jimdosite.com^
-||scidetrezenvy.com^
-||smartwaerme.com^
 ||sparfuchs-vergleich.base44.app^
-||spontaneous-bubblegum-6d5740.netlify.app^
 ||sunsoilshop.myshopify.com^
-||tandexo.com^
-||temp-dxvrqxhirzbigzysagqp.webadorsite.com^
-||the-garden-pavilions-of-sobranie-russian.eshop.t-online.de^
 ||vip-vision.za.com^
+||web.tyrioncapital.live^
 ||web13741.cweb05.gamingcontrol.de^
+||webtrader.aptos-ai.net^
 ||webtrader.quantiumax.net^
 ||weleda.sa.com^
 ||wilhelm-daume-gmbh.myshopify.com^
-||www.bnp-coin.com^
-||www.bnp-otccoin.com^
-||www.elite-patrimoine.com^
-||www.finetero.com^
-||www.gravity-market.com^
-||www.igmholdings.com^
-||www.lyxorassetmanagement.com^
-||www.lyxorpro.com^
-||www.swissepargne.com^
-||www.uniqa-alternatives.com^
-||www.universaltrade.io^
-||zabawechtaseba.teachable.com^
 ||zaniro.eu.cc^

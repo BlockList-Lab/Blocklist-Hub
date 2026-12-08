@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-11-30 12:07 UTC
-! Entries: 4327
+! Last modified: 2026-12-08 13:36 UTC
+! Entries: 4325
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||007win.com^
@@ -129,7 +129,6 @@
 ||33betc.com^
 ||33betx.com^
 ||33win.to^
-||33win9.com^
 ||33winz.com^
 ||3549900.com^
 ||368bet.com^
@@ -168,7 +167,6 @@
 ||555win.mobi^
 ||5566688.com^
 ||5566688.net^
-||58win.com^
 ||58win.cool^
 ||5g.moneyyellow.com^
 ||608822.com^
@@ -250,6 +248,7 @@
 ||789vg.net^
 ||789winchan.com^
 ||789x.club^
+||78win01.com^
 ||78win04.com^
 ||78win09.com^
 ||79king.wtf^
@@ -292,6 +291,7 @@
 ||88clb.app^
 ||88clb.fit^
 ||88gobet.com^
+||88new.cc^
 ||88online.live^
 ||88sports.com^
 ||88thaicasinoslots.com^
@@ -314,7 +314,6 @@
 ||8k88.plus^
 ||8kbet.com^
 ||8live.club^
-||8live.com^
 ||8live.fun^
 ||8live.mobi^
 ||8live.net^
@@ -346,7 +345,6 @@
 ||989bet.com^
 ||98win.com^
 ||9911789.com^
-||9966789.com^
 ||99994y.com^
 ||99bet.com^
 ||99vina.club^
@@ -387,11 +385,12 @@
 ||actionbets.com^
 ||actiononsports.com^
 ||acttab.com.au^
+||ad.8live.com^
 ||ad.app8.top^
 ||adqc.net^
+||ads.8live.com^
 ||ae2888.com^
 ||ae58888.com^
-||ae888.com^
 ||ae888.men^
 ||ae888.run^
 ||ae88827.com^
@@ -406,9 +405,6 @@
 ||aevn52888.com^
 ||aevn999.com^
 ||affiliate.88vnd.com^
-||affiliate.vn88vui.live^
-||affiliate.vntop88.com^
-||affiliate.w88banh.com^
 ||affiliate.w88f1.com^
 ||agbong88.com^
 ||agen-klik4d.com^
@@ -437,7 +433,8 @@
 ||aoays.xyz^
 ||api.33beta.com^
 ||api.9bet.build^
-||api.mu9.com^
+||api.ae888.com^
+||api.oppa888.com^
 ||api.red88.com^
 ||api.shbet3.com^
 ||api.shbetvv.com^
@@ -464,7 +461,6 @@
 ||b29.pub^
 ||b369.com^
 ||b52.cc^
-||b52.club^
 ||b52.game^
 ||b52.me^
 ||b52.mobi^
@@ -811,7 +807,6 @@
 ||bong99.top^
 ||bong99.vin^
 ||bong99.vip^
-||bongda.thethaofb88.com^
 ||bongdanet.co^
 ||bongvip.com^
 ||bongvip.onl^
@@ -858,7 +853,6 @@
 ||cacuoc365.blog^
 ||cacuocso.com^
 ||cado.pro^
-||cado.thethaofb88.com^
 ||cadomienphi.com^
 ||cadovn.biz^
 ||cadovn.com^
@@ -1078,7 +1072,6 @@
 ||cuocba.com^
 ||cuocbanh88.com^
 ||cuocbanh88.net^
-||cuocbong.thethaofb88.com^
 ||cuocnohu.top^
 ||cuocxau188bet.com^
 ||cupcakebingo.co.uk^
@@ -1108,7 +1101,6 @@
 ||da88.vip^
 ||da88.win^
 ||da88vn.win^
-||dabanh.thethaofb88.com^
 ||dabet.cc^
 ||dabet.club^
 ||dabet.fun^
@@ -1117,7 +1109,6 @@
 ||dabet.tv^
 ||dabet.us^
 ||dabet.win^
-||dabong.thethaofb88.com^
 ||daddyskins.com^
 ||dadobet.com^
 ||dafa08.net^
@@ -1149,7 +1140,6 @@
 ||daisybingo.com^
 ||dakotacasino.com^
 ||damacai.com.my^
-||dangky.thethaofb88.com^
 ||dangky789.one^
 ||dangky789.vin^
 ||dangkykubet.vip^
@@ -1163,7 +1153,6 @@
 ||dantoto.dk^
 ||daomo.club^
 ||dashbet.com^
-||datcuoc.thethaofb88.com^
 ||daznbet.de^
 ||dealerscasino.com^
 ||debet.bet^
@@ -1214,7 +1203,6 @@
 ||dimeline.eu^
 ||dinobingo.com^
 ||divabingo.com^
-||dk802.com^
 ||dkbet8casino.com^
 ||dlb.lk^
 ||dobet.com^
@@ -1300,6 +1288,7 @@
 ||emeraldbet.com^
 ||empire.casino^
 ||en.expekt.com^
+||en.oppa888.com^
 ||en.topsport.lt^
 ||energybet.com^
 ||enterbet.com^
@@ -1318,7 +1307,6 @@
 ||eu9vietnam.com^
 ||eu9vn.com^
 ||eu9vn1.com^
-||euro.sin88.biz^
 ||euro24sports.com^
 ||eurobet.bg^
 ||eurofootball.bg^
@@ -1340,7 +1328,6 @@
 ||ezsportsbetting.com^
 ||ezsportsbettingonline.com^
 ||ezstreetsports.com^
-||f1.one88.me^
 ||f168.blue^
 ||f168.garden^
 ||f168.name^
@@ -1528,7 +1515,6 @@
 ||gameiwin68.link^
 ||gamerikvip.live^
 ||gamerjackpot.com^
-||games.sin88.biz^
 ||gametime88.com^
 ||gamezy.com^
 ||gate777.com^
@@ -1579,7 +1565,6 @@
 ||gi888.cc^
 ||giaimanhacai.com^
 ||giocoreale.com^
-||giutcohon.sin88.biz^
 ||gk88.xyz^
 ||glimmercasino.com^
 ||globalwagering.ws^
@@ -1707,6 +1692,7 @@
 ||herobet.com.br^
 ||heypoker.com^
 ||heyspin.com^
+||hi.oppa888.com^
 ||hi88.chat^
 ||hi88.de^
 ||hi88.gd^
@@ -1771,6 +1757,8 @@
 ||hunkybingo.com^
 ||hypedrop.com^
 ||hypercasino.com^
+||i.b52.club^
+||i.rik.vip^
 ||i9-bet.com^
 ||i9.bet^
 ||i9.hethongxacthuc.com^
@@ -1893,6 +1881,7 @@
 ||ibet789.com^
 ||ibet889.com^
 ||ibetcasino.com^
+||id.oppa888.com^
 ||iforbet.cz^
 ||iforbet.pl^
 ||ifortuna.cz^
@@ -1901,13 +1890,11 @@
 ||ikibu.com^
 ||im99.com^
 ||img.may88.club^
-||img.mu9.com^
 ||inbet.com^
 ||inbet88.com^
 ||income88.com^
 ||indobola77.casa^
 ||infinitybet.com^
-||info.w88banh.com^
 ||instacasino.com^
 ||instantactionsports.com^
 ||interapostas.com^
@@ -2111,9 +2098,7 @@
 ||kbet.com^
 ||kc8.link^
 ||kenhthethao.net^
-||keobong.thethaofb88.com^
 ||keocopa.vip^
-||keocuoc.thethaofb88.com^
 ||keonhacai-fun88.com^
 ||keonhacai.cat^
 ||keonhacai3.com^
@@ -2232,7 +2217,6 @@
 ||lienminhlega.com^
 ||liga365.com^
 ||lightbet.com^
-||link.vuabai9.com^
 ||link123b.com^
 ||link2bet.com^
 ||linkbk8.com^
@@ -2241,7 +2225,6 @@
 ||lionbet.com^
 ||lippybingo.com^
 ||littlebigbingo.com^
-||live.vuabai9.com^
 ||livebetting.com^
 ||livebingo.com^
 ||livek8.com^
@@ -2257,7 +2240,6 @@
 ||lmbookmaker.com^
 ||lo88.live^
 ||loadsabingo.com^
-||lode247.sin88.biz^
 ||lode555.co^
 ||lode555.com^
 ||lode88.ai^
@@ -2316,7 +2298,6 @@
 ||louisvillecasino.com^
 ||love580.vip^
 ||lowvig.ag^
-||lp.sunwinvn.club^
 ||lsbet.com^
 ||lsbet690.com^
 ||lu88.ai^
@@ -2388,13 +2369,11 @@
 ||m.klik4d.com^
 ||m.mig8vn.com^
 ||m.nova88.com^
+||m.oppa888.com^
 ||m.red88.com^
 ||m.viva88.com^
-||m.vn88vui.live^
 ||m.vnloto.com^
 ||m.vnloto.vip^
-||m.vntop88.com^
-||m.w88banh.com^
 ||m1.may88d.com^
 ||m2305.com^
 ||m88.run^
@@ -2450,6 +2429,7 @@
 ||man88.win^
 ||man88.wtf^
 ||man88.xin^
+||manclub.live^
 ||manclub.us^
 ||manclub1.com^
 ||manoloto.lt^
@@ -2479,7 +2459,6 @@
 ||may88.win^
 ||mayansports.eu^
 ||mayclub.net^
-||mayman.vuabai9.com^
 ||mb66.com^
 ||mb88.bet^
 ||mb88.com^
@@ -2564,18 +2543,22 @@
 ||mrringo.com^
 ||mrslot.com^
 ||mrwin.com^
+||ms.oppa888.com^
 ||ms3388.com^
 ||ms88asia.com^
 ||ms88ca.com^
 ||msl.ua^
 ||mu88.black^
-||mu88.com^
 ||mu88.mu^
+||mu88.ws^
 ||mu88ads.com^
 ||mu88daily.com^
 ||mu9.club^
+||mu9.com^
 ||mu9.fun^
 ||mu9.online^
+||mu9.vip^
+||mu90.com^
 ||mu92.com^
 ||mu922.com^
 ||mubet.best^
@@ -2724,6 +2707,7 @@
 ||nossaaposta.pt^
 ||nostrabet.com^
 ||novibet.com^
+||nowbetvn.com^
 ||noxwin.com^
 ||nuoigada.com^
 ||nxb8.com^
@@ -2768,11 +2752,13 @@
 ||one88.club^
 ||one88.com^
 ||one88.fun^
+||one88.me^
 ||one88.pro^
 ||one88.top^
 ||one88.tv^
 ||one88.us^
 ||one88.vin^
+||one88.vip^
 ||one88.win^
 ||onetpedia.net^
 ||onevegas.com^
@@ -2782,7 +2768,6 @@
 ||opap.gr^
 ||opcrates.com^
 ||open88.com^
-||oppa888.com^
 ||oppa88888888.com^
 ||oppo96.com^
 ||optibet.com^
@@ -2796,8 +2781,10 @@
 ||ovocasino.com^
 ||oxbet.cc^
 ||oxbet.club^
+||oxbet.com^
 ||oxbet.fun^
 ||oxbet.in^
+||oxbet.net^
 ||oxbet.top^
 ||oxbet.us^
 ||oxbet.vip^
@@ -2829,10 +2816,10 @@
 ||placard.pt^
 ||planetofbets.com^
 ||planetwin365.com^
-||play.x8vn.top^
 ||playbet.com^
 ||playclub.com^
 ||playfrank.com^
+||playgamefa88.live^
 ||playgo88.asia^
 ||playgrandcasino.com^
 ||playhit.biz^
@@ -2893,7 +2880,6 @@
 ||purepoker.eu^
 ||pzbuk.pl^
 ||qc.nhatvip.pro^
-||qc.x8vn.top^
 ||qh205.com^
 ||qh215.com^
 ||qh217.com^
@@ -2933,6 +2919,7 @@
 ||red88.ml^
 ||red88.top^
 ||red88.tv^
+||red88.us^
 ||red88.vin^
 ||red88.vip^
 ||red88e.com^
@@ -2954,7 +2941,7 @@
 ||rik.club^
 ||rik.fun^
 ||rik.top^
-||rik.vip^
+||rik.win^
 ||rik6.com^
 ||rik88.life^
 ||rikbet.red^
@@ -2964,6 +2951,7 @@
 ||rikvip.med^
 ||rikvip.property^
 ||rikvip.tv^
+||rikvip.us^
 ||rikvip.vip^
 ||rikvip.wales^
 ||rikvip.win^
@@ -2975,6 +2963,7 @@
 ||rog303.com^
 ||rolla.com^
 ||rollbit.com^
+||royal77vn.com^
 ||royalcspot.com^
 ||royalpanda.com^
 ||royalslots.com^
@@ -2989,13 +2978,10 @@
 ||rush777.com^
 ||rw8800.com^
 ||s0106.com^
-||s1.sin88.biz^
-||s1.sin88.club^
-||s2.sin88.biz^
-||s2.sin88.club^
 ||s2.sin88.com^
 ||s26bet.ltd^
 ||s26bet01.com^
+||s555.com^
 ||s99902e.com^
 ||s99906.com^
 ||s999b.com^
@@ -3020,6 +3006,7 @@
 ||saturnplay.com^
 ||sazka.cz^
 ||sbc31.com^
+||sbetviet.com^
 ||sbgglobal.eu^
 ||sbobet.com^
 ||sbobetcasino.orgfree.com^
@@ -3056,7 +3043,9 @@
 ||sieutaixiu79.club^
 ||simppeli.com^
 ||sin88.bet^
+||sin88.biz^
 ||sin88.cc^
+||sin88.club^
 ||sin88.cv^
 ||sin88.fo^
 ||sin88.gdn^
@@ -3076,6 +3065,7 @@
 ||sin88.vip^
 ||sin88.win^
 ||sin88chinhhang.com^
+||sin88s.com^
 ||sinbet.com^
 ||sinbet.vip^
 ||sirbobet.com^
@@ -3099,6 +3089,7 @@
 ||sky88.moda^
 ||sky88.net^
 ||sky88.top^
+||sky88.win^
 ||sky88chinhhang.com^
 ||skybet.com^
 ||skybook.ag^
@@ -3112,9 +3103,10 @@
 ||slotsmagic.com^
 ||slotsons.com^
 ||slottyvegas.com^
-||slotv.com^
 ||sloty.com^
+||sm611.com^
 ||smarkets.com^
+||smart.8live.com^
 ||smashsportsbetting.com^
 ||snabbare.com^
 ||so79.com^
@@ -3123,7 +3115,6 @@
 ||soc99.com^
 ||socalsportbook.com^
 ||society.gg^
-||sock.mu9.com^
 ||sock.red88.com^
 ||sock.sky88.com^
 ||socket.9bet.build^
@@ -3133,9 +3124,9 @@
 ||sodo103.com^
 ||sodo107.com^
 ||sodo109.com^
+||sodo13.com^
 ||sodo14.com^
 ||sodo66.app^
-||sodo66.com^
 ||sodo66.game^
 ||sodo66.tours^
 ||sodo678.com^
@@ -3208,6 +3199,7 @@
 ||stakes.com^
 ||stanjames.com^
 ||starlottosport.com^
+||static2.8live.com^
 ||statusbet.com^
 ||stby.com^
 ||stoloto.ru^
@@ -3243,6 +3235,7 @@
 ||sunwin.show^
 ||sunwin.sx^
 ||sunwinchinhhang.com^
+||sunwinvn.club^
 ||suomikasino.com^
 ||supabets.com.gh^
 ||super88.club^
@@ -3285,6 +3278,7 @@
 ||sv88.vin^
 ||sv88.vip^
 ||sv88.vu^
+||sv88.win^
 ||sv88a.com^
 ||sv88chinhhang.com^
 ||sv88r.com^
@@ -3315,9 +3309,9 @@
 ||tab.co.nz^
 ||tab.com.au^
 ||tabgold.co.za^
-||tai.rikvip.us^
 ||tai567live.vip^
 ||tai789.icu^
+||tai789.net^
 ||taib52.bet^
 ||taib52.com^
 ||taib69.cafe^
@@ -3326,6 +3320,7 @@
 ||taigameviet.mobi^
 ||taigo88.net^
 ||taigo88vn.pro^
+||taiiwin.club^
 ||taiiwin.vin^
 ||taiiwinclub.vip^
 ||taimacao.club^
@@ -3351,6 +3346,7 @@
 ||taive.app^
 ||taiwanlottery.com.tw^
 ||taiwin79.my^
+||taiwin79.win^
 ||taixiusunwin.games^
 ||takarakuji-official.jp^
 ||tap88.club^
@@ -3382,6 +3378,7 @@
 ||tha.bet^
 ||thabet.one^
 ||thabet.tel^
+||thabet88.co^
 ||thabet88.info^
 ||thabet88.vip^
 ||thaicasinosonline.net^
@@ -3391,11 +3388,13 @@
 ||thebettingguy.co.uk^
 ||thecricketdraft.com^
 ||thegreek.com^
+||thehotlive.com^
 ||thelotter.com^
-||thethao.sin88.biz^
 ||thethaobw.com^
+||thethaofb88.com^
 ||thethaova88.club^
 ||thethaovb88.biz^
+||thethaovip.vip^
 ||thethaovua.co^
 ||thethaowin.net^
 ||thevw155.com^
@@ -3408,8 +3407,8 @@
 ||thvwbet.com^
 ||tic88.com^
 ||tienlenpoker.fun^
-||tienve.thethaofb88.com^
 ||tik88.vin^
+||tin010.com^
 ||tin88.bet^
 ||tin88.club^
 ||tin88.in^
@@ -3425,7 +3424,6 @@
 ||tipbet.com^
 ||tipico.com^
 ||tipico.de^
-||tipkeo.thethaofb88.com^
 ||tipkeomoingay.club^
 ||tipos.sk^
 ||tipp24.com^
@@ -3519,6 +3517,7 @@
 ||trochoidonclub.online^
 ||trochoivuaclub.online^
 ||tructiepdaga.info^
+||tt128.net^
 ||ttr.casino^
 ||turbico.com^
 ||twin5568.com^
@@ -3619,6 +3618,7 @@
 ||vaobet.net^
 ||vaobet.win^
 ||vaohitclub.me^
+||vb211.com^
 ||vb777.co^
 ||vb777.com^
 ||vb88.com^
@@ -3641,6 +3641,7 @@
 ||vg99.com^
 ||vgame365.com^
 ||vh79.com^
+||vi.oppa888.com^
 ||vi68.org^
 ||vibet.com^
 ||vic.boutique^
@@ -3737,10 +3738,13 @@
 ||vn88.club^
 ||vn88.com^
 ||vn88.fun^
+||vn88.io^
 ||vn88.mobi^
 ||vn88.quest^
 ||vn887.com^
 ||vn88hn.live^
+||vn88ok.live^
+||vn88vui.live^
 ||vn88win.live^
 ||vn999.club^
 ||vnaz888.com^
@@ -3751,6 +3755,7 @@
 ||vnf88.com^
 ||vnn8d.com^
 ||vnq8.bet^
+||vnq8.com^
 ||vnq8.net^
 ||vnq8.win^
 ||vnsodo.fun^
@@ -3758,6 +3763,7 @@
 ||vnsodo.me^
 ||vnsodo.mobi^
 ||vnsure.win^
+||vntop88.com^
 ||vnvwbet.com^
 ||vnvwin.com^
 ||vnxoso-web.com^
@@ -3797,12 +3803,14 @@
 ||vu88.ws^
 ||vua88.app^
 ||vua88.biz^
+||vua88.club^
 ||vua88.com^
 ||vua88.diy^
 ||vua88.fans^
 ||vua88.food^
 ||vua88.host^
 ||vua88.pub^
+||vuabai9.com^
 ||vuabai9vn.com^
 ||vuabet.com^
 ||vuabet88.agency^
@@ -3820,6 +3828,8 @@
 ||vw109.com^
 ||vw115.com^
 ||vw210.com^
+||vw220.com^
+||vw230.com^
 ||vw240.com^
 ||vw250.com^
 ||vw260.com^
@@ -3852,11 +3862,13 @@
 ||vz99vietnam.com^
 ||w-sunwin.net^
 ||w365win.win^
+||w388.com^
 ||w698.bet^
 ||w88.day^
 ||w88.vin^
 ||w88a3.com^
 ||w88ac.com^
+||w88banh.com^
 ||w88bkk.com^
 ||w88c1.com^
 ||w88city.com^
@@ -3866,6 +3878,7 @@
 ||w88io.com^
 ||w88kh.com^
 ||w88kub.com^
+||w88mp.com^
 ||w88ok.com^
 ||w88so.com^
 ||w88st.com^
@@ -3929,6 +3942,7 @@
 ||win79a.com^
 ||win79chinhhang.com^
 ||win79d.com^
+||win79play.me^
 ||win888b.com^
 ||win999.vip^
 ||winamax.de^
@@ -3968,6 +3982,7 @@
 ||wwin.ba^
 ||wwin.com^
 ||www-c54.com^
+||www-ee88.com^
 ||www-sodo.com^
 ||www.10bet.co.uk^
 ||www.10bet.com^
@@ -3986,6 +4001,7 @@
 ||www.331725.com^
 ||www.338kbet.com^
 ||www.33beta.com^
+||www.33win9.com^
 ||www.3547711.com^
 ||www.3650011.com^
 ||www.3650022.com^
@@ -3994,16 +4010,15 @@
 ||www.5shbet.com^
 ||www.668kbet.com^
 ||www.69687696.com^
-||www.78win01.com^
 ||www.78win07.com^
 ||www.79lucky.com^
 ||www.888.com^
-||www.88new.cc^
 ||www.88online.me^
 ||www.88vnd.com^
 ||www.acewin999.top^
 ||www.admiralspot.com^
 ||www.ae788.bet^
+||www.ae888.com^
 ||www.ae88840.com^
 ||www.ae9888.com^
 ||www.ae988bet.com^
@@ -4117,16 +4132,13 @@
 ||www.moneyyellow.com^
 ||www.mpcasino.com^
 ||www.mr.bet^
-||www.mu9.com^
-||www.mu90.com^
 ||www.nhatvip.net^
 ||www.northbet.com^
 ||www.nova88.com^
-||www.nowbetvn.com^
 ||www.oddsshark.com^
 ||www.offtrackbetting.com^
+||www.oppa888.com^
 ||www.optibet.lt^
-||www.oxbet.com^
 ||www.paldocrown94.xyz^
 ||www.parimatchplay1.com^
 ||www.phtaya46.link^
@@ -4138,9 +4150,6 @@
 ||www.qq8788.net^
 ||www.redzonesports.bet^
 ||www.registerigkbet.com^
-||www.rik.win^
-||www.royal77vn.com^
-||www.sbetviet.com^
 ||www.sbobetbola.org^
 ||www.sbojoki.com^
 ||www.sealjl.bar^
@@ -4149,10 +4158,7 @@
 ||www.shbet3.com^
 ||www.shbetgg.com^
 ||www.shbetvv.com^
-||www.sin88.biz^
-||www.sin88.club^
-||www.sin88s.com^
-||www.sky88.win^
+||www.slotv.com^
 ||www.sportsbettingdime.com^
 ||www.sportsbook.ag^
 ||www.sportsbookreview.com^
@@ -4162,38 +4168,24 @@
 ||www.sunbets.co.uk^
 ||www.superbook.ag^
 ||www.sv88.com^
-||www.tai789.net^
-||www.thabet88.co^
-||www.thethaofb88.com^
-||www.tin010.com^
 ||www.topcasino.com^
 ||www.topsport.lt^
-||www.tt128.net^
 ||www.udw884.com^
 ||www.uk-k8.com^
 ||www.unibet.co.uk^
 ||www.unibet.com^
 ||www.vacasino.com^
-||www.vb211.com^
 ||www.verajohn.com^
 ||www.viva88.com^
 ||www.vn500.com^
-||www.vn88vui.live^
 ||www.vnd88hn.com^
 ||www.vnloto.com^
-||www.vnq8.com^
-||www.vntop88.com^
-||www.vuabai9.com^
-||www.vw220.com^
-||www.vw230.com^
-||www.w388.com^
 ||www.w69top.com^
-||www.w88banh.com^
 ||www.wagerup.eu^
 ||www.wagerweb.eu^
 ||www.winner.co.uk^
 ||www.ww88club.com^
-||www.xoso6.com^
+||www.xoso5678.com^
 ||www.z17phwin.cc^
 ||www.zzzhhhhwoog488.cyou^
 ||wymhoki.com^
@@ -4203,6 +4195,8 @@
 ||x8.games^
 ||x8.mobi^
 ||x88.com^
+||x8vn.com^
+||x8vn.top^
 ||xemdabanh.club^
 ||xemdagacampuchia.com^
 ||xibet.cat^
@@ -4243,7 +4237,7 @@
 ||xoso12345.com^
 ||xoso345.com^
 ||xoso55.com^
-||xoso5678.com^
+||xoso6.com^
 ||xoso66.info^
 ||xoso66.io^
 ||xoso66.life^
@@ -4255,6 +4249,9 @@
 ||xoso678.com^
 ||xoso788.com^
 ||xoso8811.com^
+||xoso9988.com^
+||xosobet.com^
+||xs638.com^
 ||xvipwin.info^
 ||yabet.com^
 ||yakocasino.com^
@@ -4277,6 +4274,7 @@
 ||yo88.win^
 ||yo88chinhhang.com^
 ||yo88chinhhang.win^
+||yo88vn.com^
 ||yobetit.com^
 ||youwager.eu^
 ||youwin.com^

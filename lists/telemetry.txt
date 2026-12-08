@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - telemetry
 ! Description: Smart TV, Android, Windows telemetry
-! Last modified: 2026-11-29 10:52 UTC
-! Entries: 761
+! Last modified: 2026-12-08 13:36 UTC
+! Entries: 760
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0077777700140002.myhomescreen.tv^
@@ -266,7 +266,6 @@
 ||config.ioam.de^
 ||connect.tapjoy.com^
 ||control-zoo-dai-default.tvinteractive.tv^
-||control.tvinteractive.tv^
 ||cooper.logs.roku.com^
 ||coordinator-production-28516768.us-east-1.elb.amazonaws.com^
 ||corp.sts.microsoft.com^
@@ -500,6 +499,7 @@
 ||li.nextlgsdp.com^
 ||liberty.logs.roku.com^
 ||live.direct.ly^
+||live.rads.msn.com^
 ||lk.nextlgsdp.com^
 ||log-1.samsungacr.com^
 ||log-2.samsungacr.com^
@@ -618,7 +618,6 @@
 ||samsungqbe.com^
 ||sb.nextlgsdp.com^
 ||sc.nextlgsdp.com^
-||sca.samsung.com^
 ||scheduler.hbbtv.smartclip.net^
 ||schemas.microsoft.akadns.net^
 ||scribe.logs.roku.com^
