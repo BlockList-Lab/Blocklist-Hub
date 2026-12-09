@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 48163
+! Last modified: 2026-12-09 15:21 UTC
+! Entries: 48187
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -13292,6 +13292,7 @@
 ||getmomporn.com^
 ||getnudies.com^
 ||getofleaks.co^
+||getphimsexhay.com^
 ||getpornvideos.pro^
 ||getsex.fun^
 ||getsex.xxx^
@@ -18525,6 +18526,7 @@
 ||javsubindo.com^
 ||javsubindo.me^
 ||javsubindo.online^
+||javsubs.pro^
 ||javsun.net^
 ||javsxxx.com^
 ||javtape.site^
@@ -18563,6 +18565,7 @@
 ||javvideos.porn^
 ||javvideos.xyz^
 ||javvietnam.net^
+||javvip.blog^
 ||javvn.info^
 ||javvn.org^
 ||javvporn.com^
@@ -19684,6 +19687,7 @@
 ||lenlut.info^
 ||lenlut.net^
 ||lenlut.tv^
+||lenlutxx.blog^
 ||lenokat.net^
 ||lenporno.net^
 ||lenporno.red^
@@ -22156,6 +22160,7 @@
 ||mobporno.org^
 ||mobypicture.com^
 ||moclon.cc^
+||moclon.pro^
 ||modelcenter.jasmin.com^
 ||modeldb.net^
 ||modelhub.com^
@@ -25738,6 +25743,7 @@
 ||pheclip.com^
 ||pheclip.vip^
 ||pheonix.money^
+||phetnhau.com^
 ||phevkl.fun^
 ||phevkl.link^
 ||phica.eu^
@@ -25821,6 +25827,7 @@
 ||phimjav.club^
 ||phimjav.xyz^
 ||phimjavhd.pro^
+||phimjavsex.blog^
 ||phimkhongche.com^
 ||phimkk.com^
 ||phimkk.me^
@@ -25831,6 +25838,7 @@
 ||phimloanluan.org^
 ||phimloz.ws^
 ||phimmup.com^
+||phimmy.blog^
 ||phimnguoilon.info^
 ||phimnguoilon.online^
 ||phimnguoilon.xyz^
@@ -25869,6 +25877,7 @@
 ||phimsex.vip^
 ||phimsex1.net^
 ||phimsex102.net^
+||phimsex123.com^
 ||phimsex13.net^
 ||phimsex15.com^
 ||phimsex18a.net^
@@ -26022,6 +26031,7 @@
 ||phimsexteen.top^
 ||phimsexthailan.com^
 ||phimsexthailan.net^
+||phimsexthailan.vip^
 ||phimsextile.com^
 ||phimsextop.vip^
 ||phimsextop1.com^
@@ -26037,6 +26047,7 @@
 ||phimsexviet.one^
 ||phimsexviet.win^
 ||phimsexviet.xyz^
+||phimsexvietcd.com^
 ||phimsexvietnam.org^
 ||phimsexvietnam.vip^
 ||phimsexvietsub.cyou^
@@ -26064,6 +26075,7 @@
 ||phimthudam.com^
 ||phimtoico.com^
 ||phimtrantrui.com^
+||phimtrung.blog^
 ||phimvideosxxx.monster^
 ||phimvip.biz^
 ||phimx.xyz^
@@ -32243,6 +32255,7 @@
 ||sexdacbiet.pro^
 ||sexdam.top^
 ||sexdamvl.com^
+||sexdamvn.com^
 ||sexdarmowyfilmy.top^
 ||sexdate.nl^
 ||sexdatein.com^
@@ -32952,6 +32965,7 @@
 ||sexsubjav.pro^
 ||sexsubs.me^
 ||sexsubviet.pro^
+||sexsubvn.blog^
 ||sexsucces.com^
 ||sexsung.com^
 ||sexswingers.nl^
@@ -33228,6 +33242,7 @@
 ||sexviet88.net^
 ||sexviet88.top^
 ||sexviet88.xyz^
+||sexvietdam.blog^
 ||sexviethay.com^
 ||sexviethay.net^
 ||sexviethay.org^
@@ -33291,6 +33306,7 @@
 ||sexx-tube.com^
 ||sexxclips.com^
 ||sexxes.co.il^
+||sexxhay.vip^
 ||sexxhd.de^
 ||sexxhd.net^
 ||sexxi.club^
@@ -36619,6 +36635,7 @@
 ||tinyvirgins.cjb.net^
 ||tippelstraat.nl^
 ||tirnakdunya.com^
+||tit3x.com^
 ||tit4free.com^
 ||titbitsoftrivia.com^
 ||titfap.com^
@@ -37333,6 +37350,7 @@
 ||truyen2u.net^
 ||truyen321.net^
 ||truyen3x.vip^
+||truyen69.com^
 ||truyenc.com^
 ||truyencogiaothao.info^
 ||truyendam.org^
@@ -37903,6 +37921,7 @@
 ||tvenporno.com^
 ||tvhub.org^
 ||tvigle.ru^
+||tvlenlutxx.com^
 ||tvojepecko.cz^
 ||tvporn.cc^
 ||tvporn.net^
@@ -38898,6 +38917,7 @@
 ||viet69z.com^
 ||vietfun.me^
 ||vietimg.com^
+||vietjav.co.uk^
 ||vietnamese-porn.com^
 ||vietnamese-sex.com^
 ||vietnamporn.net^
@@ -39331,6 +39351,7 @@
 ||vlxvn.bond^
 ||vlxvn.com^
 ||vlxvn.fans^
+||vlxvn.skin^
 ||vlxvn.xin^
 ||vlxx-phimsex.com^
 ||vlxx-vip.com^
@@ -44677,7 +44698,9 @@
 ||xnhau.blog^
 ||xnhau.city^
 ||xnhau.io^
+||xnhau.meme^
 ||xnhau.moe^
+||xnhau.pub^
 ||xnightflight.com^
 ||xnjav.com^
 ||xnmodels.com^
@@ -45177,6 +45200,7 @@
 ||xpembed.me^
 ||xperteros.de^
 ||xpervmom.com^
+||xphim.co.uk^
 ||xphimsex.me^
 ||xphimsex.xyz^
 ||xphoto.name^

@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - piracy
 ! Description: Piracy / torrent sites
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 61287
+! Last modified: 2026-12-09 15:21 UTC
+! Entries: 61295
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0-123movies.com^
@@ -3692,6 +3692,7 @@
 ||animepictures.top^
 ||animepiece.org^
 ||animepill.com^
+||animepixellegends.org^
 ||animeplanetnet.edwardk.info^
 ||animeplus.id^
 ||animepreneurs.xyz^
@@ -3763,6 +3764,7 @@
 ||animetowns.xyz^
 ||animetradition.com^
 ||animetraebeats.com^
+||animetric.tech^
 ||animetricco.com^
 ||animetricgroup.com^
 ||animetrichub.com^
@@ -7515,7 +7517,6 @@
 ||cinefreak.co^
 ||cinefreak.in^
 ||cinefreak.link^
-||cinefreak.my^
 ||cinefreak.net^
 ||cinefreak.pro^
 ||cinefreak.store^
@@ -8300,6 +8301,7 @@
 ||cuevana3io.site^
 ||cuevana3k.lat^
 ||cuevana3k.pro^
+||cuevana3n.pro^
 ||cuevana3play.pro^
 ||cuevana3r.pro^
 ||cuevana3s.best^
@@ -8327,6 +8329,7 @@
 ||cuevanaplus.pro^
 ||cuevanapro.online^
 ||cuevanapro3.com^
+||cuevanaq.biz^
 ||cuevanas3.pro^
 ||cuevanaserie.com^
 ||cuevanathree.com^
@@ -9478,6 +9481,7 @@
 ||dizipal2162.com^
 ||dizipal2163.com^
 ||dizipal2164.com^
+||dizipal2165.com^
 ||dizipal2167.com^
 ||dizipal22.com^
 ||dizipal2200.com^
@@ -13274,7 +13278,6 @@
 ||fmovies4k.org^
 ||fmovies4k.pro^
 ||fmovies4k.xyz^
-||fmovies4u.biz^
 ||fmovies4u.live^
 ||fmovies4u.online^
 ||fmovies4u.org^
@@ -16901,7 +16904,6 @@
 ||hdmovie2.work^
 ||hdmovie2.ws^
 ||hdmovie2.xyz^
-||hdmovie2.yokohama^
 ||hdmovie20.art^
 ||hdmovie20.beer^
 ||hdmovie20.biz^
@@ -20225,6 +20227,7 @@
 ||kiss-anime.ws^
 ||kissanime.com.ru^
 ||kissanimes.tv^
+||kissasian.video^
 ||kisscartoon.ac^
 ||kisscartoon.info^
 ||kisscartoon.nz^
@@ -20990,6 +20993,7 @@
 ||kuiken.co^
 ||kukaj-to.cz^
 ||kukaj.io^
+||kukaj.me^
 ||kukaj.sk^
 ||kukaj.to^
 ||kukhniya-lordfilm.ru^
@@ -23760,7 +23764,6 @@
 ||lordfilm918es.lol^
 ||lordfilm91q.lol^
 ||lordfilm91s.lol^
-||lordfilm934.lat^
 ||lordfilm956.lol^
 ||lordfilm95tv.top^
 ||lordfilm96.lat^
@@ -23832,6 +23835,7 @@
 ||lordfilmaa5.lat^
 ||lordfilmaa6.lat^
 ||lordfilmaa7.lat^
+||lordfilmaaa.xyz^
 ||lordfilmaaa0.lat^
 ||lordfilmaab.biz^
 ||lordfilmaab.vu^
@@ -25416,6 +25420,7 @@
 ||lordfilmdsy.vu^
 ||lordfilmdta.lat^
 ||lordfilmdta.life^
+||lordfilmdtd.monster^
 ||lordfilmdtf.icu^
 ||lordfilmdtg.one^
 ||lordfilmdtu.lol^
@@ -26912,7 +26917,6 @@
 ||lordfilmgoroh.icu^
 ||lordfilmgorza.icu^
 ||lordfilmgos.lol^
-||lordfilmgothic.cfd^
 ||lordfilmgouv.life^
 ||lordfilmgov.icu^
 ||lordfilmgoy.biz^
@@ -35846,6 +35850,7 @@
 ||lordfilmzxt.live^
 ||lordfilmzxv.lol^
 ||lordfilmzyaq.live^
+||lordfilmzyel.best^
 ||lordfilmzyfp.lol^
 ||lordfilmzyh.lol^
 ||lordfilmzyiv.lat^
@@ -44064,7 +44069,6 @@
 ||phdteam.com^
 ||phiast-lordfilm.cfd^
 ||phimmoi.video^
-||phimmoichill.now^
 ||phimmoii.to^
 ||phineas-and-ferbv-lordfilm.ru^
 ||phineasandferb-lordfilme.ru^
@@ -44573,6 +44577,7 @@
 ||pohozhdenia-imperatora-lordfilm.ru^
 ||pohozhdeniya-imperatora-lordfilm3.ru^
 ||pohozhdeniya-imperatorra-lordfilm.ru^
+||point-blank.cc^
 ||point-breakia-lordfilm.ru^
 ||point-breakiu-lordfilm.ru^
 ||point-breakq-lordfilm.ru^
@@ -47419,6 +47424,7 @@
 ||se7eno-lordfilm.ru^
 ||se7enr-lordfilm.ru^
 ||seanime.rahim.app^
+||seanimemobile.com^
 ||search-torrent.com^
 ||searchcracks.com^
 ||seasonvar.ru^
@@ -51129,6 +51135,7 @@
 ||streamingcommunityz.buzz^
 ||streamingcommunityz.cam^
 ||streamingcommunityz.cards^
+||streamingcommunityz.care^
 ||streamingcommunityz.casa^
 ||streamingcommunityz.cash^
 ||streamingcommunityz.cc^
@@ -51190,6 +51197,7 @@
 ||streamingcommunityz.ooo^
 ||streamingcommunityz.org^
 ||streamingcommunityz.party^
+||streamingcommunityz.photos^
 ||streamingcommunityz.place^
 ||streamingcommunityz.pro^
 ||streamingcommunityz.qpon^
@@ -54071,7 +54079,6 @@
 ||torrentdosfilmes3.site^
 ||torrentdosfilmes3.xyz^
 ||torrentdosfilmes4.com^
-||torrentdosfilmeshd.site^
 ||torrentdosfilmeshd4.net^
 ||torrentdownload.ch^
 ||torrentdownload.info^
@@ -55189,6 +55196,7 @@
 ||totalsporteki.uno^
 ||totalsportekk.is^
 ||totalsportekk.pro^
+||totalsportekl.online^
 ||totalsporteklive.net^
 ||totalsporteks.link^
 ||totalsporteks.net^

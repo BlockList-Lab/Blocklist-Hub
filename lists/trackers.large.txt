@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 151727
+! Last modified: 2026-12-09 15:21 UTC
+! Entries: 151723
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -16897,7 +16897,6 @@
 ||app-test.mywaggle.com^
 ||app-test.nala.money^
 ||app-test.planstr.com^
-||app-test.playtally.com^
 ||app-test.thestaxapp.com^
 ||app-uat.latrobehealth.com.au^
 ||app-uat.navyhealth.com.au^
@@ -40180,7 +40179,6 @@
 ||dcs.esprit.com^
 ||dcs.esprit.cz^
 ||dcs.esprit.de^
-||dcs.esprit.dk^
 ||dcs.esprit.eu^
 ||dcs.esprit.fr^
 ||dcs.esprit.hk^
@@ -60745,7 +60743,6 @@
 ||furiamusicrecords.net.daraz.com^
 ||furkanww2fs-pub-img.admin-silver-cicd.tt-qe5.omtrdc.net^
 ||furla.net.daraz.com^
-||furnituredl.istaging.co^
 ||fusionmarketing.tt.omtrdc.net^
 ||fut.mondo.link^
 ||futeboldesabao.licitei.com.br^
@@ -67580,7 +67577,6 @@
 ||hhf3t8n9b320530k.net.daraz.com^
 ||hhf3t8n9b320530k.partner-pay.net.daraz.com^
 ||hhglobal.actonservice.com^
-||hht8m6w8mnug.quine.sh^
 ||hhutzzd3kan9im2o.net.daraz.com^
 ||hi.dfmedicoesthetique.com^
 ||hi.genpy.org^
@@ -82641,6 +82637,7 @@
 ||load.dwmz.protect.tm^
 ||load.dwmz.register.domains^
 ||load.dzzzwkgr.torn.com^
+||load.e.apostadinho1.com^
 ||load.e.thefabers.de^
 ||load.e.theglod.com^
 ||load.e2.capitalandgrowth.org^
@@ -94663,6 +94660,7 @@
 ||m.policylayer.com^
 ||m.privdot.com^
 ||m.promo.ly^
+||m.promoly.com^
 ||m.providers.alto.com^
 ||m.publicsectornetwork.com^
 ||m.punchpass.com^
@@ -110101,7 +110099,6 @@
 ||ns1-car21c-f8.net.daraz.com^
 ||ns1.acc-twtelecom.net.daraz.com^
 ||ns1.api-docsviviotech.net.daraz.com^
-||ns1.happ.social^
 ||ns1.node-viviotech.net.daraz.com^
 ||ns10-apac-cfw-c2s-01-n6x026.net.daraz.com^
 ||ns10-application-spring.net.daraz.com^
@@ -115925,7 +115922,6 @@
 ||qc.qualicocommunitieswinnipeg.com^
 ||qc1h31e8g3zj5q1c.net.daraz.com^
 ||qcbcgeuak8ozqs50.net.daraz.com^
-||qceyjl.cellularoutfitter.com^
 ||qd2hvqw096vffkit.emails.net.daraz.com^
 ||qdhx0tdrxxmqel5o.net.daraz.com^
 ||qezfer.motelamiio.com^
@@ -132295,7 +132291,6 @@
 ||touploadat-r-ln-1.net.daraz.com^
 ||touring26stagingpdfslink.net.daraz.com^
 ||tourism.net.brillen.de^
-||tourism.visitorlando.com^
 ||tourismandeventsquee.tt.omtrdc.net^
 ||tourismaustralia.tt.omtrdc.net^
 ||tourismeqc.net.daraz.com^
@@ -147182,6 +147177,7 @@
 ||www2.68travel.com^
 ||www2.carte-gr.total.fr^
 ||www2.dws-global.com^
+||www2.edgenuity.com^
 ||www2.extensis.com^
 ||www2.periwig.group^
 ||www2.quickbooks.co.uk^
