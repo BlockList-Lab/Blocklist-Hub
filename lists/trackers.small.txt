@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 40849
+! Last modified: 2026-12-10 17:10 UTC
+! Entries: 40840
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -4519,6 +4519,7 @@
 ||adj.st^
 ||adl.bankofthewest.com^
 ||adl.kkguan.com^
+||adless.io^
 ||adm.adminstrumentengineering.com.au^
 ||admeasure.hh-online.jp^
 ||admin.academyforconsciousleadership.net^
@@ -4706,6 +4707,7 @@
 ||aec-target.telenet.be^
 ||aecid.santanderbank.com^
 ||aeewjq.dr-vegefru.com^
+||aegis.trovo.live^
 ||aehudh.rakumachi.jp^
 ||aem-collector.daumkakao.io^
 ||aeotgu.asi-reisen.de^
@@ -5142,7 +5144,6 @@
 ||analytics.codigo.se^
 ||analytics.cognyte.com^
 ||analytics.combatefreestyle.com^
-||analytics.competitoor.com^
 ||analytics.conad.it^
 ||analytics.concorsicartoonito.it^
 ||analytics.contentexchange.me^
@@ -6420,7 +6421,6 @@
 ||app.tsongascenter.com^
 ||app.tuckerciviccenter.com^
 ||app.tulanegreenwave.com^
-||app.tulsahurricane.com^
 ||app.tutorela.com^
 ||app.tysoncenter.com^
 ||app.uabsports.com^
@@ -6467,7 +6467,6 @@
 ||app.wsop.ca^
 ||app.wsucougars.com^
 ||app.wudju.de^
-||app.wvusports.com^
 ||app.www-102.aig.com^
 ||app.xlcenter.com^
 ||app.yolda.com^
@@ -11532,7 +11531,6 @@
 ||efbenj.adorebeauty.com.au^
 ||effervescentvista.com^
 ||efficiency.nl.visma.com^
-||efficiency.visma.com^
 ||efficiency.visma.dk^
 ||efficiency.visma.fi^
 ||efficiency.visma.lv^
@@ -13658,7 +13656,6 @@
 ||globalorders.net^
 ||globalsolutions.risk.lexisnexis.com^
 ||globo-ab.globo.com^
-||glookup.info^
 ||gloriousbeef.com^
 ||glowingmeadow.com^
 ||glue.evansadhesive.com^
@@ -24259,6 +24256,7 @@
 ||paleleaf.com^
 ||palramamericas.actonservice.com^
 ||pamelarandom.com^
+||pampopholf.com^
 ||pandg.tapad.com^
 ||panickypancake.com^
 ||panoramicplane.com^
@@ -25139,7 +25137,6 @@
 ||pxjkbj.bostonproper.com^
 ||pxl.knam.pro^
 ||pxlgnpgecom-a.akamaihd.net^
-||pxlnow.in^
 ||pxmzlk.redfin.com^
 ||pxsg.pandora.com^
 ||pxvlcc.crocs.fr^
@@ -27635,7 +27632,6 @@
 ||sentinelbi.com^
 ||sentinelp.com^
 ||sentry.siepomaga.pl^
-||seo-trace.top^
 ||seo.tkc110.jp^
 ||sep02.hinagiku-life.jp^
 ||sephora-qa.branch.rocks^
@@ -34012,7 +34008,6 @@
 ||t.budweisergardens.com^
 ||t.bushnell.org^
 ||t.buyist.app^
-||t.byutickets.com^
 ||t.bztest.origin.com.au^
 ||t.c4tw.net^
 ||t.calbears.com^
@@ -34266,7 +34261,6 @@
 ||t.whartoncenter.com^
 ||t.wiz.meilleurtaux.com^
 ||t.wsucougars.com^
-||t.wvusports.com^
 ||t.xlcenter.com^
 ||t.xolairhcp.com^
 ||t.xtreamarena.com^
@@ -34771,6 +34765,7 @@
 ||tepatonol.com^
 ||teracom.actonservice.com^
 ||teraes.hgreg.com^
+||tercabilis.info^
 ||terradatum.actonservice.com^
 ||terriblethumb.com^
 ||tesla-fortytwo.landing.ni.com^
@@ -34916,7 +34911,6 @@
 ||thesoulbrand.com^
 ||thesource.black.news^
 ||thesuccessstars.actonservice.com^
-||thewavebeats.com^
 ||thhesw.tre.it^
 ||thialfi.net.anwalt.de^
 ||thingsafterthought.com^
@@ -37359,7 +37353,6 @@
 ||treatoceans.com^
 ||trecker.aklamio.com^
 ||treeoflifecenterus.actonservice.com^
-||trelleborg.tecs1.com^
 ||tremendousplastic.com^
 ||tremendoustime.com^
 ||trends.newsmaxwidget.com^
@@ -37604,7 +37597,6 @@
 ||trk.novelis.com^
 ||trk.nrn.com^
 ||trk.nuernberger.com^
-||trk.nuernberger.de^
 ||trk.nuernberger.digital^
 ||trk.nvenergy.com^
 ||trk.oberdorferpumps.com^
@@ -38571,7 +38563,6 @@
 ||uyivht.robertgraham.us^
 ||uylodc.ecosa.com.au^
 ||uyupgd.goalzero.com^
-||uz-analysis.akamaized.net^
 ||uzd1.madeindesign.com^
 ||uzevnf.realtystore.com^
 ||uzhobt.wholesalemarine.com^

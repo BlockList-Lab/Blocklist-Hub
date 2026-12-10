@@ -1,6 +1,6 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-12-09 15:21 UTC
+! Last modified: 2026-12-10 17:10 UTC
 ! Entries: 4332
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
@@ -345,6 +345,7 @@
 ||989bet.com^
 ||98win.com^
 ||9911789.com^
+||9966789.com^
 ||99994y.com^
 ||99bet.com^
 ||99vina.club^
@@ -1303,7 +1304,6 @@
 ||etipos.sk^
 ||etopaz.az^
 ||etoto.pl^
-||eu88.bet^
 ||eu9vietnam.com^
 ||eu9vn.com^
 ||eu9vn1.com^

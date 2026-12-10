@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-09 15:21 UTC
-! Entries: 48187
+! Last modified: 2026-12-10 17:10 UTC
+! Entries: 48186
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -22036,7 +22036,6 @@
 ||mmfsexvideo.com^
 ||mmlive.link^
 ||mmlive.live^
-||mmlive.one^
 ||mmliveapp.top^
 ||mmmature.com^
 ||mmofreesex.games^
@@ -34526,6 +34525,7 @@
 ||sss.pics^
 ||sss.xxx^
 ||sss828.welovecpa.com^
+||sssexxx.net^
 ||sssh.com^
 ||sssiindia.com^
 ||st.tubecorporate.com^
@@ -38560,7 +38560,6 @@
 ||videochat-18.com^
 ||videochaterotico.com^
 ||videoclubusa.com^
-||videocoroas.com^
 ||videodesexo.blog^
 ||videodirectory10.info^
 ||videodomain.icu^
@@ -39394,7 +39393,6 @@
 ||vlxx.moe^
 ||vlxx.moi^
 ||vlxx.money^
-||vlxx.ms^
 ||vlxx.mx^
 ||vlxx.net^
 ||vlxx.network^
@@ -43876,6 +43874,7 @@
 ||x.pornomuza.xyz^
 ||x.uzb-porno.link^
 ||x.videos.com^
+||x.xphim.co.uk^
 ||x1080hd.com^
 ||x10porn.com^
 ||x12m3a04hc7n6pk.com^
@@ -45200,7 +45199,6 @@
 ||xpembed.me^
 ||xperteros.de^
 ||xpervmom.com^
-||xphim.co.uk^
 ||xphimsex.me^
 ||xphimsex.xyz^
 ||xphoto.name^
@@ -47986,6 +47984,7 @@
 ||zexvids.com^
 ||zgranarodzina.eu^
 ||zh.stripchat.com^
+||zh.videocoroas.com^
 ||zhahach.xyz^
 ||zhaoporn.com^
 ||zhentube.com^

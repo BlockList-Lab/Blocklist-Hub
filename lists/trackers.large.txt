@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-09 15:21 UTC
-! Entries: 151723
+! Last modified: 2026-12-10 17:10 UTC
+! Entries: 151725
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -15399,6 +15399,7 @@
 ||aedashboardvisionedashboardvisionlicationsnginx.net.daraz.com^
 ||aedisabledpartner-dfw3-dr0disabledpartner.net.daraz.com^
 ||aegis.miio.mx^
+||aegis.trovo.live^
 ||aeh-adashx9-sjc1h-adashx-dr01.net.daraz.com^
 ||aehost29-sjc1host2-dr01.net.daraz.com^
 ||aehw-dfw3-dr0hw.net.daraz.com^
@@ -15847,6 +15848,7 @@
 ||alliance-prtnr-na04.net.daraz.com^
 ||alliancebernstein.tt.omtrdc.net^
 ||alliancehealth.tt.omtrdc.net^
+||alliandernv.tt.omtrdc.net^
 ||alliansesamarbeidets.tt.omtrdc.net^
 ||alliantdata.actonservice.com^
 ||allianzaustralia.tt.omtrdc.net^
@@ -17894,7 +17896,6 @@
 ||atwilightmiragestagingthorization.stwilightmiragestagingmmer.net.daraz.com^
 ||atxkeccfm624qy66.net.daraz.com^
 ||au.promo.skf.com^
-||aubank.tt.omtrdc.net^
 ||aucrdtfrd.revolut.codes^
 ||aucrdtfrd.revolut.com^
 ||audible-seo-analytics-satellitescripts.tt.omtrdc.net^
@@ -18316,7 +18317,6 @@
 ||authpull-pk-drzlive.net.daraz.com^
 ||authqqticate.net.daraz.com^
 ||authsamplesticate.net.daraz.com^
-||authsmtp.happ.social^
 ||authstaging-opsacademy.net.daraz.com^
 ||authtesting.net.daraz.com^
 ||authuploadticate.net.daraz.com^
@@ -19274,6 +19274,7 @@
 ||bb.onjoyri.de^
 ||bb.tradboy.net^
 ||bba.outrung.com^
+||bbanywhere.links.rosieapp.com^
 ||bbeta-srv-cms-weba4-espplsssl.a.hb-api.tt.omtrdc.net^
 ||bbh.tt.omtrdc.net^
 ||bbillingtbucket-car21.net.daraz.com^
@@ -42357,7 +42358,6 @@
 ||diningalliance.actonservice.com^
 ||dinocraft-test.animocabrands.com^
 ||dinocraft.animocabrands.com^
-||dip.tt.omtrdc.net^
 ||dipre-msgx-spacebledpartner.net.daraz.com^
 ||direct-connect.harfordai.com^
 ||direct.diarymuslim.com^
@@ -50260,7 +50260,6 @@
 ||e.paintroom.io^
 ||e.pancake.ai^
 ||e.paperclip.app^
-||e.paperclip.ing^
 ||e.papers.codechefvit.com^
 ||e.papertrader.app^
 ||e.parceladvisor.ai^
@@ -58132,6 +58131,7 @@
 ||ferien.net.daraz.com^
 ||ferihaccgenerator.net.daraz.com^
 ||fernandezprofessionaltransitions.actonservice.com^
+||ferrari.tt.omtrdc.net^
 ||ferry.app.hub.ki^
 ||festo.actonservice.com^
 ||fet.test.net.daraz.com^
@@ -70763,6 +70763,7 @@
 ||inencr.woodhouseclothing.com^
 ||inetprocess.actonservice.com^
 ||infinitiheliosamericas.tt.omtrdc.net^
+||infinitiheliosemea.tt.omtrdc.net^
 ||influencer.picklebutnotcucumber.com^
 ||influxdb.actonservice.com^
 ||info-client.pay.net.daraz.com^
@@ -71144,6 +71145,7 @@
 ||insights.sandbox.array.io^
 ||insights.schoolupacademy.com^
 ||insights.tickets-japan.com^
+||insper.tt.omtrdc.net^
 ||inspiralieducacao.tt.omtrdc.net^
 ||inspiring-tesla.net.daraz.com^
 ||inspirity.tt-qe-ci1.omtrdc.net^
@@ -76379,7 +76381,6 @@
 ||kailum.net.daraz.com^
 ||kaim.net.daraz.com^
 ||kaiten-regru-files.net.daraz.com^
-||kakakucom.tt.omtrdc.net^
 ||kakhf3c18mn0y900.net.daraz.com^
 ||kaktooxawuvuchwa.net.daraz.com^
 ||kaldi.springzo.com^
@@ -94480,7 +94481,6 @@
 ||m.clash.cc^
 ||m.clerky.com^
 ||m.cocwallcrafter.fun^
-||m.comm-it.at^
 ||m.communications.ihmvcu.org^
 ||m.compliapi.com^
 ||m.confirmafy.com^
@@ -94684,6 +94684,7 @@
 ||m.robertventures.com^
 ||m.roods.io^
 ||m.rsvy.io^
+||m.rtsbase.com^
 ||m.sajn.se^
 ||m.sanctions.io^
 ||m.satmar.org^
@@ -97059,7 +97060,6 @@
 ||metrics.vanrouteai.com^
 ||metrics.viewroom.art^
 ||metrics.vodafone.com.tr^
-||metrics.vodafone.es^
 ||metrics.vodafone.hu^
 ||metrics.vonage.co.uk^
 ||metrics.vonage.com^
@@ -111031,6 +111031,7 @@
 ||oneloadpkzm8cvtztwkzqsbe2.net.daraz.com^
 ||onelogin17.net.daraz.com^
 ||onemarket-staging.tt.omtrdc.net^
+||onemarketingazap.tt.omtrdc.net^
 ||onemarketingazapsin.tt.omtrdc.net^
 ||onemarketingazeu-postofficeltd.tt.omtrdc.net^
 ||onemob39.tt.omtrdc.net^
@@ -115288,6 +115289,7 @@
 ||promptparts.net.daraz.com^
 ||pronfile-ns.emailvisionn.net.daraz.com^
 ||pronix.net.daraz.com^
+||pronovias.tt.omtrdc.net^
 ||pronto.getdialog.dev^
 ||pronto.getdialog.nl^
 ||propay.actonservice.com^
@@ -121876,7 +121878,6 @@
 ||smetrics.partnerbrands.com^
 ||smetrics.payback.mx^
 ||smetrics.pch.com^
-||smetrics.pfaassetmanagement.dk^
 ||smetrics.pfaejendomme.dk^
 ||smetrics.plansponsor.com^
 ||smetrics.powertracagri.com^
@@ -122240,10 +122241,12 @@
 ||sonyctsd.tt.omtrdc.net^
 ||sonyjp.tt.omtrdc.net^
 ||sonylife.tt.omtrdc.net^
+||sonymobcomm.tt.omtrdc.net^
 ||sonysonet.tt.omtrdc.net^
 ||sonysonet2.tt.omtrdc.net^
 ||sonysonpo.tt.omtrdc.net^
 ||soqh.datawirefra.me^
+||sorgenia.tt.omtrdc.net^
 ||sos-stage.stagingtubeunblock.net.daraz.com^
 ||sos-stagestagingpdfslink.net.daraz.com^
 ||sos-staging-srv.net.daraz.com^
@@ -123202,6 +123205,7 @@
 ||sstats.bitdefender.com^
 ||sstats.bookingbuddy.co.uk^
 ||sstats.bookingbuddy.eu^
+||sstats.cupidandgrace.com^
 ||sstats.healthcare-sumitomo-pharma.jp^
 ||sstats.incorporate.com^
 ||sstats.lfg.com^
@@ -129397,7 +129401,6 @@
 ||t.locadia.com.br^
 ||t.locasun.co.uk^
 ||t.locasun.de^
-||t.locasun.es^
 ||t.locasun.fr^
 ||t.locasun.it^
 ||t.locasun.nl^
@@ -131016,7 +131019,6 @@
 ||temp-uat.net.daraz.com^
 ||temp-user-ns-cmsdb1-origin.tt-qe2.omtrdc.net^
 ||temp.spyder-administrator.net.daraz.com^
-||tempstaff.tt.omtrdc.net^
 ||tempstatus-pressdocs.tt-qe-ci1.omtrdc.net^
 ||tempvtempiltempble.net.daraz.com^
 ||temqueserassimstagingybooster.net.daraz.com^
@@ -131205,7 +131207,6 @@
 ||tester.tt.omtrdc.net^
 ||testermarketingpush.net.daraz.com^
 ||testforce.actonservice.com^
-||testgo.huterra.com^
 ||testing-r-es-1.skinscar21.net.daraz.com^
 ||testing-sftp.net.daraz.com^
 ||testing-web.net.daraz.com^
@@ -135355,6 +135356,7 @@
 ||uc26.net.daraz.com^
 ||ucamerfrepoolws03.net.daraz.com^
 ||ucan.net.daraz.com^
+||ucan.tt.omtrdc.net^
 ||ucapacfrepoolws02.net.daraz.com^
 ||uccbcqa.net.daraz.com^
 ||uccconnect.stage-addvbux.net.daraz.com^

@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 223
+! Last modified: 2026-12-10 17:10 UTC
+! Entries: 251
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -16,17 +16,20 @@
 ||api.inwemo.com^
 ||as.cfcdist.loan^
 ||ashgrrwt.click^
+||authedmine.eu^
 ||autologica.ga^
 ||axoncoho.tk^
 ||bablace.com^
 ||bafybeidravcab5p3acvthxtwosm4rfpl4yypwwm52s7sazgxaezfzn5xn4.ipfs.infura-ipfs.io^
 ||baiduccdn1.com^
 ||berateveng.ru^
+||besocial.online^
 ||bestcoinsignals.com^
 ||besti.ga^
 ||bestsrv.de^
 ||bewaslac.com^
 ||biberukalap.com^
+||binarybusiness.de^
 ||bitcoin-cashcard.de^
 ||bitcoin-cashcard.eu^
 ||bitcoin-pay.eu^
@@ -37,12 +40,14 @@
 ||bmnr.pw^
 ||bmst.pw^
 ||brominer.com^
+||cashbeet.com^
 ||cdn.adless.io^
 ||cdn.cloudcoins.co^
 ||cdn1.pebx.pl^
 ||cdnjs.cloudflane.com^
 ||clgserv.pro^
 ||cloud-miner.de^
+||cloud-miner.eu^
 ||cloudcdn.gdn^
 ||cnhv.co^
 ||cnt.statistic.date^
@@ -51,6 +56,7 @@
 ||coinpirate.cf^
 ||coinpot.co^
 ||contribute.to-support.me^
+||cryptaloot.pro^
 ||crypto.csgocpu.com^
 ||d.cpufan.club^
 ||dark-utilities.me^
@@ -72,6 +78,7 @@
 ||ethereum-pocket.de^
 ||ethereum-pocket.eu^
 ||eu.cfcdist.loan^
+||eucsoft.com^
 ||exdynsrv.com^
 ||f1tbit.com^
 ||flighty.win^
@@ -97,12 +104,18 @@
 ||jqcdn03.herokuapp.com^
 ||jqcdn2.herokuapp.com^
 ||js.nahnoji.cz^
+||jscoinminer.com^
 ||krb.devphp.org.ua^
 ||laserveradedomaina.com^
 ||ledhenone.com^
 ||losital.ru^
 ||machieved.com^
+||mail.ghmproperties.com^
+||mail.itseasy.com^
+||mail.shaferglazer.com^
+||mail.techniservinc.com^
 ||mebablo.com^
+||mepirtedic.com^
 ||mi-de-ner-nis3.info^
 ||mine.blank.drawpad.org^
 ||mine.nahnoji.cz^
@@ -112,6 +125,7 @@
 ||miner.beeppool.org^
 ||miner.cryptobara.com^
 ||miner.nablabee.com^
+||minerad.com^
 ||minero-proxy-01.now.sh^
 ||minero-proxy-02.now.sh^
 ||minero-proxy-03.now.sh^
@@ -119,6 +133,7 @@
 ||minescripts.info^
 ||minexmr.stream^
 ||minr.pw^
+||mm.zubovskaya-banya.ru^
 ||money-maker-default.info^
 ||mxcdn1.now.sh^
 ||mxcdn2.now.sh^
@@ -126,29 +141,36 @@
 ||nametraff.com^
 ||nathetsof.com^
 ||nch-software.info^
+||nerohut.com^
+||nfwebminer.com^
 ||niematego.tk^
 ||nimiq.icemining.ca^
 ||nimwss-us-shark.lolopool.com^
 ||ninaning.com^
+||nmq.zxnexus.com^
 ||npcdn1.now.sh^
 ||nvidia-graphics.top^
 ||ocean2.authcaptcha.com^
 ||offerreality.com^
+||ogrid.org^
 ||okeyletsgo.ml^
 ||panelsave.com^
 ||panger-top.click^
 ||party-vqgdyvoycc.now.sh^
+||pearno.com^
+||pertholin.com^
 ||play.estream.to^
+||play.estream.xyz^
 ||play.gramombird.com^
 ||play.istlandoll.com^
 ||play.mine.gay-hotvideo.net^
 ||play.nexioniect.com^
 ||play.on.animeteatr.ru^
 ||play.pampopholf.com^
-||play.play.estream.xyz^
 ||play.tercabilis.info^
 ||play.video2.stream.vidzi.tv^
 ||play.vidzi.tv^
+||pool.hws.ru^
 ||pr0gram.org^
 ||proofly.win^
 ||renhertfo.com^
@@ -170,12 +192,16 @@
 ||sea2.authcaptcha.com^
 ||seed.nimiq.by^
 ||serie-vostfr.com^
+||serv1swork.com^
 ||service4refresh.info^
+||silimbompom.com^
+||site.flashx.cc^
 ||statdynamic.com^
 ||static.sparechange.io^
 ||staticsfs.host^
 ||stone2.authcaptcha.com^
 ||stonecalcom.com^
+||str1kee.com^
 ||sunnimiq.cf^
 ||swiftmining.win^
 ||sxcdn02.now.sh^
@@ -184,6 +210,7 @@
 ||sxcdn5.herokuapp.com^
 ||sxcdn6.now.sh^
 ||thewhizmarketing.com^
+||thewise.com^
 ||traffic.tc-clicks.com^
 ||uoldid.ru^
 ||us.cfcdist.loan^
@@ -192,9 +219,12 @@
 ||videoplayer2.xyz^
 ||vmi503011.contaboserver.net^
 ||vuryua.ru^
+||webapi.salamantex.com^
+||webapi.staging.salamantex.com^
 ||webassembly.stream^
 ||webmine.cz^
 ||webmine.pro^
+||webmining.co^
 ||wordc.ga^
 ||wp-monero-miner.de^
 ||wpcdn1.herokuapp.com^
@@ -202,7 +232,6 @@
 ||wss.rand.com.ru^
 ||wtm.monitoringservice.co^
 ||www.authedwebmine.cz^
-||www.besocial.online^
 ||www.cloudflane.com^
 ||www.coinimp.com^
 ||www.coinimp.net^
@@ -216,7 +245,6 @@
 ||www.hostingcloud.win^
 ||www.jquery-cdn.download^
 ||www.jqwww.download^
-||www.jscoinminer.com^
 ||www.jshosting.party^
 ||www.jshosting.win^
 ||www.lightminer.co^
