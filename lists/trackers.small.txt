@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-10 17:10 UTC
-! Entries: 40840
+! Last modified: 2026-12-11 18:35 UTC
+! Entries: 40867
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -4903,6 +4903,7 @@
 ||allstarfg.actonservice.com^
 ||allsunflowers.com^
 ||allthelogs.com^
+||alltypo.com^
 ||alluringbucket.com^
 ||allycoop.com^
 ||almalasers.actonservice.com^
@@ -5745,6 +5746,7 @@
 ||app.advertisingsolutions.att-mail.com^
 ||app.aksent.ai^
 ||app.albrt.co^
+||app.allyos.com^
 ||app.almosafer.com^
 ||app.almutawapharmacies.com^
 ||app.ammanmart.com^
@@ -5916,6 +5918,7 @@
 ||app.fans.wolveslynx.com^
 ||app.fashalot.com^
 ||app.favorited.com^
+||app.feedacat.com^
 ||app.feedadog.com^
 ||app.fightingillini.com^
 ||app.fightingirish.com^
@@ -6041,6 +6044,7 @@
 ||app.hocngoainguhieuqua.com^
 ||app.hokiesports.com^
 ||app.holdstation.com^
+||app.homelocatorapp.com^
 ||app.homoola.com^
 ||app.hornettickets.csus.edu^
 ||app.hotdoc.com.au^
@@ -6242,6 +6246,7 @@
 ||app.payomatic.com^
 ||app.payon.mn^
 ||app.pbr.com^
+||app.pdf.ac^
 ||app.pennathletics.com^
 ||app.pethoops.com^
 ||app.pickwin.net^
@@ -6393,6 +6398,7 @@
 ||app.thefishercenter.com^
 ||app.themaven.net^
 ||app.thestaxapp.com^
+||app.thetimes.link^
 ||app.thetriviabar.com^
 ||app.thexlife.co^
 ||app.thisiscleveland.com^
@@ -6511,6 +6517,7 @@
 ||applink.discuss.com.hk^
 ||applink.eventable.com^
 ||applink.flipboard.com^
+||applink.fun88906.com^
 ||applink.get-a-way.com^
 ||applink.getbambu.com^
 ||applink.getconfide.com^
@@ -7610,8 +7617,10 @@
 ||branch-sl-qc.trycircle.com^
 ||branch-stage.jisp.com^
 ||branch-test.locationlabs.com^
+||branch-test.rejuvenan.com^
 ||branch-test.step.com^
 ||branch-test.tbal.io^
+||branch-titan.rejuvenan.com^
 ||branch-tradie.hipages.com.au^
 ||branch-uutisvahti.yle.fi^
 ||branch-ylefi.yle.fi^
@@ -7720,6 +7729,7 @@
 ||brbristoltruckrentals.eccocar.com^
 ||brc.aigrammar.net^
 ||brc.emails.rakuten.com^
+||brc.englishdict.cc^
 ||brc.englishtimes.cc^
 ||brc.hellotalk.com^
 ||brc.languageclass.cc^
@@ -8852,7 +8862,6 @@
 ||conduit.redfast.com^
 ||conf.optum.com^
 ||confe.dc.oppomobile.com^
-||conference.all-energy.com.au^
 ||conference.flsmidth.com^
 ||conferences.cigna.com^
 ||conff.dc.oppomobile.com^
@@ -10396,6 +10405,7 @@
 ||deeplink.app.notarycam.com^
 ||deeplink.aspiration.com^
 ||deeplink.autotrader.com.au^
+||deeplink.dashnow.my^
 ||deeplink.estheticon.com^
 ||deeplink.gocover.co.za^
 ||deeplink.goodmeasures.com^
@@ -10849,6 +10859,7 @@
 ||dispeldesign.com^
 ||displaymaxmerchandising.actonservice.com^
 ||distantflame.com^
+||distiller.kano.link^
 ||distribution.provenpharma.com^
 ||distributionpocket.com^
 ||distributiontomatoes.com^
@@ -11484,7 +11495,6 @@
 ||edge.seriesplus.com^
 ||edge.sheffieldfinancial.com^
 ||edge.stacktv.ca^
-||edge.staging.fullstory.com^
 ||edge.sterlingcapital.com^
 ||edge.teletoonplus.ca^
 ||edge.treehousetv.com^
@@ -12505,6 +12515,7 @@
 ||events.chaordicsystems.com^
 ||events.cigna.com^
 ||events.coface.com^
+||events.easyterra.com^
 ||events.elliemae.com^
 ||events.engage.cebglobal.com^
 ||events.executiveboard.com^
@@ -12819,6 +12830,7 @@
 ||fetch.gethuan.com^
 ||feuqzl.woolrich.com^
 ||fewkittens.com^
+||ff.pdf.ac^
 ||ffr.actonservice.com^
 ||ffrmel.gerryweber.com^
 ||ffrmwn.musinsa.com^
@@ -13304,6 +13316,7 @@
 ||g12083144435.co^
 ||g12281228770.co^
 ||g1be.swisslife-direct.fr^
+||g2048.rgluk.com^
 ||g2575096355.co^
 ||g2insights-cdn.azureedge.net^
 ||g4p.redtram.com^
@@ -13561,6 +13574,7 @@
 ||get.yugengamers.com^
 ||getapp.eltiempo.es^
 ||getapp.joinleaf.com^
+||getapp.keepy.me^
 ||getapp.marinemax.com^
 ||getapp.myhappyforce.com^
 ||getapp.priceza.com^
@@ -13766,6 +13780,7 @@
 ||go.cargotec.com^
 ||go.carlisleft.com^
 ||go.carrefourclub.co.il^
+||go.cb-w.com^
 ||go.century21.fr^
 ||go.cf.labanquepostale.fr^
 ||go.channel.io^
@@ -14017,6 +14032,7 @@
 ||go.onefc.com^
 ||go.ortholive.com^
 ||go.ovsoftware.nl^
+||go.palpita.net^
 ||go.panda-click.com^
 ||go.panda.sa^
 ||go.pardot.com^
@@ -16449,6 +16465,7 @@
 ||inspire.ubmfashion.com^
 ||inspirebees.com^
 ||instagram.xx.fbcdn.net.iberostar.com^
+||install.ibeor.com^
 ||install.mushroomgui.de^
 ||install.orderwork.online^
 ||install.ottoradio.com^
@@ -16896,6 +16913,7 @@
 ||join.lapse.app^
 ||join.listmakerapp.com^
 ||join.magicfashionevents.com^
+||join.motion-app.com^
 ||join.myfashionevents.com^
 ||join.newtrina.com^
 ||join.opencare.com^
@@ -17333,6 +17351,7 @@
 ||l.player.ooyala.com^
 ||l.pleinevie.fr^
 ||l.post2b.com^
+||l.prk.bz^
 ||l.psychologies.com^
 ||l.redcross.or.ke^
 ||l.rovo.co^
@@ -17342,6 +17361,7 @@
 ||l.sports.fr^
 ||l.sqrrl.in^
 ||l.support.canva.com^
+||l.supremapoker.net^
 ||l.t.domain.com.au^
 ||l.telestar.fr^
 ||l.thumbtack.com^
@@ -17648,6 +17668,7 @@
 ||link.ag.fan^
 ||link.aioremote.net^
 ||link.aira.io^
+||link.airfarm.io^
 ||link.alan.com^
 ||link.alerts.busuu.app^
 ||link.allyapp.com^
@@ -17905,6 +17926,7 @@
 ||link.kofiz.ru^
 ||link.kogan.com^
 ||link.kulina.id^
+||link.lcdg.io^
 ||link.lead-out-app-staging.specialized.com^
 ||link.lead-out-app.specialized.com^
 ||link.legapass.com^
@@ -18136,6 +18158,7 @@
 ||link.tigerhall.com^
 ||link.tigerhall.isdemo.se^
 ||link.tillfinancial.io^
+||link.togaapp.com^
 ||link.tomoloyalty.com^
 ||link.tomoloyaltysg.com^
 ||link.touchtunes.com^
@@ -18168,6 +18191,7 @@
 ||link.viivio.io^
 ||link.viska.com^
 ||link.voiapp.io^
+||link.volt.app^
 ||link.vozzi.app^
 ||link.wagerlab.app^
 ||link.wait.nl^
@@ -19421,7 +19445,6 @@
 ||marketing.championsales.com^
 ||marketing.chancefinancialgroup.com^
 ||marketing.charityfirst.com^
-||marketing.charliebaggsinc.com^
 ||marketing.chemometec.com^
 ||marketing.cheyenne.org^
 ||marketing.choosechicago.com^
@@ -22707,6 +22730,7 @@
 ||mobiletest.aspensnowmass.com^
 ||mobilize.tupinambaenergia.com.br^
 ||mobuppsweb.online^
+||mobwars-alternate.kano.link^
 ||mobwars.kano.link^
 ||modifiedchaos.com^
 ||modularmental.com^
@@ -24315,6 +24339,7 @@
 ||payload.adadapted.com^
 ||payments.acutx.org^
 ||payments.americanexpress.co.uk^
+||paymentslink.dropp.cc^
 ||paynewest.actonservice.com^
 ||payqjd.subito.it^
 ||payroll.smartsalary.com.au^
@@ -24480,6 +24505,7 @@
 ||piquantpigs.com^
 ||piquantprice.com^
 ||piquantvortex.com^
+||pirateclan-alternate.kano.link^
 ||pirateclan.kano.link^
 ||pirounakia.openapp.link^
 ||pitapan.openapp.link^
@@ -24836,7 +24862,6 @@
 ||pr.cision.co.uk^
 ||pr.cision.com^
 ||pr.cision.fi^
-||pr.prnewswire.co.uk^
 ||pr.prnewswire.com^
 ||pr.yokohama-chokin.com^
 ||practicemanagement.securitiesamerica.com^
@@ -32653,7 +32678,6 @@
 ||stats.briskoda.net^
 ||stats.broddin.be^
 ||stats.brumtechtapas.co.uk^
-||stats.bryancollins.com^
 ||stats.buddiy.net^
 ||stats.bungeefit.co.uk^
 ||stats.burocratin.com^
@@ -34008,6 +34032,7 @@
 ||t.budweisergardens.com^
 ||t.bushnell.org^
 ||t.buyist.app^
+||t.byutickets.com^
 ||t.bztest.origin.com.au^
 ||t.c4tw.net^
 ||t.calbears.com^
@@ -34513,7 +34538,6 @@
 ||target.qvcuk.com^
 ||target.ram.com^
 ||target.ramtrucks.com^
-||target.retail-week.com^
 ||target.roger.ai^
 ||target.sanitas.com^
 ||target.securemaxxia.com.au^
@@ -34791,6 +34815,7 @@
 ||test-link.stabilitas.io^
 ||test-link.touchsurgery.com^
 ||test-link.tradle.io^
+||test-link.volt.app^
 ||test-links.cpgdata.com^
 ||test-links.dipdip.com^
 ||test-links.yelsa.app^
@@ -37845,6 +37870,7 @@
 ||uasmdd.icaniwill.no^
 ||uat-client.belairdirect.com^
 ||uat-client.intact.ca^
+||uat-client.nbc-insurance.ca^
 ||uat-link.covve.com^
 ||uat-scanner-link.covve.com^
 ||uat.enterprises.proximus.com^
@@ -40782,6 +40808,7 @@
 ||znrttr.jaypore.com^
 ||zodhqv.peterson.fr^
 ||zodxgk.lecoqsportif.com^
+||zombieslayer-alternate.kano.link^
 ||zombieslayer.kano.link^
 ||zonegroove.com^
 ||zonewedgeshaft.com^

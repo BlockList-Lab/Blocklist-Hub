@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-12-10 17:10 UTC
-! Entries: 4332
+! Last modified: 2026-12-11 18:35 UTC
+! Entries: 4329
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||007win.com^
@@ -1332,7 +1332,6 @@
 ||f168.garden^
 ||f168.name^
 ||f168.studio^
-||f168.today^
 ||f168.us^
 ||f168.vision^
 ||f8bet.com^
@@ -1573,7 +1572,6 @@
 ||gnbet.vip^
 ||go50.net^
 ||go8.lv^
-||go8.plus^
 ||go8.pub^
 ||go8.pw^
 ||go88.bayern^
@@ -2439,7 +2437,6 @@
 ||manoloto.lt^
 ||mansion66.com^
 ||mansion88.com^
-||mansionbet.com^
 ||manvip.icu^
 ||marathonbet.com^
 ||mariacasino.com^
@@ -2722,7 +2719,6 @@
 ||offsidebet.com^
 ||ohiocasino.com^
 ||ohmbet.com^
-||ok365.org^
 ||okcado.com^
 ||okcado.org^
 ||okking.com^
@@ -4125,6 +4121,7 @@
 ||www.linesmaker.eu^
 ||www.livesports.ag^
 ||www.manclub.vin^
+||www.mansionbet.com^
 ||www.marathonbet.co.uk^
 ||www.masuk4d.com^
 ||www.maxbet.id^

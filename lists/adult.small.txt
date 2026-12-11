@@ -1,6 +1,6 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-10 17:10 UTC
+! Last modified: 2026-12-11 18:35 UTC
 ! Entries: 48186
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
@@ -1315,6 +1315,7 @@
 ||adultimgshare.co.uk^
 ||adultinc.com^
 ||adultiptv.net^
+||adultiq.club^
 ||adultism.com^
 ||adultism.org^
 ||adultjoy.net^
@@ -4143,7 +4144,6 @@
 ||bbwmom.com^
 ||bbwmomporn.com^
 ||bbwmovies.pro^
-||bbwpayperview.blackeyessong.miyuhot.com^
 ||bbwpclips.com^
 ||bbwpcollection.com^
 ||bbwphq.com^
@@ -4538,7 +4538,6 @@
 ||bestesexclips.com^
 ||bestesexvideos.com^
 ||besteverp.com^
-||bestfreecams.club^
 ||bestfreeporn.world^
 ||bestfreepornsites.top^
 ||bestfreepornvideos.com^
@@ -12810,6 +12809,7 @@
 ||gameoflust2.com^
 ||gameofporn.com^
 ||gameofporn.net^
+||gamepcfull.com^
 ||games-porno.net^
 ||games.filestube.com^
 ||gamesofdesire.com^
@@ -20053,6 +20053,7 @@
 ||linkvirals.click^
 ||linuxtycoon.com^
 ||liongif.com^
+||lipcams.com^
 ||liporno.ru^
 ||lisaangeline.com^
 ||lisaann.mobi^
@@ -22017,6 +22018,7 @@
 ||mixvintagesex.com^
 ||mixx.com^
 ||mixxporn.com^
+||miyuhot.com^
 ||mizugi.pro^
 ||mjedge.net^
 ||mkangels.co.uk^
@@ -26458,6 +26460,7 @@
 ||pmates.com^
 ||pmovieshq.com^
 ||pmvclips.com^
+||pmvhaven.com^
 ||pmvtube.com^
 ||po88.cc^
 ||pocket-viewer.ru^
@@ -33579,7 +33582,6 @@
 ||sexywifelover.com^
 ||sexywifeporntube.com^
 ||sexywomennude.net^
-||sexywomentagum.miyuhot.com^
 ||sexyxart.com^
 ||sexyxbody.com^
 ||sexyxnxxneek.com^
@@ -35373,6 +35375,7 @@
 ||teen-fucks.net^
 ||teen-gay-boys.com^
 ||teen-gay-boys.net^
+||teen-girl.net^
 ||teen-girls-tube.com^
 ||teen-hd-porn.com^
 ||teen-hd-sex.com^
@@ -35815,6 +35818,7 @@
 ||teensexvideo.org^
 ||teensexvideo.tv^
 ||teensexvideos.cc^
+||teensexvideos.me^
 ||teensexvideos.ninja^
 ||teensexvideos.pro^
 ||teensexvideos.su^
@@ -39467,7 +39471,6 @@
 ||vngay.net^
 ||vnhentai.vip^
 ||vnok.net^
-||vnsextop1.com^
 ||vnvn77.com^
 ||vnxnxx.cc^
 ||vnxnxx.xyz^
@@ -39968,7 +39971,6 @@
 ||wen.ru^
 ||wenaked.net^
 ||weneednewtalents.com^
-||wentzvillealexamodelporn.miyuhot.com^
 ||weplancul.com^
 ||wet-babe.com^
 ||wetandpissy.com^
@@ -40708,6 +40710,7 @@
 ||www.besserporno.com^
 ||www.best-porn-ever.com^
 ||www.bestbbwp.com^
+||www.bestfreecams.club^
 ||www.bestfreegayporn.com^
 ||www.bestfreesexgames.co.uk^
 ||www.bestialitylovers.net^
@@ -42248,7 +42251,6 @@
 ||www.playindianporn.net^
 ||www.playindiansex.com^
 ||www.plum-web.com^
-||www.pmvhaven.com^
 ||www.pnptube.com^
 ||www.poepsextube.com^
 ||www.popcash.net^
@@ -43022,7 +43024,6 @@
 ||www.taworship.com^
 ||www.teasecomix.com^
 ||www.teasepov.com^
-||www.teen-girl.net^
 ||www.teen-pornstar.com^
 ||www.teenagepornfree.com^
 ||www.teenanalporntube.com^
@@ -43044,7 +43045,6 @@
 ||www.teenqueens.net^
 ||www.teenrank.com^
 ||www.teensex.name^
-||www.teensexvideos.me^
 ||www.teensinthewoods.com^
 ||www.teenslovehugecocks.com^
 ||www.teensporn.su^
@@ -44228,7 +44228,6 @@
 ||xhamster5.desi^
 ||xhamster7.com^
 ||xhamster7.desi^
-||xhamster8.adultiq.club^
 ||xhamster8.desi^
 ||xhamster9.desi^
 ||xhamstercreators.com^
@@ -44451,6 +44450,7 @@
 ||xhwide2.com^
 ||xhwide3.com^
 ||xhwide4.com^
+||xhwide5.com^
 ||xhwide6.com^
 ||xhwide7.com^
 ||xhwinner.site^

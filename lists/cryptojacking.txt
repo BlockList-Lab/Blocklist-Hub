@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-12-10 17:10 UTC
-! Entries: 251
+! Last modified: 2026-12-11 18:35 UTC
+! Entries: 255
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -16,6 +16,7 @@
 ||api.inwemo.com^
 ||as.cfcdist.loan^
 ||ashgrrwt.click^
+||authedmine.com^
 ||authedmine.eu^
 ||autologica.ga^
 ||axoncoho.tk^
@@ -51,10 +52,12 @@
 ||cloudcdn.gdn^
 ||cnhv.co^
 ||cnt.statistic.date^
+||coinblind.com^
 ||coinhiveproxy.com^
 ||coinminingonline.com^
 ||coinpirate.cf^
 ||coinpot.co^
+||coinrail.io^
 ||contribute.to-support.me^
 ||cryptaloot.pro^
 ||crypto.csgocpu.com^
@@ -224,6 +227,7 @@
 ||webassembly.stream^
 ||webmine.cz^
 ||webmine.pro^
+||webminepool.com^
 ||webmining.co^
 ||wordc.ga^
 ||wp-monero-miner.de^
