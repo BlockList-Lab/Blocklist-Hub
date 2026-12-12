@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-11 18:35 UTC
-! Entries: 151751
+! Last modified: 2026-12-12 17:13 UTC
+! Entries: 151765
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -8650,7 +8650,6 @@
 ||16946849.net.daraz.com^
 ||16aqtvtr72snlpck.net.daraz.com^
 ||16f94ua23jez6fo2.net.daraz.com^
-||16i6nuuc2ej.koelewijn.nl^
 ||16m114-trackketing.net.daraz.com^
 ||16marbibliotecaeting.net.daraz.com^
 ||16mardemoneting.net.daraz.com^
@@ -13781,7 +13780,6 @@
 ||a8cv.ms-toushiguide.jp^
 ||a8cv.natulahonpo.com^
 ||a8cv.omakase-cyber-mimamori.net^
-||a8cv.online-mega.com^
 ||a8cv.p-antiaging.com^
 ||a8cv.palms-gym.com^
 ||a8cv.perrot.co^
@@ -17125,7 +17123,6 @@
 ||app.manager.privateaser.com^
 ||app.mantraseeds.com^
 ||app.marriott.com^
-||app.me4u.ai^
 ||app.meclub.com^
 ||app.medallion.fm^
 ||app.meihengyisheng.com^
@@ -23154,6 +23151,7 @@
 ||bimbinganstage-mca.net.daraz.com^
 ||binaryiqs.actonservice.com^
 ||bind.net.daraz.com^
+||binmaster.actonsoftware.com^
 ||bint.openapp.link^
 ||binterintertstrap.0-astrologie-ztevetevans-stage.net.daraz.com^
 ||binternalckend-r-ht-1.net.daraz.com^
@@ -42612,7 +42610,6 @@
 ||dkubernetes-ns21.login-freshegg.net.daraz.com^
 ||dkubernetesprint-mo1.emailfreshegg.net.daraz.com^
 ||dkubernetesprint-mocuments.net.daraz.com^
-||dkveuroservice.tt.omtrdc.net^
 ||dky9gdmbslhleay3.net.daraz.com^
 ||dl-01-car21c-f8.net.daraz.com^
 ||dl-consol.adminhosting.accountart-of-falco.tt-qe-ci1.omtrdc.net^
@@ -50219,6 +50216,7 @@
 ||e.noktis.app^
 ||e.nonsenseatl.com^
 ||e.nookaapp.com^
+||e.nordiskkarnkraft.se^
 ||e.northmarq.com^
 ||e.nouniconciergerie.com^
 ||e.nowted.com^
@@ -50272,6 +50270,7 @@
 ||e.paintroom.io^
 ||e.pancake.ai^
 ||e.paperclip.app^
+||e.paperclip.ing^
 ||e.papers.codechefvit.com^
 ||e.papertrader.app^
 ||e.parceladvisor.ai^
@@ -55697,6 +55696,7 @@
 ||esc40.net.daraz.com^
 ||escazure-r-ln-1rtbabylazure-r-ln-1n.net.daraz.com^
 ||escdnr-es-1.net.daraz.com^
+||eschenbach.actonsoftware.com^
 ||eschool-staging-ddmix.net.daraz.com^
 ||eschsupply.actonservice.com^
 ||esckubectl-nfreyartbabylkubectl-nfreyan.net.daraz.com^
@@ -61479,6 +61479,7 @@
 ||g.ratewire.com^
 ||g.rayd.mx^
 ||g.readyto.talk^
+||g.reason22.com^
 ||g.regfabric.com^
 ||g.rekrea.fr^
 ||g.rentingrhinos.com^
@@ -66238,6 +66239,7 @@
 ||goodies.bluetip.ai^
 ||goodsam.net.daraz.com^
 ||goodyear.tt.omtrdc.net^
+||goodyeardunloptiress.tt.omtrdc.net^
 ||google-csr31.net.daraz.com^
 ||google.aerocartas.com^
 ||google00d70000000motieas.net.daraz.com^
@@ -70129,6 +70131,7 @@
 ||icto-staging-staginglagu123.net.daraz.com^
 ||icto-staging.stagingallbesta.net.daraz.com^
 ||icto-stagingr.net.daraz.com^
+||icu.trymoab.com^
 ||icu.viewabo.com^
 ||icubeus.tt-qe-ci1.omtrdc.net^
 ||icustomerlib-ht-2d.w-htgb-customerlib-ht-2.net.daraz.com^
@@ -73237,6 +73240,7 @@
 ||juwcn70wbvfv7zcz.net.daraz.com^
 ||jvczn5fx1l5vvzlp.partner-pay.net.daraz.com^
 ||jwh.actonservice.com^
+||jwmarriottlv.actonsoftware.com^
 ||jwpepper.actonsoftware.com^
 ||jwtnmo.promovacances.com^
 ||jwxqmj.thediamondstore.co.uk^
@@ -76529,7 +76533,6 @@
 ||keele-nnw-leis-mc-leis.net.daraz.com^
 ||keele-nnw-leis-mc-leis.skins.k2.net.daraz.com.net.daraz.com^
 ||kek.yourdream.love^
-||kellogg.tt.omtrdc.net^
 ||kellywearstler.net.daraz.com^
 ||kendall.net.daraz.com^
 ||kennedyhealth.hrm.healthgrades.com^
@@ -94505,6 +94508,7 @@
 ||m.clash.cc^
 ||m.clerky.com^
 ||m.cocwallcrafter.fun^
+||m.comm-it.at^
 ||m.communications.ihmvcu.org^
 ||m.compliapi.com^
 ||m.confirmafy.com^
@@ -94565,7 +94569,6 @@
 ||m.gruntwork.io^
 ||m.guaybo.com^
 ||m.hailspectrum.com^
-||m.happ.social^
 ||m.healnourishgrow.com^
 ||m.herveky.com^
 ||m.heyrobot.io^
@@ -95977,6 +95980,7 @@
 ||marketing.blastone.com^
 ||marketing.bldgcontrols.com^
 ||marketing.bluebox.net^
+||marketing.bluekai.com^
 ||marketing.boostmi.com^
 ||marketing.bswift.com^
 ||marketing.btcelectronics.com^
@@ -95993,6 +95997,7 @@
 ||marketing.celayix.com^
 ||marketing.celsiusinternational.com^
 ||marketing.challengemyteam.co.uk^
+||marketing.charliebaggsinc.com^
 ||marketing.ciandt.com^
 ||marketing.circadence.com^
 ||marketing.citycollege.edu^
@@ -97083,6 +97088,7 @@
 ||metrics.vanrouteai.com^
 ||metrics.viewroom.art^
 ||metrics.vodafone.com.tr^
+||metrics.vodafone.es^
 ||metrics.vodafone.hu^
 ||metrics.vonage.co.uk^
 ||metrics.vonage.com^
@@ -97243,7 +97249,6 @@
 ||mh.0-www-sciencedirect-com-javhihi.net.daraz.com^
 ||mh.dcspon-switchtal.0-astn-switchologie.net.daraz.com^
 ||mh21-engine-cf63region.net.daraz.com^
-||mh9qqwotr890.koelewijn.nl^
 ||mhaggerty01-9xmx0fhz.accountchef-api-backup-s3-cache-production.tt.omtrdc.net^
 ||mhauev.glasses.com^
 ||mhb-dhcp-stagingtubeunblock.net.daraz.com^
@@ -112353,6 +112358,7 @@
 ||p.spspublishing.com^
 ||p.squadpick.games^
 ||p.squaregategroup.com^
+||p.squicket.de^
 ||p.ssickmuddy.shop^
 ||p.stanwith.me^
 ||p.stayin.co.in^
@@ -112768,6 +112774,7 @@
 ||panoptes.kms.uk.net^
 ||panorama-primary.tt-qe2.omtrdc.net^
 ||panoramalab.net.daraz.com^
+||panpacificmarketings.tt.omtrdc.net^
 ||pans01tnens01.net.daraz.com^
 ||pantalgia.net.daraz.com^
 ||pantheon-apac-cfw-c2s-01-n6x026.net.daraz.com^
@@ -113672,6 +113679,7 @@
 ||peapod-prod.net.daraz.com^
 ||pear.pixellab.ai^
 ||pearl.3mobileuk.tt.omtrdc.net^
+||pearlcompanies.actonsoftware.com^
 ||pearsonnorthamericamboxedge37-02.tt.omtrdc.net^
 ||peat.net.daraz.com^
 ||peda.tt.omtrdc.net^
@@ -114448,6 +114456,7 @@
 ||plausible.haltakov.net^
 ||plausible.k-words.io^
 ||plausible.k6sbw.net^
+||plausible.kundenportal.io^
 ||plausible.logicboard.com^
 ||plausible.promlens.com^
 ||plausible.prufit.co^
@@ -116733,6 +116742,7 @@
 ||r.peachdeck.ai^
 ||r.penieltech.com^
 ||r.pepesoftware.com^
+||r.pethardware.com^
 ||r.phhhoto.com^
 ||r.pineapplemusiclab.com^
 ||r.planless.life^
@@ -118400,6 +118410,7 @@
 ||router-sien.net.daraz.com^
 ||router.bede.net.daraz.com^
 ||router.brainfuck.online^
+||routeraccess.actonsoftware.com^
 ||routernet8ky.net.daraz.com^
 ||routes.navibration.com^
 ||roxtec.actonservice.com^
@@ -118753,6 +118764,7 @@
 ||s.megatek.ai^
 ||s.metric.vodacom.co.za^
 ||s.metrics.artistsnetwork.com^
+||s.metrics.quiltingcompany.com^
 ||s.metrics.skyandtelescope.com^
 ||s.mimeeq.com^
 ||s.modaal.dev^
@@ -121810,7 +121822,6 @@
 ||smetrics.bloombergtaxtech.com^
 ||smetrics.bluegrasscellular.com^
 ||smetrics.bnymellon.com^
-||smetrics.bnymellonam.com^
 ||smetrics.buytickets.virgintrains.co.uk^
 ||smetrics.calwater.com^
 ||smetrics.care.com^
@@ -127419,6 +127430,7 @@
 ||stats.theiere-tasse.com^
 ||stats.time2unfold.com^
 ||stats.tl8.io^
+||stats.traffective.cloud^
 ||stats.travelfodder.com^
 ||stats.ubiwiz.com^
 ||stats.uniplaces.com^
@@ -127465,7 +127477,6 @@
 ||stavros-autoscaling-test-198.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||stavros-autoscaling-test-52.accountart-of-falco.tt-qe-ci1.omtrdc.net^
 ||stavros-autoscaling-test-74.accountariemonn.tt-qe-ci1.omtrdc.net^
-||stbg.standardbank.co.za^
 ||stcharleshealthcare.hrm.healthgrades.com^
 ||std.youlk.co^
 ||steamsales-stagingstage-damxx.net.daraz.com^
@@ -129539,6 +129550,7 @@
 ||t.minecraftservers.blog^
 ||t.mingelbingo.se^
 ||t.minimalmockups.com^
+||t.minutecryptic.com^
 ||t.miperrito.es^
 ||t.mira-hr.com^
 ||t.mirra.my^
@@ -130396,6 +130408,7 @@
 ||t.uat.ureport.com^
 ||t.uizze.com^
 ||t.ultrachatai.com^
+||t.ultraspeaking.com^
 ||t.umh.app^
 ||t.unauorder.com^
 ||t.undergroundcellar.com^
@@ -133607,6 +133620,7 @@
 ||tracking.mediwel.net^
 ||tracking.mobiliteverte.engie.fr^
 ||tracking.monespaceprime.engie.fr^
+||tracking.mtn.co.za^
 ||tracking.netvigie.com^
 ||tracking.ng.janssenmedicalcloud.me^
 ||tracking.novem.pl^
@@ -133711,7 +133725,6 @@
 ||traffic.ls.ls.tt.omtrdc.net^
 ||traffic.placeprep.app^
 ||traffic.psiconecta.pt^
-||traffic.taktikal.is^
 ||traffic.tt.omtrdc.net^
 ||trafficcpre-api-xspacer11.net.daraz.com^
 ||trafficcpressr11.net.daraz.com^
@@ -139497,6 +139510,7 @@
 ||vodacomdls.tt.omtrdc.net^
 ||vodafonealbania.tt.omtrdc.net^
 ||vodafonecomprod.tt.omtrdc.net^
+||vodafonecz.tt.omtrdc.net^
 ||vodafonedemogroup.tt.omtrdc.net^
 ||vodafoneegypt.tt.omtrdc.net^
 ||vodafoneespanasa.tt.omtrdc.net^

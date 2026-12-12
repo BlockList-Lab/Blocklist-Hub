@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-11 18:35 UTC
-! Entries: 40867
+! Last modified: 2026-12-12 17:13 UTC
+! Entries: 40861
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -7979,7 +7979,6 @@
 ||c0012.brsimg.com^
 ||c0i.ckoi.com^
 ||c0p.cepsum.umontreal.ca^
-||c1hit.zerkalo.io^
 ||c2.taboola.com^
 ||c319tpiw462o.segops.madisonspecs.com^
 ||c3metrics.medifast1.com^
@@ -11690,7 +11689,6 @@
 ||elq.enterprisersproject.com^
 ||elq.feedbacknow.com^
 ||elq.fisherinvestments.com^
-||elq.forrester.com^
 ||elq.hamamatsu.com^
 ||elq.icis.com^
 ||elq.insource.co.jp^
@@ -14731,7 +14729,6 @@
 ||host11.traffic-builders.com^
 ||hotel-marketing.hrs.com^
 ||houston-content.cresa.com^
-||howdoesthislook.com^
 ||hp.taboola.com^
 ||hpark-adobe.branch.rocks^
 ||hpark-beta-moengage.branch.rocks^
@@ -17249,7 +17246,6 @@
 ||kvt5.blesscollectionhotels.com^
 ||kwalnc.vans.co.kr^
 ||kwbpge.jra-van.jp^
-||kwgs.letudiant.fr^
 ||kwijfh.proactiv.com^
 ||kwitvg.letudiant.fr^
 ||kwqpix.ravenna.gr^
@@ -19445,6 +19441,7 @@
 ||marketing.championsales.com^
 ||marketing.chancefinancialgroup.com^
 ||marketing.charityfirst.com^
+||marketing.charliebaggsinc.com^
 ||marketing.chemometec.com^
 ||marketing.cheyenne.org^
 ||marketing.choosechicago.com^
@@ -23102,7 +23099,6 @@
 ||network.wintechnology.com^
 ||networkingexchange.att.com^
 ||networklast.com^
-||networkprotection.mcafee.com^
 ||networks.balluff.com^
 ||neurotrack.neurolake.io^
 ||newarkdriving.com^
@@ -26225,7 +26221,6 @@
 ||s3.landing.ni.com^
 ||s362693299.aon.ca^
 ||s362693299.aon.com^
-||s3r.zerkalo.io^
 ||s4.parkeren-amsterdam.com^
 ||s4.parkeren-haarlem.nl^
 ||s4.parkeren-utrecht.nl^
@@ -32732,6 +32727,7 @@
 ||stats.cremashop.se^
 ||stats.crewebo.de^
 ||stats.cruisingpower.com^
+||stats.crustat.com^
 ||stats.crypdit.com^
 ||stats.cryptmail.io^
 ||stats.curbnumberpro.com^
@@ -33283,6 +33279,7 @@
 ||stats.topofblogs.com^
 ||stats.tou.tv^
 ||stats.tradingacademy.com^
+||stats.traffective.cloud^
 ||stats.training.fit^
 ||stats.travelfodder.com^
 ||stats.trenntoi.de^
@@ -33398,7 +33395,6 @@
 ||stbg.standardbank.co.mw^
 ||stbg.standardbank.co.mz^
 ||stbg.standardbank.co.sz^
-||stbg.standardbank.co.za^
 ||stbg.standardbank.com^
 ||stbg.standardbank.com.na^
 ||stbg.standardbank.mu^
@@ -34089,7 +34085,6 @@
 ||t.goblackbears.com^
 ||t.gobulldogs.com^
 ||t.goccusports.com^
-||t.godeacs.com^
 ||t.gofrogs.com^
 ||t.gogriz.com^
 ||t.goguecenter.auburn.edu^
@@ -39540,7 +39535,6 @@
 ||wsnrfb.modlily.com^
 ||wssgmstats.vibbo.com^
 ||wsstats.coches.net^
-||wstats.cyou^
 ||wstats.e-wok.tv^
 ||wstats.gameblog.fr^
 ||wsuqzu.armani.com^

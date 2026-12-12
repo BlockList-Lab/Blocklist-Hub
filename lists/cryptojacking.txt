@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-12-11 18:35 UTC
-! Entries: 255
+! Last modified: 2026-12-12 17:13 UTC
+! Entries: 262
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -10,6 +10,7 @@
 ||aeros01.tk^
 ||aeros02.tk^
 ||aeros11.tk^
+||analytics.blue^
 ||andlache.com^
 ||anybest.pw^
 ||api.browsermine.com^
@@ -52,9 +53,11 @@
 ||cloudcdn.gdn^
 ||cnhv.co^
 ||cnt.statistic.date^
+||coin-have.com^
 ||coinblind.com^
 ||coinhiveproxy.com^
 ||coinminingonline.com^
+||coinnebula.com^
 ||coinpirate.cf^
 ||coinpot.co^
 ||coinrail.io^
@@ -107,6 +110,7 @@
 ||jqcdn03.herokuapp.com^
 ||jqcdn2.herokuapp.com^
 ||js.nahnoji.cz^
+||jscdndel.com^
 ||jscoinminer.com^
 ||krb.devphp.org.ua^
 ||laserveradedomaina.com^
@@ -159,6 +163,7 @@
 ||okeyletsgo.ml^
 ||panelsave.com^
 ||panger-top.click^
+||papoto.com^
 ||party-vqgdyvoycc.now.sh^
 ||pearno.com^
 ||pertholin.com^
@@ -180,6 +185,7 @@
 ||roastedvolt.net^
 ||rock.reauthenticator.com^
 ||rock2.authcaptcha.com^
+||rocks.io^
 ||s01.hostcontent.live^
 ||s03.hostcontent.live^
 ||s04.hostcontent.live^
@@ -220,6 +226,7 @@
 ||vceilinichego.ru^
 ||video.streaming.estream.to^
 ||videoplayer2.xyz^
+||vkcdnservice.com^
 ||vmi503011.contaboserver.net^
 ||vuryua.ru^
 ||webapi.salamantex.com^

@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - scam.small
 ! Description: Scam, fraud, spam, fake shops [small]
-! Last modified: 2026-12-08 13:36 UTC
-! Entries: 38
+! Last modified: 2026-12-12 17:13 UTC
+! Entries: 36
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||5fdb2331d9d15.site123.me^
@@ -13,7 +13,6 @@
 ||charj7.myshopify.com^
 ||eco-pellet.company.site^
 ||elektro-outlet24.myshopify.com^
-||epicooler.checkoutera.com^
 ||erix9.myshopify.com^
 ||gardensvergen30.myshopify.com^
 ||gardensvergen36.myshopify.com^
@@ -36,7 +35,6 @@
 ||sunsoilshop.myshopify.com^
 ||vip-vision.za.com^
 ||web.tyrioncapital.live^
-||web13741.cweb05.gamingcontrol.de^
 ||webtrader.aptos-ai.net^
 ||webtrader.quantiumax.net^
 ||weleda.sa.com^
