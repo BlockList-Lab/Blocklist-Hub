@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-12 17:13 UTC
-! Entries: 151765
+! Last modified: 2026-12-13 16:31 UTC
+! Entries: 151769
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -13640,6 +13640,7 @@
 ||a8.ama-mail.jp^
 ||a8.asdf.co.jp^
 ||a8.bobby-jp.com^
+||a8.bon-quish.jp^
 ||a8.bridal-hills.com^
 ||a8.calmia-clinic.com^
 ||a8.career.rexit.co.jp^
@@ -42326,7 +42327,6 @@
 ||diff4.masmovil.es^
 ||diff4.yoigo.com^
 ||diformsbled.net.daraz.com^
-||digicard.jollyhires.com^
 ||digital-asset.net.daraz.com^
 ||digital-global.furniture-china.cn^
 ||digital-id-financial.net.daraz.com^
@@ -55632,6 +55632,7 @@
 ||erepublic.actonservice.com^
 ||erestor.net.daraz.com^
 ||erestricted-patnercgirope-r-oa-1.net.daraz.com^
+||ergode.tt.omtrdc.net^
 ||ergogenesis.actonservice.com^
 ||ergonomics.stage-addvbux.net.daraz.com^
 ||ergot.dashapply.ai^
@@ -60686,6 +60687,7 @@
 ||ftws.net.daraz.com^
 ||ftwtelecomontpage-patwtelecomtnetwtelecom.net.daraz.com^
 ||ftxbxldi0k9siyso.286.net.daraz.com^
+||ftzets.silkfred.com^
 ||fubonlife-tw.tt-qe5.omtrdc.net^
 ||fubt2-1.net.daraz.com^
 ||fuchsia-design.net.daraz.com^
@@ -66536,6 +66538,7 @@
 ||grumpy23-dm.tt-qe5.omtrdc.net^
 ||grundfosholdingas.tt.omtrdc.net^
 ||grupoboticario.tt.omtrdc.net^
+||grupomonge.tt.omtrdc.net^
 ||gruposol.net.daraz.com^
 ||gruyancancook.net.daraz.com^
 ||gs-ypsy.net.daraz.com^
@@ -70680,6 +70683,7 @@
 ||impact-dm.actonservice.com^
 ||impartner.actonservice.com^
 ||imprezzio.actonservice.com^
+||imzahrwl.xyz^
 ||in.betlogic.ai^
 ||in.capotune.com^
 ||in.cultus.in^
@@ -76399,6 +76403,7 @@
 ||k8webim-prd.n-webimwitch.net.daraz.com^
 ||k97eas7ygyu0yfn5.net.daraz.com^
 ||k9re7e3r13d364by.fabindiagroup.net.daraz.com^
+||kaercher.tt.omtrdc.net^
 ||kagaku.arcaira.com^
 ||kailum.net.daraz.com^
 ||kaim.net.daraz.com^
@@ -78773,6 +78778,7 @@
 ||lenz-pa.elementera.com^
 ||leo.lobsite.com^
 ||leo.withnik.com^
+||leo1.leon-de-bruxelles.fr^
 ||leonidas61.net.daraz.com^
 ||leplaisir-jilhub.net.daraz.com^
 ||leplaisir-stage.bitchop.net.daraz.com^
@@ -98333,7 +98339,6 @@
 ||mx01-ebs-partner.net.daraz.com^
 ||mx01-marketingpush.net.daraz.com^
 ||mx2.carte-gr.total.fr^
-||mx2.happ.social^
 ||mx79.net.daraz.com^
 ||mxauth.r-ln-2.net.daraz.com^
 ||mxolt5grunwg5gc5.net.daraz.com^
@@ -98902,7 +98907,6 @@
 ||n1.nautiluslib-ht-5.net.daraz.com.net.daraz.com^
 ||n123pago.azurevi123pagoion.net.daraz.com^
 ||n184-stage-stagingjavsex.net.daraz.com^
-||n367tqpdxce0.quine.sh^
 ||n4pkdroz7trx8irq.net.daraz.com^
 ||n7twt9sns1dhslx6.net.daraz.com^
 ||n7zslzm4ppemq.net.daraz.com^
@@ -99402,7 +99406,6 @@
 ||nfwr.region-emailvifwrion.net.daraz.com^
 ||ng-angry.net.daraz.com^
 ||ng.wintrustfinancialcor.tt.omtrdc.net^
-||ng4.kaercher.tt.omtrdc.net^
 ||nga.net.daraz.com^
 ||ngames.cloudapp-emailvigamesion.net.daraz.com^
 ||ngate.eappgatevigateion.net.daraz.com^
@@ -119337,6 +119340,7 @@
 ||seaengr-oa-1chfengr-oa-1eya.net.daraz.com^
 ||seaengrch-caengr13.net.daraz.com^
 ||seafetch-cafet13.net.daraz.com^
+||seagate.tt.omtrdc.net^
 ||seagendarch-cagendar13.net.daraz.com^
 ||seahwcdnemailvisionch-cahwcdnemailvision13.net.daraz.com^
 ||seajenkinstestchfjenkinstesteya.net.daraz.com^
@@ -127391,6 +127395,7 @@
 ||stats.outpostdemo.com^
 ||stats.p42.ai^
 ||stats.parrot.dev^
+||stats.pasteapp.io^
 ||stats.patout.dev^
 ||stats.philjava.com^
 ||stats.phoenix-widget.com^
@@ -147211,7 +147216,6 @@
 ||www1.dr.thehealthyschoolsproject.com.net.daraz.com^
 ||www1.dsdi.net.daraz.com^
 ||www1.goldenfriends.yuhan-kimberly.co.kr.net.daraz.com^
-||www1.happ.social^
 ||www1.na.sandbox.gwsweb.net.jumia.co.ke^
 ||www10-70tl12345proxy.net.daraz.com^
 ||www2-image.net.daraz.com^
