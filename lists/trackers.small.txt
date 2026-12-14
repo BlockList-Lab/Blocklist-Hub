@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-13 16:31 UTC
-! Entries: 40863
+! Last modified: 2026-12-14 17:54 UTC
+! Entries: 40890
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -4678,6 +4678,7 @@
 ||adtracker.jpchd.veraxen.com^
 ||adtracker.mkjigsaw.com^
 ||adtracker.oilpainting.colorbynumber.veraxen.com^
+||adultbox.hu^
 ||adv-sv-stat.focus.cn^
 ||advancedsolutions.actonservice.com^
 ||advancing.acams.org^
@@ -5006,6 +5007,7 @@
 ||anal.doubledouble.top^
 ||anal.sataniskwijt.be^
 ||analitica.webrpp.com^
+||analitycs.my.id^
 ||analizador.dphuesca.es^
 ||analy.qq.com^
 ||analys.live^
@@ -5567,6 +5569,7 @@
 ||animalcoder.com^
 ||animaux.oworld.fr^
 ||anl.footlocker.com^
+||anlytcs.lol^
 ||anmeldung.promatis.ch^
 ||anmeldung.promatis.de^
 ||anmet.originenergy.com.au^
@@ -6643,6 +6646,7 @@
 ||arincol.arin-innovation.com^
 ||arisglobal.actonservice.com^
 ||aromamirror.com^
+||aronstats.com^
 ||arphzc.woodica.pl^
 ||arrayasolutions.actonservice.com^
 ||arrietty.nrj.fr^
@@ -7397,6 +7401,7 @@
 ||bismetrics.experian.com^
 ||bison.actonservice.com^
 ||bisrtb.vidazoo.com^
+||bistat.us^
 ||bit.beformance.com^
 ||biworldwide.actonservice.com^
 ||biz.coface.com^
@@ -7740,6 +7745,7 @@
 ||brdriveonrental.eccocar.com^
 ||breakableinsurance.com^
 ||breakfastboat.com^
+||breakingbit.com^
 ||breakthrough.kronos.com^
 ||breasycarrental.eccocar.com^
 ||breezybright.com^
@@ -8664,6 +8670,7 @@
 ||cogstate.actonservice.com^
 ||cogxmr.travelplanet.pl^
 ||cohesive.actonservice.com^
+||coin-coin.top^
 ||col.casa.it^
 ||col.idealista.com^
 ||col.idealista.it^
@@ -10542,6 +10549,7 @@
 ||dewdroplagoon.com^
 ||dex50.deteql.net^
 ||dextersolutions.actonservice.com^
+||df-tj.net^
 ||dfe.mic.mob.com^
 ||dffpxg.targus.com^
 ||dfigxb.underarmour.com.mx^
@@ -12776,6 +12784,7 @@
 ||fbu8.montecarlosbm.com^
 ||fbu8.montecarloseasonalsale.com^
 ||fbu8.ticket-online.montecarlolive.com^
+||fbvcount.top^
 ||fbycnk.chiaki.vn^
 ||fc.vodafone.de^
 ||fcizcj.burlingtonfreepress.com^
@@ -13203,7 +13212,6 @@
 ||fsqwdj.live-tennis.eu^
 ||fsresidential.actonservice.com^
 ||fsugco.rcn.nl^
-||fsz1.francoisesaget.com^
 ||fsz1.franziskasager.de^
 ||ft.groc.press^
 ||ftaysn.meinekette.de^
@@ -14241,6 +14249,8 @@
 ||gomerchant.groupon.com^
 ||gone.pronhub.fun^
 ||goo-access-analytics.appspot.com^
+||good-cooks.online^
+||good-foods.site^
 ||goodandwild.com^
 ||googleadapis.l.google.com^
 ||googleoptimize-cn.com^
@@ -14727,7 +14737,6 @@
 ||host11.traffic-builders.com^
 ||hotel-marketing.hrs.com^
 ||houston-content.cresa.com^
-||howdoesthislook.com^
 ||hp.taboola.com^
 ||hpark-adobe.branch.rocks^
 ||hpark-beta-moengage.branch.rocks^
@@ -14781,6 +14790,7 @@
 ||hthzoa.notino.hu^
 ||htmgrl.jollyroom.no^
 ||htqfxh.vuch.cz^
+||httpsd.info^
 ||httr.redskins.com^
 ||hu-business.vodafone.com^
 ||hu-topgal.m-shop.me^
@@ -15791,6 +15801,7 @@
 ||info.drawingboard.com^
 ||info.duprelogistics.com^
 ||info.dynamictechservices.com^
+||info.e-tabs.com^
 ||info.e.royalmail.com^
 ||info.eagleinvsys.com^
 ||info.easealert.com^
@@ -17072,6 +17083,7 @@
 ||kaden.netoff.co.jp^
 ||kadlec.psjhealth.org^
 ||kaebyy.autouncle.se^
+||kaikai168.cn^
 ||kajingametrix.de^
 ||kaladyaudiology.ericksonbuilt.com^
 ||kallerupstone.viessmann.dk^
@@ -17120,6 +17132,8 @@
 ||keyade.uniqlo.com^
 ||keyes.myre.io^
 ||keynotegroup.actonservice.com^
+||kflaodi888.com^
+||kflaomei888.com^
 ||kftfhp.furusato-tax.jp^
 ||kgbokc.masrefacciones.mx^
 ||kgmmfk.galcomi.jp^
@@ -17245,7 +17259,6 @@
 ||kvt5.blesscollectionhotels.com^
 ||kwalnc.vans.co.kr^
 ||kwbpge.jra-van.jp^
-||kwgs.letudiant.fr^
 ||kwijfh.proactiv.com^
 ||kwitvg.letudiant.fr^
 ||kwqpix.ravenna.gr^
@@ -20687,6 +20700,7 @@
 ||matomo.clanto.cloud^
 ||matomo.qpon^
 ||matomo3.org^
+||matomoseo.se^
 ||matrix.elecle.bike^
 ||matrix.hbo.com^
 ||matrix.itshboanytime.com^
@@ -22499,6 +22513,7 @@
 ||metrix.emagister.com^
 ||metrix.publix.com^
 ||metrix.youravon.com^
+||metryx.pl^
 ||mexico.balluff.com^
 ||meylercapital.actonservice.com^
 ||meypeg.videdressing.com^
@@ -22945,6 +22960,7 @@
 ||my.w.tt^
 ||my.xactware.co.uk^
 ||my.xactware.com^
+||my001.sbs^
 ||my8yyx7wcyyt.dev.monumentmetals-pwa.stgin.com^
 ||mya.actonservice.com^
 ||myakiu.trendhim.ch^
@@ -23099,7 +23115,6 @@
 ||network.wintechnology.com^
 ||networkingexchange.att.com^
 ||networklast.com^
-||networkprotection.mcafee.com^
 ||networks.balluff.com^
 ||neurotrack.neurolake.io^
 ||newarkdriving.com^
@@ -24832,6 +24847,7 @@
 ||postgraduate2.smu.edu.sg^
 ||potatoinvention.com^
 ||potentmagic.com^
+||potujniy.top^
 ||power.viggo.com^
 ||powerfulblends.com^
 ||powertoolwiki.com^
@@ -24948,6 +24964,7 @@
 ||privateclient.hubinternational.com^
 ||privatestats.whatsapp.net^
 ||prkvlr.camper.com^
+||prmtch.com^
 ||prnzxf.glamira.se^
 ||pro.bizportal.co.il^
 ||pro.jig.space^
@@ -25185,6 +25202,7 @@
 ||qa-go.ebat.es^
 ||qa-link.californiapsychics.com^
 ||qa-prod.branch.rocks^
+||qa82.de^
 ||qaapp.forever21.com^
 ||qaghzg.planteon.pl^
 ||qago.qiagen.com^
@@ -27674,6 +27692,7 @@
 ||service.bechtle.com^
 ||service.hcob-bank.de^
 ||service.vrp.com^
+||service.wemass.com^
 ||serviceo.comcast.net^
 ||serviceo.xfinity.com^
 ||serviceos.comcast.net^
@@ -27755,6 +27774,7 @@
 ||shallowart.com^
 ||shallowblade.com^
 ||shamerain.com^
+||shaonvshuju02.com^
 ||share-backcountry.onxmaps.com^
 ||share-dev.perchwell.com^
 ||share-dev1.sparemin.com^
@@ -32570,6 +32590,7 @@
 ||statistic.jac-systeme.de^
 ||statistic.qzone.qq.com^
 ||statistic2.reichelt.de^
+||statistiche.ch^
 ||statistics.darkreader.app^
 ||statistics.heatbeat.de^
 ||statistics.rbi-nl.com^
@@ -33826,6 +33847,7 @@
 ||swwcyk.ahaber.com.tr^
 ||swwcyk.atv.com.tr^
 ||swwcyk.takvim.com.tr^
+||swwtj.cyou^
 ||swwtj3.cyou^
 ||sxarakia.openapp.link^
 ||sxeimx.mydays.de^
@@ -35256,6 +35278,7 @@
 ||tongji.techweb.com.cn^
 ||tongji.xinmin.cn^
 ||tongji001.sbs^
+||tongji666.top^
 ||tongkhohangnhat.abphotos.link^
 ||toolaward.com^
 ||toolboxadobe.inter-ikea.com^
@@ -37361,6 +37384,7 @@
 ||trck.www4.paze.com^
 ||trck.www4.zellepay.com^
 ||trck02.magaseek.com^
+||trck222.com^
 ||trcka8.orobianco-jp.com^
 ||trcka8net.bestlens.jp^
 ||trcka8net.glens.jp^
@@ -37991,9 +38015,11 @@
 ||ulutlv.esprit.fr^
 ||um.contentstudio.io^
 ||umami.flixer.su^
+||umami.im^
 ||umami.spencerdevs.xyz^
 ||umami.vidfast.pro^
 ||umami.wakarimasen.moe^
+||umani.cc^
 ||umazvs.raybiotech.com^
 ||umdlbn.globetrotter.de^
 ||umdpva.gakumado.mynavi.jp^
@@ -38574,6 +38600,7 @@
 ||uvgxhu.ezgif.com^
 ||uvgxhu.sharemods.com^
 ||uvpnpz.misterspex.ch^
+||uvpv.top^
 ||uvqvvh.avva.com.tr^
 ||uvzrtq.livingspaces.com^
 ||uwdzbo.tgw.com^

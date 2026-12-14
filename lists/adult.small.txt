@@ -1,6 +1,6 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-13 16:31 UTC
+! Last modified: 2026-12-14 17:54 UTC
 ! Entries: 48188
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
@@ -6306,7 +6306,6 @@
 ||camspider.com^
 ||camsplus.xyz^
 ||camssoda.com^
-||camsstream.com^
 ||camster.com^
 ||camstreams.tv^
 ||camstube.org^
@@ -10001,6 +10000,7 @@
 ||etotoper.top^
 ||etotops.net^
 ||eu-reliable.com^
+||eu.camsstream.com^
 ||eu.static.reallifecam.com^
 ||euorpa.eu^
 ||euphoriaporn.com^
