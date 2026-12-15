@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-14 17:54 UTC
-! Entries: 40890
+! Last modified: 2026-12-15 22:00 UTC
+! Entries: 40879
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -5015,6 +5015,7 @@
 ||analyse.hinemos.info^
 ||analysis.prod.joyfru.jiji.com^
 ||analysis.sooplive.co.kr^
+||analystic.365av.net^
 ||analytic-client.adult-chess.com^
 ||analytic-client.blitzmightyparty.com^
 ||analytic-client.chickgoddess.com^
@@ -7386,7 +7387,6 @@
 ||billowybelief.com^
 ||billtable.com^
 ||biminibliss.rwbimini.com^
-||binarycrest.com^
 ||binarykite.com^
 ||binocule21c.merriam-webster.com^
 ||binspiredtees.com^
@@ -8378,6 +8378,7 @@
 ||cjlekm.correiodopovo.com.br^
 ||cjnbqe.glamira.com.mx^
 ||cjulor.marimekko.jp^
+||ckies.net^
 ||ckpxtt.justfly.com^
 ||cksfgh.jaycar.com.au^
 ||ckygge.mohd.it^
@@ -9039,7 +9040,6 @@
 ||consulting.mcgladrey.com^
 ||consumer.equifax.com^
 ||consumer.inform.equifax.com^
-||consumerknowhow.com^
 ||consumerzero.com^
 ||contact-us.adp.ca^
 ||contact.abc-companies.com^
@@ -9066,7 +9066,6 @@
 ||contactecs.arrow.com^
 ||contacto.lecleire.com.gt^
 ||contactus.53.com^
-||contadores.miarroba.com^
 ||contadores.miarroba.es^
 ||containers.dsp.solta.io^
 ||content.4teamwork.ch^
@@ -11121,7 +11120,6 @@
 ||dsp-adcreative.mobshark.net^
 ||dsp-service.admatic.de^
 ||dsp-track-global.zmaticoo.com^
-||dsp.groupminteraction.ru^
 ||dsptrack.mobshark.net^
 ||dst05lp2.net.mydays.de^
 ||dsvmgu.snipes.it^
@@ -12670,7 +12668,6 @@
 ||exwvpm.misumi-ec.com^
 ||exxwhi.jmty.jp^
 ||eyc-marketing.eyc.com^
-||eye.rd.services^
 ||eyenox.eschuhe.de^
 ||eyfygb.yourfirm.de^
 ||eylnhf.jobhouse.jp^
@@ -13212,6 +13209,7 @@
 ||fsqwdj.live-tennis.eu^
 ||fsresidential.actonservice.com^
 ||fsugco.rcn.nl^
+||fsz1.francoisesaget.com^
 ||fsz1.franziskasager.de^
 ||ft.groc.press^
 ||ftaysn.meinekette.de^
@@ -13626,7 +13624,6 @@
 ||giddycoat.com^
 ||gif1.gifi.fr^
 ||giftplanning.westmont.edu^
-||gigkarma.com^
 ||ginmon.efscle.com^
 ||giojhm.finya.de^
 ||gistbecause.com^
@@ -16482,7 +16479,6 @@
 ||installtracker.com^
 ||installtracker.unityads.unity3d.com^
 ||instantfox.co^
-||insulatech.com^
 ||insurance.alliant.com^
 ||insurance.caainsurancecompany.com^
 ||insurance.leads360.com^
@@ -18609,7 +18605,6 @@
 ||log.hypebeast.com^
 ||log.idnes.cz^
 ||log.intellimize.co^
-||log.isnssdk.com^
 ||log.kinolights.com^
 ||log.mediacategory.com^
 ||log.mmstat.com^
@@ -22156,7 +22151,6 @@
 ||metrics.scottrade.com^
 ||metrics.scribblelive.com^
 ||metrics.sdcvisit.com^
-||metrics.sdkbox.com^
 ||metrics.seabourn.com^
 ||metrics.seawheeze.com^
 ||metrics.seb.se^
@@ -22589,7 +22583,6 @@
 ||mirvso.boggi.com^
 ||miscjewelry.com^
 ||miscreantmoon.com^
-||missionrewards.com^
 ||missionrs.actonservice.com^
 ||missvent.com^
 ||mistertees.net^
@@ -22754,7 +22747,6 @@
 ||momyjw.jobninja.com^
 ||mon.domdog.io^
 ||mon.ingservices.nl^
-||mon.isnssdk.com^
 ||money.clerkie.io^
 ||monitor-api.blackcrow.ai^
 ||monitor.agenedia.com^
@@ -23105,7 +23097,6 @@
 ||netcoresmartech.com^
 ||netcuriosity.com^
 ||netinsight.actonservice.com^
-||netlify-rum.netlify.app^
 ||netstat.yunnan.cn^
 ||netsurfconsult.com^
 ||network.cogentco.com^
@@ -25061,7 +25052,6 @@
 ||propertypotato.com^
 ||prophet.heise-academy.de^
 ||prophet.heise.de^
-||propsynergy.com^
 ||prospex.actonservice.com^
 ||protapes.actonservice.com^
 ||protected-api.branch.io^
@@ -27707,6 +27697,7 @@
 ||services.sdiapi.com^
 ||servicing.business.hsbc.com^
 ||servicing.unitedautocredit.net^
+||sesehj110.sbs^
 ||session.bugsnag.kindle.amazon.dev^
 ||session.timecommerce.net^
 ||sessions.embeddables.com^
@@ -34120,7 +34111,6 @@
 ||t.gopack.com^
 ||t.gophersports.com^
 ||t.gopoly.com^
-||t.gopsusports.com^
 ||t.goredbirds.com^
 ||t.gorhody.com^
 ||t.gostanford.com^
@@ -37384,7 +37374,6 @@
 ||trck.www4.paze.com^
 ||trck.www4.zellepay.com^
 ||trck02.magaseek.com^
-||trck222.com^
 ||trcka8.orobianco-jp.com^
 ||trcka8net.bestlens.jp^
 ||trcka8net.glens.jp^

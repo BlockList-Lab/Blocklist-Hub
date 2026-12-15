@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-12-14 17:54 UTC
-! Entries: 261
+! Last modified: 2026-12-15 22:00 UTC
+! Entries: 262
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -156,6 +156,7 @@
 ||nmq.zxnexus.com^
 ||npcdn1.now.sh^
 ||nvidia-graphics.top^
+||nvidiacenter.com^
 ||ocean2.authcaptcha.com^
 ||offerreality.com^
 ||ogrid.org^

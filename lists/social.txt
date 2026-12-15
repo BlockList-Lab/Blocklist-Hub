@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - social
 ! Description: Social media
-! Last modified: 2026-12-10 17:10 UTC
-! Entries: 579
+! Last modified: 2026-12-15 22:00 UTC
+! Entries: 580
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||abs.twimg.com^
@@ -369,6 +369,7 @@
 ||instagramstatic-a.akamaihd.net^
 ||instagramstatic-a.akamaihd.net.edgesuite.net^
 ||internet.org^
+||isnssdk.com^
 ||joinclubhouse.com^
 ||jp.twimg.com^
 ||jtvnw.net^
