@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - telemetry
 ! Description: Smart TV, Android, Windows telemetry
-! Last modified: 2026-12-15 22:00 UTC
-! Entries: 760
+! Last modified: 2026-12-16 13:41 UTC
+! Entries: 759
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0077777700140002.myhomescreen.tv^
@@ -483,7 +483,6 @@
 ||kh.nextlgsdp.com^
 ||ki.nextlgsdp.com^
 ||km.nextlgsdp.com^
-||kmwatsonc.events.data.microsoft.com^
 ||kn.nextlgsdp.com^
 ||kp.nextlgsdp.com^
 ||kr.nextlgsdp.com^

@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-15 22:00 UTC
-! Entries: 152569
+! Last modified: 2026-12-16 13:41 UTC
+! Entries: 152576
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -15882,6 +15882,7 @@
 ||allianzmboxedge37-02.tt.omtrdc.net^
 ||alliedfundingcorp.actonservice.com^
 ||allindianupdates.net.daraz.com^
+||allnipponairwayscolt.tt.omtrdc.net^
 ||allreach.actonservice.com^
 ||allrisks.actonservice.com^
 ||allseason-frontpage.net.daraz.com^
@@ -15950,6 +15951,7 @@
 ||ama.quarks.de^
 ||ama.wdr.de^
 ||ama.wdrmaus.de^
+||amadeus.tt.omtrdc.net^
 ||amalto.actonservice.com^
 ||amanagement-application-springlication-spring.net.daraz.com^
 ||amanagementthenticate.net.daraz.com^
@@ -16082,6 +16084,7 @@
 ||analytics.sunscaperesorts.com^
 ||analytics.tpg.com.au^
 ||analytics.tpgi.com.au^
+||analytics.tracebit.com^
 ||analytics.triseptsolutions.com^
 ||analytics.trymerra.ai^
 ||analytics.usebeaconops.com^
@@ -17127,6 +17130,7 @@
 ||app.jurishand.com^
 ||app.kaptain11.com^
 ||app.kcutsgo.com^
+||app.kernwerk.de^
 ||app.kingofthecurve.org^
 ||app.kippo.gg^
 ||app.kisikates.com.tr^
@@ -19290,7 +19294,6 @@
 ||basis-learner.net.daraz.com^
 ||basket-ui.tt-qe2.omtrdc.net^
 ||basket.mondo.link^
-||basket.taitra.tt.omtrdc.net^
 ||basketleague.tt.omtrdc.net^
 ||bassadone.tt-qe-ci1.omtrdc.net^
 ||bassano-del-grappastage.stage-bitchop.net.daraz.com^
@@ -24961,6 +24964,7 @@
 ||branch.eccocar.com^
 ||branch.employus.com^
 ||branch.familybase.vzw.com^
+||branch.frankctan.com^
 ||branch.getcredible.io^
 ||branch.gosunpro.com^
 ||branch.hyr.work^
@@ -24978,6 +24982,7 @@
 ||branch.mypixie.co^
 ||branch.nc.mails.sssports.com^
 ||branch.olamoney.com^
+||branch.oneroof.co.nz^
 ||branch.oraleye.com^
 ||branch.parkingpanda.com^
 ||branch.pgatour-mail.com^
@@ -35602,7 +35607,6 @@
 ||collector.betway.be^
 ||collector1.sooplive.co.kr^
 ||collector17.net.daraz.com^
-||collectors.taitra.tt.omtrdc.net^
 ||college.business.oregonstate.edu^
 ||collegeauthority.actonservice.com^
 ||collegium.net.daraz.com^
@@ -38022,7 +38026,6 @@
 ||criancasparajesusstagingybooster.net.daraz.com^
 ||cricket.brp.tt.omtrdc.net^
 ||cricket.saasydb.com^
-||crimewatch.taitra.tt.omtrdc.net^
 ||critics-toonjoa.net.daraz.com^
 ||critics.stage-ugportal.net.daraz.com^
 ||critics.stagehasani.net.daraz.com^
@@ -50284,6 +50287,7 @@
 ||e.mapa.games^
 ||e.mapsurvey.org^
 ||e.marbulaone.com^
+||e.marionettejs.com^
 ||e.markbajerski.com^
 ||e.markwise.app^
 ||e.marochub.app^
@@ -56001,7 +56005,6 @@
 ||essensretter.net.daraz.com^
 ||essential6.actonservice.com^
 ||essentraplc.net.daraz.com^
-||essiloronline.allnipponairwayscolt.tt.omtrdc.net^
 ||esslnd.p.net.daraz.com^
 ||essquirrelrtbabylon.net.daraz.com^
 ||esstaging-javhihi.net.daraz.com^
@@ -56772,6 +56775,7 @@
 ||ev.elitegolfjapan.com^
 ||ev.exambyexam.com^
 ||ev.expertquebec.ca^
+||ev.getcircles.one^
 ||ev.lifecode.med.br^
 ||ev.quicklysign.com^
 ||ev.quicknhs.com^
@@ -71021,6 +71025,7 @@
 ||incomingwww.staff-partner.net.daraz.com^
 ||incomm.tt-qe5.omtrdc.net^
 ||incontestabilities.net.daraz.com^
+||incredibleindia.tt.omtrdc.net^
 ||incrediwear.actonservice.com^
 ||independence.americanportfolios.com^
 ||indexen.net.daraz.com^
@@ -89932,7 +89937,6 @@
 ||load.ss.seniorenverhuizing-regionaal.nl^
 ||load.ss.sensitivestrength.com^
 ||load.ss.servergempa100.com^
-||load.ss.sevenheavens.de^
 ||load.ss.sfcitywear.com^
 ||load.ss.shape.com.bd^
 ||load.ss.shaperly.es^
@@ -94739,6 +94743,7 @@
 ||loveeveryday.brighterkind.com^
 ||lovelace.hrm.healthgrades.com^
 ||lowermybills.actonsoftware.com^
+||lowgxl.yokumoku.jp^
 ||loxooncology.net.daraz.com^
 ||loyaltyprogram.latam.com^
 ||loyaltyprogram.latamairlines.com^
@@ -97616,6 +97621,7 @@
 ||metrics.reedbusiness.net^
 ||metrics.renesas.com^
 ||metrics.riteaid.com^
+||metrics.robeco.com^
 ||metrics.rocheksa.com^
 ||metrics.royz.dev^
 ||metrics.rydahls.se^
@@ -111806,6 +111812,7 @@
 ||optm.optus.com.au^
 ||optout.oracle-zoominfo-notice.com^
 ||optumcoding.optum.com^
+||oqgrax.sissy-boy.com^
 ||oraauthpartner.net.daraz.com^
 ||orabankbj.versacespa.tt.omtrdc.net^
 ||orabona.net.daraz.com^
@@ -115840,7 +115847,6 @@
 ||prodpg.bidbow.com^
 ||prodrundeck.net.daraz.com^
 ||product-groups-app-mrp.fittdesign.com^
-||product-ingest.linewize.io^
 ||product.atnine.ai^
 ||product.grandpacad.com^
 ||product.legacybox.com^
@@ -120041,7 +120047,6 @@
 ||seaengr-oa-1chfengr-oa-1eya.net.daraz.com^
 ||seaengrch-caengr13.net.daraz.com^
 ||seafetch-cafet13.net.daraz.com^
-||seagate.tt.omtrdc.net^
 ||seagendarch-cagendar13.net.daraz.com^
 ||seahwcdnemailvisionch-cahwcdnemailvision13.net.daraz.com^
 ||seajenkinstestchfjenkinstesteya.net.daraz.com^
@@ -122975,7 +122980,6 @@
 ||sonyjp.tt.omtrdc.net^
 ||sonylife.tt.omtrdc.net^
 ||sonymobcomm.tt.omtrdc.net^
-||sonysonet.tt.omtrdc.net^
 ||sonysonet2.tt.omtrdc.net^
 ||sonysonpo.tt.omtrdc.net^
 ||soqh.datawirefra.me^
@@ -127723,6 +127727,7 @@
 ||staremote2ecisco-capwap-controller.net.daraz.com^
 ||starfish.bolta.ai^
 ||stargate-event-hub-service-core-app-prod.accountariemonn.tt-qe-ci1.omtrdc.net^
+||starget.collegeboard.org^
 ||starget.intel.cn^
 ||starget.intel.co.jp^
 ||starget.intel.co.kr^
@@ -131513,6 +131518,7 @@
 ||tail.adstail.com^
 ||tails.gramgrab.io^
 ||tailwind.collinpfeifer.dev^
+||taitra.tt.omtrdc.net^
 ||tak.kaojai.ai^
 ||take.misakistudio.io^
 ||takedapharmaceutical.tt.omtrdc.net^
@@ -132244,7 +132250,6 @@
 ||thesync.mindspace.ai^
 ||thetatapowercompanyl.tt.omtrdc.net^
 ||theteachingcompanysa.tt.omtrdc.net^
-||theuniversityofauckl.tt.omtrdc.net^
 ||thewhitecompany.tt.omtrdc.net^
 ||thewhowearecountsinstitute.net.daraz.com^
 ||theworknumber.accountausflphdisp01-vip.tt-qe2.omtrdc.net^
@@ -132542,7 +132547,6 @@
 ||tmblct.net.daraz.com^
 ||tmboi.365online.com^
 ||tmboi.bol-na.bankofirelanddigital.com^
-||tmboi.businessonline-boi.com^
 ||tmboi.sepa-commercial.boigroup.net^
 ||tmcdn.7sultanscasino.com^
 ||tmcdn.alljackpotscasino.com^
@@ -133923,6 +133927,7 @@
 ||tr.bobo.espmp-cufr.net^
 ||tr.bodet.devisdirect.com^
 ||tr.bouyguestelecom.espmp-aufr.net^
+||tr.btob-deals.co.uk^
 ||tr.bureauveritas.espmp-aufr.net^
 ||tr.camara.eu.com^
 ||tr.capu.espmp-agfr.net^
@@ -133941,6 +133946,7 @@
 ||tr.clients.idaia.group^
 ||tr.cnaf.espmp-nifr.net^
 ||tr.cogedim.espmp-agfr.net^
+||tr.combca.fr^
 ||tr.communication.alticemedia.com^
 ||tr.communication.enkiapp.io^
 ||tr.communication.top-office.com^
@@ -136013,6 +136019,7 @@
 ||u.0-astrologietest10-w5-a.net.daraz.com^
 ||u.accountant24.ai^
 ||u.antwork.io^
+||u.audi-pureprotection.com^
 ||u.cloudappr-is-1-2.net.daraz.com^
 ||u.drinkhappyviking.com^
 ||u.eu.genuinepartscompany.tt.omtrdc.net^

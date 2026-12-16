@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-15 22:00 UTC
-! Entries: 40879
+! Last modified: 2026-12-16 13:41 UTC
+! Entries: 40888
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -6828,6 +6828,7 @@
 ||attendchase.com^
 ||atticassets.com^
 ||attivoconsulting.actonservice.com^
+||attn.tv^
 ||attr.appsflyersdk.com^
 ||attractionbanana.com^
 ||attractivecap.com^
@@ -10625,6 +10626,7 @@
 ||dialogue.nl.mazda.be^
 ||diamages.carte-gr.total.fr^
 ||diboji.class101.net^
+||dicecandies.com^
 ||didzrr.nutraholic.com^
 ||difficultfog.com^
 ||digestiondrawer.com^
@@ -12898,6 +12900,8 @@
 ||firstpac.actonservice.com^
 ||firstparty.alloyio.com^
 ||firstparty1.dentsplysirona.com^
+||firstpartycookie.gettyimages.com^
+||firstpartycookie.istockphoto.com^
 ||firstscreenshot.com^
 ||firurx.invia.hu^
 ||fishersfinds.com^
@@ -13209,7 +13213,6 @@
 ||fsqwdj.live-tennis.eu^
 ||fsresidential.actonservice.com^
 ||fsugco.rcn.nl^
-||fsz1.francoisesaget.com^
 ||fsz1.franziskasager.de^
 ||ft.groc.press^
 ||ftaysn.meinekette.de^
@@ -18605,6 +18608,7 @@
 ||log.hypebeast.com^
 ||log.idnes.cz^
 ||log.intellimize.co^
+||log.isnssdk.com^
 ||log.kinolights.com^
 ||log.mediacategory.com^
 ||log.mmstat.com^
@@ -22747,6 +22751,7 @@
 ||momyjw.jobninja.com^
 ||mon.domdog.io^
 ||mon.ingservices.nl^
+||mon.isnssdk.com^
 ||money.clerkie.io^
 ||monitor-api.blackcrow.ai^
 ||monitor.agenedia.com^
@@ -23097,6 +23102,7 @@
 ||netcoresmartech.com^
 ||netcuriosity.com^
 ||netinsight.actonservice.com^
+||netlify-rum.netlify.app^
 ||netstat.yunnan.cn^
 ||netsurfconsult.com^
 ||network.cogentco.com^
@@ -31634,6 +31640,7 @@
 ||spc.personalcreations.com^
 ||spec-sensors.actonservice.com^
 ||specialevent.informaengage.com^
+||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
 ||speedmethod.com^
@@ -34111,6 +34118,7 @@
 ||t.gopack.com^
 ||t.gophersports.com^
 ||t.gopoly.com^
+||t.gopsusports.com^
 ||t.goredbirds.com^
 ||t.gorhody.com^
 ||t.gostanford.com^
@@ -35751,6 +35759,7 @@
 ||tr.info.comparadordeprestamos.es^
 ||tr.info.conexancemd.com^
 ||tr.info.conso-expert.fr^
+||tr.info.covid-resistance-bretagne.fr^
 ||tr.info.dentexelans.com^
 ||tr.info.e-leclerc.com^
 ||tr.info.easyviaggio.com^
