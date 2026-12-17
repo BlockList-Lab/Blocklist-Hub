@@ -1,8 +1,8 @@
 ! Title: Blocklist Hub - telemetry
 ! Description: Smart TV, Android, Windows telemetry
-! Last modified: 2026-12-17 20:16 UTC
+! Last modified: 2026-12-14 17:54 UTC
 ! Entries: 759
-! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
+! Homepage: https://github.com/BlockList-Lab/Blocklist-hub
 !
 ||0077777700140002.myhomescreen.tv^
 ||1oavsblobprodcus350.blob.core.windows.net^
