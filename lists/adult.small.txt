@@ -1,8 +1,8 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 48185
-! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
+! Last modified: 2026-12-14 17:54 UTC
+! Entries: 48188
+! Homepage: https://github.com/BlockList-Lab/Blocklist-hub
 !
 ||0.oldgyhogola.com^
 ||0.xd-cdn.com^
@@ -975,6 +975,7 @@
 ||a-hadaka.jp^
 ||a-lot-of-nudes.ginandgyn.com^
 ||a-table.paris^
+||a-xnxx.com^
 ||a.bestcontentprogram.top^
 ||a.bodyzoom.ru^
 ||a.exosrv.com^
@@ -1315,7 +1316,6 @@
 ||adultimgshare.co.uk^
 ||adultinc.com^
 ||adultiptv.net^
-||adultiq.club^
 ||adultism.com^
 ||adultism.org^
 ||adultjoy.net^
@@ -3967,6 +3967,7 @@
 ||bananabunny.com^
 ||bananagays.com^
 ||bananaguide.com^
+||bananamovies.net^
 ||bananamovies.org^
 ||bananasfamosas.com.br^
 ||bananasfamosas.net^
@@ -7442,7 +7443,6 @@
 ||content.jjvids.com^
 ||content.leenks.com^
 ||content.pop6.com^
-||content.risquesluts.com^
 ||contentdef.com^
 ||contentpays.info^
 ||contents.sex-explorer.com^
@@ -12375,6 +12375,7 @@
 ||fuckmatureporntube.com^
 ||fuckmaturewhore.com^
 ||fuckmeblack.com^
+||fuckmebook.com^
 ||fuckmegrandpa.com^
 ||fuckmehd.pro^
 ||fuckmelikethereisnotomorrow.com^
@@ -25254,6 +25255,7 @@
 ||oudoll.com^
 ||ounoun.com^
 ||ouramateursluts.com^
+||ourdream.ai^
 ||ourgrannypics.com^
 ||ourhappyhardcore.com^
 ||ourhdporn.com^
@@ -27413,6 +27415,7 @@
 ||porngrabbz.com^
 ||porngrader.com^
 ||porngrand.com^
+||porngray.com^
 ||porngrey.com^
 ||porngrill.com^
 ||porngrouplink.com^
@@ -27545,7 +27548,6 @@
 ||pornhub-deutsch.info^
 ||pornhub-deutsch.net^
 ||pornhub-gay.pro^
-||pornhub-pics.com^
 ||pornhub-sex-videos.ru^
 ||pornhub-teen.com^
 ||pornhub-tv.com^
@@ -31169,6 +31171,7 @@
 ||ripemom.com^
 ||ripthatbitch.com^
 ||riskyteenvideo.com^
+||risquesluts.com^
 ||ritzyamateursex.com^
 ||rivcams.com^
 ||riverasian.com^
@@ -33916,7 +33919,6 @@
 ||sickporn.in^
 ||sid-vd.ru^
 ||side6.dk^
-||sidebar.angelfire.com^
 ||sidfit.co.in^
 ||sieudam.biz^
 ||sieudamtv.com^
@@ -33935,6 +33937,7 @@
 ||sikispornox.shop^
 ||sikmek.com^
 ||sikwap.mobi^
+||silebah.com^
 ||siliconbeachusc.com^
 ||siliconelovers.co.uk^
 ||siliconelovers.com^
@@ -40431,7 +40434,6 @@
 ||www.8muses.com^
 ||www.91cg.com^
 ||www.a-shemaletube.com^
-||www.a-xnxx.com^
 ||www.aa-club.com.cn^
 ||www.abby-winters.net^
 ||www.abbywinters1.com^
@@ -44224,6 +44226,7 @@
 ||xhamster5.desi^
 ||xhamster7.com^
 ||xhamster7.desi^
+||xhamster8.adultiq.club^
 ||xhamster8.desi^
 ||xhamster9.desi^
 ||xhamstercreators.com^
