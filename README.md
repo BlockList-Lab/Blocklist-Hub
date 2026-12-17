@@ -1,6 +1,6 @@
 # Blocklist Hub
 
-दुनिया की कई बड़ी blocklists → category में बँटी → dedupe → AdGuard Home के लिए तैयार। सब कुछ GitHub Actions पर, रोज़ auto-update।
+दुनिया की कई बड़ी blocklists → category में बँटी → dedupe → AdGuard Home के लिए तैयार। GitHub Actions पर कम-से-कम 72 घंटे के अंतराल पर स्वतः पुनर्निर्माण और अपडेट (GitHub Actions रोज़ समय-जाँच करता है)।
 
 ## Setup (एक बार)
 1. GitHub पर **public** repo बनाएँ (जैसे `blocklist-hub`) और ये सारी files upload/push करें।
@@ -29,11 +29,18 @@ Filters → DNS blocklists → Add blocklist → Add a custom list। सार�
 
 ## कैसे चलता है
 - `sources.toml` : category → source URLs। Category का क्रम = priority; एक domain सिर्फ़ पहली category में जाता है।
-- `build.py` : fetch → parse (hosts / adblock / plain) → allowlist हटाना → हर tier के लिए अलग dedupe → parent-domain collapse → `lists/*.txt`
+- `build.py` : हर बार स्रोतों से नई सूची बनाता है (पुरानी सूची में केवल append नहीं करता)। इसलिए upstream स्रोत से हटे domain अगली सफल build में हट जाते हैं और नए domain जुड़ जाते हैं।
+- पुनरावृत्ति नियंत्रण: समान domain को एक tier की श्रेणियों में दोबारा नहीं रखा जाता; parent domain मौजूद हो तो उसके subdomain हटते हैं; allowlist वाले domain और उनके subdomain बाहर रहते हैं।
+- `small < medium < large` tiers cumulative हैं। अलग-अलग tier files में समान entries होना अपेक्षित है; एक ही डिवाइस पर एक category का केवल एक tier चुनें।
+- `universal.<tier>.txt` में ON श्रेणियाँ पहले से सम्मिलित हैं। इसे उन्हीं category lists के साथ एक साथ चालू न करें।
+- कोई स्रोत अस्थायी रूप से विफल हो तो Actions log में दिखता है। यदि सूची अचानक 50% से अधिक घटती है, safety check build रोक देता है ताकि अस्थायी नेटवर्क/स्रोत समस्या से अच्छी सूची मिट न जाए।
+- निष्क्रिय/404 स्रोतों की पुष्टि Actions log में करें; स्थायी रूप से बंद स्रोत को `sources.toml` से हटाएँ और उसके स्थान पर विश्वसनीय सक्रिय स्रोत जोड़ें। केवल एक असफल fetch के आधार पर स्रोत स्वतः हटाना सुरक्षित नहीं है।
 - Safety: किसी category का size अचानक 50% से ज़्यादा घटे तो build रुक जाता है (list खराब नहीं होती)।
 - कुछ नहीं बदला तो commit नहीं होता।
 
-## रोज़ का काम
+## हर 72 घंटे में होने वाला अपडेट और सूची की सफाई
+- हर scheduled run पर स्रोतों से सूची फिर बनाई जाती है; पुरानी entries को अंधाधुंध जमा नहीं किया जाता।
+- upstream से हटे domains अगली सफल build में हटते हैं; नए domains अपने-आप जुड़ते हैं।
 - गलत block हुई site → `allowlist/allow.txt` में domain जोड़ें।
 - अपना extra block → `custom/block.txt`।
 - नई list → `sources.toml` में सही category के `urls` में जोड़ें।
