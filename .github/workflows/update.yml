@@ -1,7 +1,8 @@
 name: Update blocklists
 on:
   schedule:
-    - cron: "30 2 * * *"      # roz 02:30 UTC = 08:00 IST
+    # Daily check; actual rebuild runs only after at least 72 hours.
+    - cron: "30 2 * * *"      # 02:30 UTC = 08:00 IST
   workflow_dispatch:
   push:
     paths: [sources.toml, build.py, "allowlist/**", "custom/**"]
@@ -18,8 +19,30 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - run: python build.py
+      - name: Check 72-hour refresh interval
+        id: gate
+        run: |
+          last="$(cat .last_update 2>/dev/null || true)"
+          if [ -z "$last" ]; then
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          else
+            last_epoch="$(date -u -d "$last" +%s)"
+            now_epoch="$(date -u +%s)"
+            if (( now_epoch - last_epoch >= 259200 )); then
+              echo "run=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "run=false" >> "$GITHUB_OUTPUT"
+              echo "Last successful refresh is less than 72 hours old; skipping."
+            fi
+          fi
+      - name: Rebuild blocklists
+        if: steps.gate.outputs.run == 'true'
+        run: python build.py
+      - name: Record successful refresh time
+        if: steps.gate.outputs.run == 'true'
+        run: date -u '+%Y-%m-%dT%H:%M:%SZ' > .last_update
       - name: Commit if changed
+        if: steps.gate.outputs.run == 'true'
         run: |
           git config user.name "blocklist-bot"
           git config user.email "actions@users.noreply.github.com"
