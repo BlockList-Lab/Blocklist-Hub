@@ -1,0 +1,41 @@
+! Title: Blocklist Hub - scam.small
+! Description: Scam, fraud, spam, fake shops [small]
+! Last modified: 2026-12-17 20:16 UTC
+! Entries: 35
+! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
+!
+||5fdb2331d9d15.site123.me^
+||602a84.myshopify.com^
+||638f474304a2b.site123.me^
+||awsea.eu.cc^
+||bakta8.myshopify.com^
+||buy-bitcoin.pagedemo.co^
+||charj7.myshopify.com^
+||eco-pellet.company.site^
+||elektro-outlet24.myshopify.com^
+||erix9.myshopify.com^
+||gardensvergen30.myshopify.com^
+||gardensvergen36.myshopify.com^
+||grunraum.myshopify.com^
+||gutmahroboter.myshopify.com^
+||h4g3z1-fake.web.app^
+||hoeschag.company.site^
+||kleinre.myshopify.com^
+||larc90.myshopify.com^
+||lola58.myshopify.com^
+||lunaxadv.myshopify.com^
+||materialde.myshopify.com^
+||mf-versandhandel-gmbh.myshopify.com^
+||nsk-gmbh.myshopify.com^
+||pellet-bio.company.site^
+||pellet-ecos.company.site^
+||playstation-boome.myshopify.com^
+||pp-handels-gmbh.myshopify.com^
+||sparfuchs-vergleich.base44.app^
+||sunsoilshop.myshopify.com^
+||web.tyrioncapital.live^
+||webtrader.aptos-ai.net^
+||webtrader.quantiumax.net^
+||weleda.sa.com^
+||wilhelm-daume-gmbh.myshopify.com^
+||zaniro.eu.cc^

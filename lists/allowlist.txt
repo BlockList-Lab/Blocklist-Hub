@@ -1,0 +1,14 @@
+! Title: Blocklist Hub - Allowlist
+! Description: AdGuard Home DNS allowlist
+! Last modified: 2026-12-17 20:16 UTC
+! Entries: 8
+! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
+!
+@@||captive.apple.com^
+@@||clients3.google.com^
+@@||connectivitycheck.gstatic.com^
+@@||msftconnecttest.com^
+@@||rustdesk.com^
+@@||s.youtube.com^
+@@||tailscale.com^
+@@||www.msftncsi.com^
