@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-16 13:41 UTC
-! Entries: 40888
+! Last modified: 2026-12-17 08:46 UTC
+! Entries: 40891
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -7375,6 +7375,7 @@
 ||bigdata.clarin.com^
 ||bigfishapparel.com^
 ||biggerbling.com^
+||bighornbasin.net^
 ||bigpicframing.com^
 ||bigworldfashion.com^
 ||bijkep.hotelesestelar.com^
@@ -7398,6 +7399,7 @@
 ||biologylog.com^
 ||biophysicsgroup.actonservice.com^
 ||birthdaybelief.com^
+||biscuitbox.net^
 ||bisko.mall.tv^
 ||bismetrics.experian.com^
 ||bison.actonservice.com^
@@ -7542,6 +7544,7 @@
 ||booking.getwaitnot.com^
 ||books-analytics-events.news.apple-dns.net^
 ||boomboomcloud.com^
+||boomerang.dell.com^
 ||boostbehavior.com^
 ||bopmkf.lolahome.es^
 ||boqufs.2nn.jp^
@@ -13499,7 +13502,6 @@
 ||get.lu.gg^
 ||get.mastersapp.com^
 ||get.medifi.com^
-||get.megastarfinancial.com^
 ||get.miso.kr^
 ||get.mistplay.com^
 ||get.mndbdy.ly^
@@ -24360,6 +24362,7 @@
 ||pbcs.nypost.com^
 ||pbcs.pagesix.com^
 ||pbecrm.aquanet.ru^
+||pbjs-stream.bydata.com^
 ||pbm-email.rightwayhealthcare.com^
 ||pbox.no.photobox.com^
 ||pbox.photobox.at^
@@ -24933,7 +24936,6 @@
 ||priceypies.com^
 ||pricklyplant.com^
 ||pricklypollution.com^
-||prideproms.com^
 ||primary-app.hotdoc.com.au^
 ||primary.hasegawa.jp^
 ||primavera.actonservice.com^
@@ -34772,6 +34774,7 @@
 ||telemetry-eastus.trafficmanager.inmobi.com^
 ||telemetry.adsninja.ca^
 ||telemetry.boxt.co.uk^
+||telemetry.bydata.com^
 ||telemetry.chrobinson.com^
 ||telemetry.codefusion.technology^
 ||telemetry.commonspirit.org^

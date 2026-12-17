@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-16 13:41 UTC
-! Entries: 152576
+! Last modified: 2026-12-17 08:46 UTC
+! Entries: 152585
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -9701,6 +9701,7 @@
 ||52tyctnlwudd9dgx.net.daraz.com^
 ||5339czg214f26vjk.net.daraz.com^
 ||5363316.marketing.numi.com^
+||5363316.trackerinfo.southbeachdiet.com^
 ||53frjn7jlru2ddvi.net.daraz.com^
 ||53nj4jer2rs94ck8.net.daraz.com^
 ||53nwzjnv8b1s7sqq.net.daraz.com^
@@ -52878,6 +52879,7 @@
 ||eddrt.tt-qe2.omtrdc.net^
 ||eddwe-interaction.net.daraz.com^
 ||edealerelectraltd.net.daraz.com^
+||edeals.rhymebiz.com^
 ||edefaultsticbeanstalkyancancook.net.daraz.com^
 ||edelfabrik.abgsex.net.daraz.com^
 ||edelivery-cpttdev.net.daraz.com^
@@ -63363,7 +63365,6 @@
 ||get.lu.gg^
 ||get.mastersapp.com^
 ||get.medifi.com^
-||get.megastarfinancial.com^
 ||get.miso.kr^
 ||get.mistplay.com^
 ||get.mndbdy.ly^
@@ -63743,6 +63744,7 @@
 ||gettesamples.cssamples41.net.daraz.com^
 ||gettessl.wintessl.net.daraz.com^
 ||gettetopxx.wintetopxx.net.daraz.com^
+||gettoknow.skookum.com^
 ||gettunable.affinityblue.com^
 ||getwellsoonmessage-stage-legacy.net.daraz.com^
 ||getwellsoonmessage-stagingabgsex.net.daraz.com^
@@ -89937,6 +89939,7 @@
 ||load.ss.seniorenverhuizing-regionaal.nl^
 ||load.ss.sensitivestrength.com^
 ||load.ss.servergempa100.com^
+||load.ss.sevenheavens.de^
 ||load.ss.sfcitywear.com^
 ||load.ss.shape.com.bd^
 ||load.ss.shaperly.es^
@@ -96473,6 +96476,7 @@
 ||marketing-spyder-vpdp.net.daraz.com^
 ||marketing-staging12.net.daraz.com^
 ||marketing-temp.net.daraz.com^
+||marketing-test.aqr.com^
 ||marketing-tomcat.net.daraz.com^
 ||marketing-tur.net.daraz.com^
 ||marketing-v2-interaction.net.daraz.com^
@@ -115273,6 +115277,7 @@
 ||pond.scrollhaus.ai^
 ||pool.jungle-vpn.com^
 ||pool.onjoyri.de^
+||pool.onjoyride.com^
 ||pool1.ioam.de^
 ||pool2.ioam.de^
 ||pool4.ioam.de^
@@ -122616,6 +122621,7 @@
 ||smetrics.partnerbrands.com^
 ||smetrics.payback.mx^
 ||smetrics.pch.com^
+||smetrics.pfaassetmanagement.dk^
 ||smetrics.pfaejendomme.dk^
 ||smetrics.plansponsor.com^
 ||smetrics.powertracagri.com^
@@ -123952,6 +123958,7 @@
 ||sstats.lfg.com^
 ||sstats.nikkei.com^
 ||sstats.o2tvsport.cz^
+||sstats.vattenfall.se^
 ||sstats.wartsila.com^
 ||sstduat-tps.net.daraz.com^
 ||sstp-az.net.daraz.com^
@@ -132547,6 +132554,7 @@
 ||tmblct.net.daraz.com^
 ||tmboi.365online.com^
 ||tmboi.bol-na.bankofirelanddigital.com^
+||tmboi.businessonline-boi.com^
 ||tmboi.sepa-commercial.boigroup.net^
 ||tmcdn.7sultanscasino.com^
 ||tmcdn.alljackpotscasino.com^
@@ -151605,6 +151613,7 @@
 ||zm8cvtztwkzqsghcpie2.net.daraz.com^
 ||zm8cvtztwkzqszr2pk5kb37ai3yd72.net.daraz.com^
 ||zm8cvtztwkztsbe2.net.daraz.com^
+||zmmrpv.peterglenn.com^
 ||zmr07.net.daraz.com^
 ||znb0hvqxub2x3zgh.net.daraz.com^
 ||znb1hvqxub2x3zghzfp1kxdpa4ksm3e9.net.daraz.com^

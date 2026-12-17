@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-16 13:41 UTC
-! Entries: 48188
+! Last modified: 2026-12-17 08:46 UTC
+! Entries: 48185
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -3967,7 +3967,6 @@
 ||bananabunny.com^
 ||bananagays.com^
 ||bananaguide.com^
-||bananamovies.net^
 ||bananamovies.org^
 ||bananasfamosas.com.br^
 ||bananasfamosas.net^
@@ -25255,7 +25254,6 @@
 ||oudoll.com^
 ||ounoun.com^
 ||ouramateursluts.com^
-||ourdream.ai^
 ||ourgrannypics.com^
 ||ourhappyhardcore.com^
 ||ourhdporn.com^
@@ -27415,7 +27413,6 @@
 ||porngrabbz.com^
 ||porngrader.com^
 ||porngrand.com^
-||porngray.com^
 ||porngrey.com^
 ||porngrill.com^
 ||porngrouplink.com^

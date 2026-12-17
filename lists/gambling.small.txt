@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-12-16 13:41 UTC
-! Entries: 4331
+! Last modified: 2026-12-17 08:46 UTC
+! Entries: 4330
 ! Homepage: https://github.com/kkant78/Blocklist-Hub
 !
 ||007win.com^
@@ -2655,7 +2655,6 @@
 ||nhacai88.net^
 ||nhacai888b.com^
 ||nhacaipro.vip^
-||nhacaisodo.net^
 ||nhacaisomot.com^
 ||nhacaiuytin.life^
 ||nhanthuong88.com^
