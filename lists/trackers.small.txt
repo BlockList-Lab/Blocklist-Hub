@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 40891
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 40889
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0.net.easyjet.com^
@@ -18610,7 +18610,6 @@
 ||log.hypebeast.com^
 ||log.idnes.cz^
 ||log.intellimize.co^
-||log.isnssdk.com^
 ||log.kinolights.com^
 ||log.mediacategory.com^
 ||log.mmstat.com^
@@ -22753,7 +22752,6 @@
 ||momyjw.jobninja.com^
 ||mon.domdog.io^
 ||mon.ingservices.nl^
-||mon.isnssdk.com^
 ||money.clerkie.io^
 ||monitor-api.blackcrow.ai^
 ||monitor.agenedia.com^

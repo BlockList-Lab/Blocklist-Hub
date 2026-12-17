@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - scam.small
 ! Description: Scam, fraud, spam, fake shops [small]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 35
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 36
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||5fdb2331d9d15.site123.me^
@@ -33,6 +33,7 @@
 ||pp-handels-gmbh.myshopify.com^
 ||sparfuchs-vergleich.base44.app^
 ||sunsoilshop.myshopify.com^
+||swissborg.com-prime.app^
 ||web.tyrioncapital.live^
 ||webtrader.aptos-ai.net^
 ||webtrader.quantiumax.net^

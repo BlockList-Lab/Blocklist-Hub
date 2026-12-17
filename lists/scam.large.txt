@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - scam.large
 ! Description: Scam, fraud, spam, fake shops [large]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 463707
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 463723
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0-1.ir^
@@ -11926,6 +11926,7 @@
 ||3c198wg3.top^
 ||3c1gm2kdjv3.top^
 ||3c2d334887b15633.com^
+||3c2xflq8mztc.live^
 ||3c4dcwm2.top^
 ||3c4ecb6549d878cdb81a0fbb4cfcd955.serveo.net^
 ||3c55d13f6521c43f.com^
@@ -19112,6 +19113,7 @@
 ||6b8w57z656.cyou^
 ||6bb35fb335261382.com^
 ||6bb54131fdbc5043.com^
+||6bbqbdc2b960.live^
 ||6bcgg87x.top^
 ||6bcjr6fkq5y4.top^
 ||6bd8zk49.top^
@@ -26191,6 +26193,7 @@
 ||97lztd168.com^
 ||97m8q79f9.com^
 ||97pg5khhprx.top^
+||97t3nh4kk510.live^
 ||97txffc.com^
 ||97txhvv6.top^
 ||97w5j5vq.top^
@@ -29937,7 +29940,6 @@
 ||acccsscnfrmccnt.com^
 ||acccv2billing.z13.web.core.windows.net^
 ||accede-info.webcindario.com^
-||acceder-a-mon-free.hubside.fr^
 ||acceder1.webcindario.com^
 ||accedi-al-modulo.com^
 ||accedi-binance.com^
@@ -34952,7 +34954,6 @@
 ||alamoursales.com^
 ||alamriau.blogspot.com^
 ||alamscoot.shop^
-||alamshalalltd.com^
 ||alanamcdowall.shop^
 ||alanamona.shop^
 ||alanavisa.ru^
@@ -37038,6 +37039,7 @@
 ||alliancegpc.com^
 ||alliancegroupplc.com^
 ||alliancelawfirm.ng^
+||alliancelitelimited.ltd^
 ||alliancelitewebsuite.weebly.com^
 ||alliancemarketltd.com^
 ||alliancemonocare.com^
@@ -42348,7 +42350,6 @@
 ||appbestdelivery.com.br^
 ||appbet123.com^
 ||appbet252.com^
-||appbet365.app^
 ||appbet365.bet^
 ||appbinacryptos.com^
 ||appbinge.com^
@@ -55751,6 +55752,7 @@
 ||bet365806.com^
 ||bet365807.com^
 ||bet365809.com^
+||bet3658111.com^
 ||bet365815.com^
 ||bet365819.com^
 ||bet365820.com^
@@ -82213,6 +82215,7 @@
 ||citydelivery.shop^
 ||cityessentials.shop^
 ||cityfinancetrust.com^
+||cityfirstbnk.com^
 ||cityfirstfund.com^
 ||cityfoodequipment.shop^
 ||citygoldbank.com^
@@ -91601,6 +91604,7 @@
 ||crackyhead.github.io^
 ||cradamarketing.com^
 ||cradlebedshop.com^
+||craf.kro.kr^
 ||craft-decoration.com^
 ||craftartstore.com^
 ||craftbarboroda.ru^
@@ -98060,7 +98064,6 @@
 ||d8q3v041.com^
 ||d8qf1q9c68.top^
 ||d8sadasdasdasdas.z13.web.core.windows.net^
-||d8sj9.shop^
 ||d8tzwbw3.top^
 ||d8xjsrl0j1jw.xyz^
 ||d8zcg5psvn.xyz^
@@ -105585,6 +105588,7 @@
 ||discordgo.online^
 ||discordgo.org^
 ||discordguides.com^
+||discordhelper.com^
 ||discordhistory.org^
 ||discordhive.com^
 ||discordhost.online^
@@ -109452,6 +109456,7 @@
 ||drmartenssg.top^
 ||drmartenssingapore.com^
 ||drmartenssouth-africa.co.za^
+||drmartenssouthafrica.com^
 ||drmartenssweden.com^
 ||drmartensusoutletstore.shop^
 ||drmatensinc.com^
@@ -118101,6 +118106,7 @@
 ||erotobit.cc^
 ||erotrade.ltd^
 ||erotrade.org^
+||erotycznepanie.pl^
 ||erouforvkxurxfgo.shop^
 ||erovibesxa.shop^
 ||erp.ggcc-orange.com^
@@ -128334,6 +128340,7 @@
 ||fil-son-eu.shop^
 ||fila-colombia.co^
 ||fila-greece-outlet.com^
+||fila-ireland.com^
 ||fila-mexico.com^
 ||fila-rom.com^
 ||fila-romania.top^
@@ -129336,7 +129343,6 @@
 ||firstround-crypto.com^
 ||firstrrng.github.io^
 ||firstrunnerexpressdelivery.com^
-||firstrustciti.com^
 ||firstsecurecreditunion.com^
 ||firstsellgo.shop^
 ||firstshow1.store^
@@ -129501,6 +129507,7 @@
 ||fitflickers.com^
 ||fitflop-canada.org^
 ||fitflop-ch.com^
+||fitflop-polska.com^
 ||fitflop-se.com^
 ||fitflop-shop-de.com^
 ||fitflopenespana.com^
@@ -144098,7 +144105,6 @@
 ||gmails.site^
 ||gmailsapp.com^
 ||gmailsat.com.tr^
-||gmailsatinal.online^
 ||gmailsell.net^
 ||gmailseo.com^
 ||gmailservizi.cloud^
@@ -146893,6 +146899,7 @@
 ||googleadsense.shop^
 ||googleadseo.com^
 ||googleadservice-network.com^
+||googleadservices.de^
 ||googleadsessentials.com^
 ||googleadsexpert.agency^
 ||googleadsexpert.net^
@@ -161225,7 +161232,6 @@
 ||hfrp.org^
 ||hfrxcd.blogspot.nl^
 ||hfsljk.com^
-||hfsuit.com^
 ||hft-jp-fx.com^
 ||hft-jp-fx.net^
 ||hftbfr.blogspot.com^
@@ -161350,6 +161356,7 @@
 ||hg2828.vip^
 ||hg2fpvu9utj4.com^
 ||hg2mgt888.com^
+||hg308.vip^
 ||hg308859.com^
 ||hg318999.com^
 ||hg3330.vip^
@@ -165901,7 +165908,6 @@
 ||homedepotkidsworkshops.com^
 ||homedepotmanila.com^
 ||homedepotmetalstructures.com^
-||homedepotmore.com^
 ||homedepotnc.com^
 ||homedepotool.com^
 ||homedepotools.click^
@@ -175892,6 +175898,7 @@
 ||instagrampt.top^
 ||instagramr.ru^
 ||instagramradio.com^
+||instagramrecovery.com^
 ||instagramrecovery.us^
 ||instagramrecoverypassword.com^
 ||instagramreeldownloader.com^
@@ -181762,6 +181769,7 @@
 ||jhgjhhjc.xyz^
 ||jhgjjgjgjjhk.weebly.com^
 ||jhgjnbgujhgj.top^
+||jhgpbf6btiyx.live^
 ||jhgrhx.blogspot.ca^
 ||jhgrhx.blogspot.com^
 ||jhgrhx.blogspot.de^
@@ -186558,7 +186566,6 @@
 ||k-riverland.jpeyem.com^
 ||k-shopbusiness.com^
 ||k-shopstore.com^
-||k-swisscanada.com^
 ||k-swissusa.com^
 ||k-szepborguru.hu^
 ||k-tiktok.top^
@@ -192962,6 +192969,7 @@
 ||kra32att.ru^
 ||kra32c.cc^
 ||kra32cc.com^
+||kra32cc.net^
 ||kra32ccc.ru^
 ||kra32r.ru^
 ||kra32s.cc^
@@ -193430,6 +193438,7 @@
 ||kreditvertex.com^
 ||kreditypro.online^
 ||kredytunelofinance.com^
+||kredytynasms.pl^
 ||kreekanuslogin.webflow.io^
 ||kreekenlogine.webflow.io^
 ||kreekerloginlo.webflow.io^
@@ -220075,6 +220084,7 @@
 ||microsoftspace.net^
 ||microsoftspace.org^
 ||microsoftspecialist.net^
+||microsoftsservices.com^
 ||microsoftsso.org^
 ||microsoftstargate.com^
 ||microsoftstore.cfd^
@@ -240524,6 +240534,7 @@
 ||office365onlinehelp.com^
 ||office365org.com^
 ||office365outlookadmin8403f.webflow.io^
+||office365pdfshare.com^
 ||office365proplus.com^
 ||office365renewal.com^
 ||office365schoolemailupdate.wordpress.com^
@@ -245663,6 +245674,7 @@
 ||optimummax1.weebly.com^
 ||optimumnutrition-japan.com^
 ||optimumnutritionhrvatska.com^
+||optimumnutritionid.com^
 ||optimumnutritionitaly.com^
 ||optimumnutritionsa.com^
 ||optimumoptiontrade.live^
@@ -258958,6 +258970,7 @@
 ||pleasantpuppieshome.co.za^
 ||pleasaramsterdam.com^
 ||pleasaraustralia.com^
+||pleasarbelgie.com^
 ||pleasarbelgium.com^
 ||pleasarcanada.com^
 ||pleasarespana.com^
@@ -273565,6 +273578,7 @@
 ||redeemcodcp.com^
 ||redeemcodfree.xyz^
 ||redeemfight.com^
+||redeemgift-amazon.com^
 ||redeemrobloxcode.net^
 ||redeems.krafton-reward.com^
 ||redeemx.eventmidasbuys.com^
@@ -290708,6 +290722,7 @@
 ||servs-yandex.online^
 ||servs-yandex.ru^
 ||servweb-srv.weebly.com^
+||serw.dcms.site^
 ||serwallkap.shop^
 ||serwer2420363.home.pl^
 ||serwer2434649.home.pl^
@@ -291554,6 +291569,7 @@
 ||sgzbpx.boats^
 ||sgzk960.shop^
 ||sgzrfbdc.xyz^
+||sgztlhpq7hjh.live^
 ||sgzx0606.com^
 ||sgzxbxhg.com^
 ||sh-107790.square.site^
@@ -302382,7 +302398,6 @@
 ||spotify-avalie.com^
 ||spotify-avi.com^
 ||spotify-awards.com^
-||spotify-br.com^
 ||spotify-caratstation.com^
 ||spotify-cdn.com^
 ||spotify-clone-44.netlify.app^
@@ -302850,7 +302865,6 @@
 ||spotifypremiumapk.net.br^
 ||spotifypremiumapk.tr^
 ||spotifypremiumapk.web.tr^
-||spotifypremiumapkd.com^
 ||spotifypremiumapkes.com^
 ||spotifypremiumapkoficial.site^
 ||spotifypremiumapkpt.com.br^
@@ -313007,6 +313021,7 @@
 ||swissborg-crypto.com^
 ||swissborg-crypto.fr^
 ||swissborg-wallit-io.webflow.io^
+||swissborg.com-prime.app^
 ||swissborgproex.com^
 ||swissborgtrading.cfd^
 ||swissbsorg-wallet.webflow.io^
@@ -324865,6 +324880,7 @@
 ||telegrampartnerstvo.ru^
 ||telegrampb.com^
 ||telegrampc.cc^
+||telegrampc.net^
 ||telegrampc.org^
 ||telegrampcn.com^
 ||telegrampco.com^
@@ -325278,6 +325294,7 @@
 ||telegramtitan.com^
 ||telegramtj.cc^
 ||telegramtj.com^
+||telegramtk.com^
 ||telegramtl.com^
 ||telegramtlhapp.top^
 ||telegramtn.com^
@@ -325714,6 +325731,7 @@
 ||telegrem-safe.asia^
 ||telegrem-web.vip^
 ||telegrem-web.xyz^
+||telegrem.ing^
 ||telegrem.ink^
 ||telegrem.love^
 ||telegrem.pub^
@@ -331368,7 +331386,6 @@
 ||tibesti.net^
 ||tibet.com.br^
 ||tibetandogchew.shop^
-||tibetin.com^
 ||tibiawiki.com.br^
 ||tibiletti.shop^
 ||tibobit.com^
@@ -334775,6 +334792,7 @@
 ||tiktokshop901.shop^
 ||tiktokshop91.shop^
 ||tiktokshop97.shop^
+||tiktokshop98.shop^
 ||tiktokshop99.ltd^
 ||tiktokshop99.tech^
 ||tiktokshop99.top^
@@ -364168,6 +364186,7 @@
 ||vpn-private.workers.dev^
 ||vpn-telegram.ru^
 ||vpn-tiktok.com^
+||vpn-v-telegram.ru^
 ||vpn-vpn-vpn.ru^
 ||vpn.blunt.de^
 ||vpn.harmoneyseasia.com^
@@ -366031,6 +366050,7 @@
 ||w3txfml.cyou^
 ||w3v9x8b4j2y7p0k1t5q.xyz^
 ||w3x05cgqpv19hu4h.xyz^
+||w4.nz^
 ||w4.wf^
 ||w41cq117mz.skin^
 ||w41jc7n.cyou^
@@ -372542,6 +372562,7 @@
 ||whatsapp-ur.com^
 ||whatsapp-v.com^
 ||whatsapp-validator.online^
+||whatsapp-verify.com^
 ||whatsapp-vhod.ru^
 ||whatsapp-vi.top^
 ||whatsapp-vidio-virall.xxuz.com^
@@ -372998,7 +373019,6 @@
 ||whatsappdi.com^
 ||whatsappdigicides.online^
 ||whatsappdirectmessage.com^
-||whatsappdirecto.com^
 ||whatsappdireita.chat^
 ||whatsappdj.com^
 ||whatsappdj9hy.xyz^
@@ -373290,6 +373310,7 @@
 ||whatsappij.com^
 ||whatsappik.com^
 ||whatsappil.com^
+||whatsappim.com^
 ||whatsappindir.net^
 ||whatsappinstalling.co^
 ||whatsappinternship.com^
@@ -375395,6 +375416,7 @@
 ||windowdefalerts-error0x21909-alert-virus-detected.pages.dev^
 ||windowdefalerts-error0x21910-alert-virus-detected.pages.dev^
 ||windowhomesavings.com^
+||windowlight.org^
 ||windows-10patch.in^
 ||windows-activat.com^
 ||windows-drive20.com^
@@ -384104,7 +384126,6 @@
 ||www.allegrolokalnie.562341ge.top^
 ||www.allegrolokalnie.56399459303.cfd^
 ||www.allegrolokalnie.5649573002.sbs^
-||www.allegrolokalnie.565541th.top^
 ||www.allegrolokalnie.5674809373.cfd^
 ||www.allegrolokalnie.56748438793.cfd^
 ||www.allegrolokalnie.5702dv7gn4rezerwacja.top^
@@ -384756,7 +384777,6 @@
 ||www.allegrolokalnie.oferta7b2xi938ue1q3s7bs.cfd^
 ||www.allegrolokalnie.oferta812738127312873.cfd^
 ||www.allegrolokalnie.oferta83023.shop^
-||www.allegrolokalnie.oferta83402.shop^
 ||www.allegrolokalnie.oferta834021.shop^
 ||www.allegrolokalnie.oferta83423.shop^
 ||www.allegrolokalnie.oferta8348318123732771.sbs^
@@ -385001,6 +385021,7 @@
 ||www.allegrolokalnie.pl-56435634534564563629744345.xyz^
 ||www.allegrolokalnie.pl-567f786.sbs^
 ||www.allegrolokalnie.pl-62381.sbs^
+||www.allegrolokalnie.pl-6274281.click^
 ||www.allegrolokalnie.pl-637263.click^
 ||www.allegrolokalnie.pl-639173.click^
 ||www.allegrolokalnie.pl-643639l4.cfd^
@@ -391266,7 +391287,6 @@
 ||www.erosponsorki.pl^
 ||www.erosrendvarplatform.click^
 ||www.erotilink.com^
-||www.erotycznepanie.pl^
 ||www.erovszd.bond^
 ||www.erovszh.bond^
 ||www.erovszx.bond^
@@ -394797,7 +394817,6 @@
 ||www.kingkong.co^
 ||www.kingkonta.pl^
 ||www.kingseoexpert.com^
-||www.kingsway-trust.net^
 ||www.kingswaytrust.net^
 ||www.kingypule.pro^
 ||www.kinobaza.pl^
@@ -394961,7 +394980,6 @@
 ||www.kraviontel.site^
 ||www.kredanza.space^
 ||www.kredytybezbik.eu^
-||www.kredytynasms.pl^
 ||www.krelovant.site^
 ||www.krevantosh.digital^
 ||www.krevgridhub.online^
@@ -415312,7 +415330,6 @@
 ||xbkxktaobao.com^
 ||xbkz86vb.top^
 ||xblnwjfkyvgoh.work^
-||xblock.live^
 ||xbm0hjw.cyou^
 ||xbmfdputujmqn.shop^
 ||xbn.fortcica.ru.com^
@@ -453527,6 +453544,7 @@
 ||ygpnmxbmvhsp.com^
 ||ygqz.hottrack.biz^
 ||ygrccz.com^
+||ygrrvlvvgf.top^
 ||ygrsvy.top^
 ||ygselfq.monster^
 ||ygswdiwang.com^
@@ -455520,7 +455538,6 @@
 ||youtube-chanalyzer.com^
 ||youtube-channel.biz^
 ||youtube-channel.com^
-||youtube-channels.com^
 ||youtube-chat-search.com^
 ||youtube-chat.com^
 ||youtube-clone.com^
@@ -455750,7 +455767,6 @@
 ||youtube114.com^
 ||youtube123.org^
 ||youtube12k.com^
-||youtube138.org^
 ||youtube168.org^
 ||youtube18.love^
 ||youtube1822.com^

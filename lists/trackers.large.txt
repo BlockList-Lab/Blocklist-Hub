@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 152585
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 152584
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -134090,7 +134090,6 @@
 ||tr.news.lokapimail.com^
 ||tr.news.maisonfoody.com^
 ||tr.news.maisons-du-monde.com^
-||tr.news.manufacturing.fr^
 ||tr.news.normandie.cci.fr^
 ||tr.news.ocs.fr^
 ||tr.news.ouestnormandie.cci.fr^

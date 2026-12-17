@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-17 20:29 UTC
-! Entries: 48185
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 48187
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -2890,7 +2890,6 @@
 ||api-gateway.dditsadn.com^
 ||api-p1.yksdks.com^
 ||api-p4.yksdks.com^
-||api-public.luckycrush.live^
 ||api.adultsclips.com^
 ||api.cherry.tv^
 ||api.ero-advertising.com^
@@ -17844,6 +17843,7 @@
 ||ixxxvids.com^
 ||ixxxx.video^
 ||iyalc.com^
+||iyfbodn.com^
 ||iyipornovideo.com^
 ||iyottube.com^
 ||izaltfilm.shop^
@@ -20558,6 +20558,7 @@
 ||luciesex.com^
 ||lucifersdarkangel.co.uk^
 ||lucky.porn^
+||luckycrush.live^
 ||luckyhumpers.com^
 ||luckypornvideos.com^
 ||luckyvirginz.com^
@@ -22032,6 +22033,7 @@
 ||mmfsexvideo.com^
 ||mmlive.link^
 ||mmlive.live^
+||mmlive.one^
 ||mmliveapp.top^
 ||mmmature.com^
 ||mmofreesex.games^
@@ -25254,6 +25256,7 @@
 ||oudoll.com^
 ||ounoun.com^
 ||ouramateursluts.com^
+||ourdream.ai^
 ||ourgrannypics.com^
 ||ourhappyhardcore.com^
 ||ourhdporn.com^
@@ -41911,7 +41914,6 @@
 ||www.lpsg.com^
 ||www.lsawards.com^
 ||www.luceporno.com^
-||www.luckycrush.live^
 ||www.lucycat.com^
 ||www.lustrous2ft.com^
 ||www.luvcelebs.com^

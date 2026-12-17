@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - scam.medium
 ! Description: Scam, fraud, spam, fake shops [medium]
-! Last modified: 2026-12-17 20:16 UTC
-! Entries: 30348
+! Last modified: 2026-12-17 20:51 UTC
+! Entries: 30349
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||100sport.tv^
@@ -1144,6 +1144,7 @@
 ||swiatfilmu24.blogspot.com^
 ||swietnebuty.pl^
 ||swiezaki.weebly.com^
+||swissborg.com-prime.app^
 ||sympatia.info.pl^
 ||syndication.exdynsrv.com^
 ||szokinfo247.blogspot.com^
