@@ -1,8 +1,8 @@
 ! Title: Blocklist Hub - gambling.small
 ! Description: Gambling / betting [small]
-! Last modified: 2026-12-12 17:13 UTC
+! Last modified: 2026-12-17 22:02 UTC
 ! Entries: 4330
-! Homepage: https://github.com/BlockList-Lab/Blocklist-hub
+! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||007win.com^
 ||007win.org^
@@ -879,6 +879,7 @@
 ||casiniabet.com^
 ||casino-pp.net^
 ||casinoadmiral.lt^
+||casinoae888.com^
 ||casinoandfriends.com^
 ||casinobg.info^
 ||casinobitco.in^
@@ -2169,12 +2170,12 @@
 ||kubet.biz^
 ||kubet.fo^
 ||kubet.life^
+||kubet.mobi^
 ||kubet.tel^
 ||kubet11.com^
 ||kubet11.tv^
 ||kubet11.vin^
 ||kubet77.vip^
-||kubet77.win^
 ||kubet79.bet^
 ||kubet8.us^
 ||kubet88.fun^
@@ -2654,7 +2655,6 @@
 ||nhacai88.net^
 ||nhacai888b.com^
 ||nhacaipro.vip^
-||nhacaisodo.net^
 ||nhacaisomot.com^
 ||nhacaiuytin.life^
 ||nhanthuong88.com^
@@ -3845,7 +3845,6 @@
 ||vwinbong.com^
 ||vwingioi.com^
 ||vwinnow.com^
-||vwinonline.com^
 ||vwinpro.com^
 ||vwinrocks.com^
 ||vwins.pro^
@@ -4116,6 +4115,7 @@
 ||www.kubet.ac^
 ||www.kubet.gg^
 ||www.kubet368.com^
+||www.kubet77.win^
 ||www.kubet79.me^
 ||www.l69.me^
 ||www.lasvegassportsbetting.com^

@@ -1,8 +1,8 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-14 17:54 UTC
-! Entries: 152574
-! Homepage: https://github.com/BlockList-Lab/Blocklist-hub
+! Last modified: 2026-12-17 22:02 UTC
+! Entries: 152584
+! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
 ||0-0-0-birkart-clws-ifs-globalmn.anntaylorinc.tt.omtrdc.net^
@@ -13722,6 +13722,7 @@
 ||a8clk.dr-40.com^
 ||a8clk.driver-island.com^
 ||a8clk.es.akyrise.jp^
+||a8clk.ex-wifi.jp^
 ||a8clk.form.coached.jp^
 ||a8clk.hikarinobe.com^
 ||a8clk.hotman-onlineshop.com^
@@ -13800,6 +13801,7 @@
 ||a8cv.ms-toushiguide.jp^
 ||a8cv.natulahonpo.com^
 ||a8cv.omakase-cyber-mimamori.net^
+||a8cv.online-mega.com^
 ||a8cv.p-antiaging.com^
 ||a8cv.palms-gym.com^
 ||a8cv.perrot.co^
@@ -15950,6 +15952,7 @@
 ||ama.quarks.de^
 ||ama.wdr.de^
 ||ama.wdrmaus.de^
+||amadeus.tt.omtrdc.net^
 ||amalto.actonservice.com^
 ||amanagement-application-springlication-spring.net.daraz.com^
 ||amanagementthenticate.net.daraz.com^
@@ -17024,7 +17027,6 @@
 ||app.dickssportinggoods.com^
 ||app.discover.com^
 ||app.dolinakrzny.digimuth.com^
-||app.domclick.ru^
 ||app.dreambox.ru.com^
 ||app.e.flukecal.com^
 ||app.e.intercall.com^
@@ -19293,7 +19295,6 @@
 ||basis-learner.net.daraz.com^
 ||basket-ui.tt-qe2.omtrdc.net^
 ||basket.mondo.link^
-||basket.taitra.tt.omtrdc.net^
 ||basketleague.tt.omtrdc.net^
 ||bassadone.tt-qe-ci1.omtrdc.net^
 ||bassano-del-grappastage.stage-bitchop.net.daraz.com^
@@ -23745,7 +23746,6 @@
 ||bluescopesteel.tt.omtrdc.net^
 ||bluesh55-addvbux.net.daraz.com^
 ||bluesh55.stagingparmakla.net.daraz.com^
-||blueshieldca.tt.omtrdc.net^
 ||bluewater.stagingparmakla.net.daraz.com^
 ||bluvue.actonservice.com^
 ||blytheco.actonservice.com^
@@ -25007,7 +25007,6 @@
 ||branch.tripcody.com^
 ||branch.uat.bfsgodirect.com^
 ||branch.vcf-test.vzw.dev.llabs.io^
-||branch.vsco.ninja^
 ||branch.wawa.com^
 ||branch.weeblme.com^
 ||branch.wellsitenavigator.com^
@@ -33064,6 +33063,7 @@
 ||cjsdemolition.net.daraz.com^
 ||ck0bwk2sxymc98un.n-switch.net.daraz.com^
 ||ck0bwk2sxymc98un.partner-pay.net.daraz.com^
+||ckies.net^
 ||cknpcrfqjr4ndu61.net.daraz.com^
 ||ckpxtt.justfly.com^
 ||ckrfluencens.emailvisikr.net.daraz.com^
@@ -35608,7 +35608,6 @@
 ||collector.betway.be^
 ||collector1.sooplive.co.kr^
 ||collector17.net.daraz.com^
-||collectors.taitra.tt.omtrdc.net^
 ||college.business.oregonstate.edu^
 ||collegeauthority.actonservice.com^
 ||collegium.net.daraz.com^
@@ -38028,7 +38027,6 @@
 ||criancasparajesusstagingybooster.net.daraz.com^
 ||cricket.brp.tt.omtrdc.net^
 ||cricket.saasydb.com^
-||crimewatch.taitra.tt.omtrdc.net^
 ||critics-toonjoa.net.daraz.com^
 ||critics.stage-ugportal.net.daraz.com^
 ||critics.stagehasani.net.daraz.com^
@@ -49958,7 +49956,6 @@
 ||e.frontshelf.io^
 ||e.frontsigns.com^
 ||e.ftw-labs.com^
-||e.fugazzifragrances.com^
 ||e.fujisan.rent^
 ||e.fulcrumpro.com^
 ||e.fulltimeai.club^
@@ -52882,6 +52879,7 @@
 ||eddrt.tt-qe2.omtrdc.net^
 ||eddwe-interaction.net.daraz.com^
 ||edealerelectraltd.net.daraz.com^
+||edeals.rhymebiz.com^
 ||edefaultsticbeanstalkyancancook.net.daraz.com^
 ||edelfabrik.abgsex.net.daraz.com^
 ||edelivery-cpttdev.net.daraz.com^
@@ -54674,7 +54672,6 @@
 ||enchemcom1e-stagingighack.net.daraz.com^
 ||encyclopaediabritann.tt.omtrdc.net^
 ||endeavorbusinessmedia.actonservice.com^
-||endesa.tt.omtrdc.net^
 ||endesignsinepartner.net.daraz.com^
 ||endineapplication-sprind.net.daraz.com^
 ||endisabledpartnerinewinter.net.daraz.com^
@@ -57701,6 +57698,7 @@
 ||f.gmayersservices.com^
 ||f.gomoso.ai^
 ||f.grailed.gg^
+||f.gridfinitylayouttool.com^
 ||f.guito.pt^
 ||f.halcyonwx.com^
 ||f.harmoniceria.com^
@@ -63367,7 +63365,6 @@
 ||get.lu.gg^
 ||get.mastersapp.com^
 ||get.medifi.com^
-||get.megastarfinancial.com^
 ||get.miso.kr^
 ||get.mistplay.com^
 ||get.mndbdy.ly^
@@ -63747,6 +63744,7 @@
 ||gettesamples.cssamples41.net.daraz.com^
 ||gettessl.wintessl.net.daraz.com^
 ||gettetopxx.wintetopxx.net.daraz.com^
+||gettoknow.skookum.com^
 ||gettunable.affinityblue.com^
 ||getwellsoonmessage-stage-legacy.net.daraz.com^
 ||getwellsoonmessage-stagingabgsex.net.daraz.com^
@@ -66395,6 +66393,7 @@
 ||go.viet.innovatedating.com^
 ||go.visma.com^
 ||go.vitality.com.ar^
+||go.vitalitybrasil.com^
 ||go.vitecgroup.com^
 ||go.voot.com^
 ||go.voypost.com^
@@ -70782,6 +70781,7 @@
 ||images.internalcomms.ntt.com^
 ||images.join.masaisrael.org^
 ||images.learn.hmhco.com^
+||images.livecreative.creativecircle.com^
 ||images.loyalty.lindtusa.com^
 ||images.ma.kikusuiamerica.com^
 ||images.mail.coloplast.com^
@@ -71027,6 +71027,7 @@
 ||incomingwww.staff-partner.net.daraz.com^
 ||incomm.tt-qe5.omtrdc.net^
 ||incontestabilities.net.daraz.com^
+||incredibleindia.tt.omtrdc.net^
 ||incrediwear.actonservice.com^
 ||independence.americanportfolios.com^
 ||indexen.net.daraz.com^
@@ -71227,6 +71228,7 @@
 ||info.netgear.be^
 ||info.nibesvv.nl^
 ||info.northeast.aleragroup.com^
+||info.northshore.org^
 ||info.novahealthcare.com^
 ||info.o2business.de^
 ||info.odin-matthias.com^
@@ -71479,7 +71481,6 @@
 ||install.ottoradio.com^
 ||install.playgpl.com^
 ||install.pranavconstructions.com^
-||install.xchange.sabx.com^
 ||installtracker.unityads.unity3d.com^
 ||instrument.impact.com^
 ||instrumentationseminar.net.daraz.com^
@@ -72757,6 +72758,7 @@
 ||ivzfh7iq2xywkds9.net.daraz.com^
 ||iwantglobal.actonservice.com^
 ||iwmjsk.jw.com.au^
+||iwpneu.eneba.com^
 ||iwvu5dt8asjp7zb7.net.daraz.com^
 ||iwy7.tt-qe5.omtrdc.net^
 ||ix-e.inerxia.co^
@@ -84741,6 +84743,7 @@
 ||load.gtm.suntech.cz^
 ||load.gtm.supplychainmagazine.nl^
 ||load.gtm.supportnow.org^
+||load.gtm.survivalrace.pl^
 ||load.gtm.sverigeskontrollansvariga.se^
 ||load.gtm.swapsphera.com^
 ||load.gtm.sweet-animal.com^
@@ -94743,6 +94746,7 @@
 ||loveeveryday.brighterkind.com^
 ||lovelace.hrm.healthgrades.com^
 ||lowermybills.actonsoftware.com^
+||lowgxl.yokumoku.jp^
 ||loxooncology.net.daraz.com^
 ||loyaltyprogram.latam.com^
 ||loyaltyprogram.latamairlines.com^
@@ -96472,6 +96476,7 @@
 ||marketing-spyder-vpdp.net.daraz.com^
 ||marketing-staging12.net.daraz.com^
 ||marketing-temp.net.daraz.com^
+||marketing-test.aqr.com^
 ||marketing-tomcat.net.daraz.com^
 ||marketing-tur.net.daraz.com^
 ||marketing-v2-interaction.net.daraz.com^
@@ -96499,6 +96504,7 @@
 ||marketing.allgress.com^
 ||marketing.allmy-data.com^
 ||marketing.americanweathertechsoffers.com^
+||marketing.aqr.com^
 ||marketing.aragonresearch.com^
 ||marketing.arenasports.net^
 ||marketing.asginsurance.com^
@@ -97619,6 +97625,7 @@
 ||metrics.reedbusiness.net^
 ||metrics.renesas.com^
 ||metrics.riteaid.com^
+||metrics.robeco.com^
 ||metrics.rocheksa.com^
 ||metrics.royz.dev^
 ||metrics.rydahls.se^
@@ -98892,7 +98899,6 @@
 ||mx-stage-javhihi.net.daraz.com^
 ||mx-stage.obong.net.daraz.com^
 ||mx.carte-gr.total.fr^
-||mx.happ.social^
 ||mx.net.daraz.com^
 ||mx.promo.skf.com^
 ||mx.strve.org^
@@ -111810,6 +111816,7 @@
 ||optm.optus.com.au^
 ||optout.oracle-zoominfo-notice.com^
 ||optumcoding.optum.com^
+||oqgrax.sissy-boy.com^
 ||oraauthpartner.net.daraz.com^
 ||orabankbj.versacespa.tt.omtrdc.net^
 ||orabona.net.daraz.com^
@@ -113257,6 +113264,7 @@
 ||pagessec-autumn.net.daraz.com^
 ||pagestaging-ighack.net.daraz.com^
 ||pagetrack.tt.omtrdc.net^
+||paginasamarillas.tt.omtrdc.net^
 ||paginggenerator.net.daraz.com^
 ||pah-adashxner.net.daraz.com^
 ||paiement.cb4x.fr^
@@ -114489,7 +114497,6 @@
 ||ph.candidjobs.co.nz^
 ||ph.carpaints.eu^
 ||ph.certifisc.be^
-||ph.certkit.io^
 ||ph.charcuteria.de^
 ||ph.chargedjournal.com^
 ||ph.clipstake.com^
@@ -115270,6 +115277,7 @@
 ||pond.scrollhaus.ai^
 ||pool.jungle-vpn.com^
 ||pool.onjoyri.de^
+||pool.onjoyride.com^
 ||pool1.ioam.de^
 ||pool2.ioam.de^
 ||pool4.ioam.de^
@@ -115844,7 +115852,6 @@
 ||prodpg.bidbow.com^
 ||prodrundeck.net.daraz.com^
 ||product-groups-app-mrp.fittdesign.com^
-||product-ingest.linewize.io^
 ||product.atnine.ai^
 ||product.grandpacad.com^
 ||product.legacybox.com^
@@ -117262,7 +117269,6 @@
 ||r.guggy.com^
 ||r.gursha.dev^
 ||r.habitdex.com^
-||r.hackillinois.org^
 ||r.hairio.app^
 ||r.hangar.tools^
 ||r.harshsingh.me^
@@ -117533,7 +117539,6 @@
 ||r.undermind.ai^
 ||r.unhu.sh^
 ||r.unitedshield.co^
-||r.updf.com^
 ||r.upside.tools^
 ||r.uqail.com^
 ||r.usecervo.com^
@@ -120047,7 +120052,6 @@
 ||seaengr-oa-1chfengr-oa-1eya.net.daraz.com^
 ||seaengrch-caengr13.net.daraz.com^
 ||seafetch-cafet13.net.daraz.com^
-||seagate.tt.omtrdc.net^
 ||seagendarch-cagendar13.net.daraz.com^
 ||seahwcdnemailvisionch-cahwcdnemailvision13.net.daraz.com^
 ||seajenkinstestchfjenkinstesteya.net.daraz.com^
@@ -122617,6 +122621,7 @@
 ||smetrics.partnerbrands.com^
 ||smetrics.payback.mx^
 ||smetrics.pch.com^
+||smetrics.pfaassetmanagement.dk^
 ||smetrics.pfaejendomme.dk^
 ||smetrics.plansponsor.com^
 ||smetrics.powertracagri.com^
@@ -122981,7 +122986,6 @@
 ||sonyjp.tt.omtrdc.net^
 ||sonylife.tt.omtrdc.net^
 ||sonymobcomm.tt.omtrdc.net^
-||sonysonet.tt.omtrdc.net^
 ||sonysonet2.tt.omtrdc.net^
 ||sonysonpo.tt.omtrdc.net^
 ||soqh.datawirefra.me^
@@ -123954,6 +123958,7 @@
 ||sstats.lfg.com^
 ||sstats.nikkei.com^
 ||sstats.o2tvsport.cz^
+||sstats.vattenfall.se^
 ||sstats.wartsila.com^
 ||sstduat-tps.net.daraz.com^
 ||sstp-az.net.daraz.com^
@@ -127729,6 +127734,7 @@
 ||staremote2ecisco-capwap-controller.net.daraz.com^
 ||starfish.bolta.ai^
 ||stargate-event-hub-service-core-app-prod.accountariemonn.tt-qe-ci1.omtrdc.net^
+||starget.collegeboard.org^
 ||starget.intel.cn^
 ||starget.intel.co.jp^
 ||starget.intel.co.kr^
@@ -128149,6 +128155,7 @@
 ||stats.upplft.com^
 ||stats.urlaubsverwaltung.cloud^
 ||stats.uxtools.co^
+||stats.vattenfall.se^
 ||stats.vdsnow.ru^
 ||stats.videasy.net^
 ||stats.wachstum.at^
@@ -131369,7 +131376,6 @@
 ||t.wyattworks.ai^
 ||t.wyszczaj.to^
 ||t.x-memes.com^
-||t.x-wrapped.com^
 ||t.xavel.app^
 ||t.xgstat.com^
 ||t.xleaplab.com^
@@ -131519,6 +131525,7 @@
 ||tail.adstail.com^
 ||tails.gramgrab.io^
 ||tailwind.collinpfeifer.dev^
+||taitra.tt.omtrdc.net^
 ||tak.kaojai.ai^
 ||take.misakistudio.io^
 ||takedapharmaceutical.tt.omtrdc.net^
@@ -131569,6 +131576,7 @@
 ||target.champssports.ca^
 ||target.chase.com^
 ||target.eastbay.com^
+||target.eon.de^
 ||target.footlocker.at^
 ||target.footlocker.be^
 ||target.footlocker.ca^
@@ -132249,7 +132257,6 @@
 ||thesync.mindspace.ai^
 ||thetatapowercompanyl.tt.omtrdc.net^
 ||theteachingcompanysa.tt.omtrdc.net^
-||theuniversityofauckl.tt.omtrdc.net^
 ||thewhitecompany.tt.omtrdc.net^
 ||thewhowearecountsinstitute.net.daraz.com^
 ||theworknumber.accountausflphdisp01-vip.tt-qe2.omtrdc.net^
@@ -133928,6 +133935,7 @@
 ||tr.bobo.espmp-cufr.net^
 ||tr.bodet.devisdirect.com^
 ||tr.bouyguestelecom.espmp-aufr.net^
+||tr.btob-deals.co.uk^
 ||tr.bureauveritas.espmp-aufr.net^
 ||tr.camara.eu.com^
 ||tr.capu.espmp-agfr.net^
@@ -133946,6 +133954,7 @@
 ||tr.clients.idaia.group^
 ||tr.cnaf.espmp-nifr.net^
 ||tr.cogedim.espmp-agfr.net^
+||tr.combca.fr^
 ||tr.communication.alticemedia.com^
 ||tr.communication.enkiapp.io^
 ||tr.communication.top-office.com^
@@ -134081,7 +134090,6 @@
 ||tr.news.lokapimail.com^
 ||tr.news.maisonfoody.com^
 ||tr.news.maisons-du-monde.com^
-||tr.news.manufacturing.fr^
 ||tr.news.normandie.cci.fr^
 ||tr.news.ocs.fr^
 ||tr.news.ouestnormandie.cci.fr^
@@ -136018,6 +136026,7 @@
 ||u.0-astrologietest10-w5-a.net.daraz.com^
 ||u.accountant24.ai^
 ||u.antwork.io^
+||u.audi-pureprotection.com^
 ||u.cloudappr-is-1-2.net.daraz.com^
 ||u.drinkhappyviking.com^
 ||u.eu.genuinepartscompany.tt.omtrdc.net^
@@ -136034,7 +136043,6 @@
 ||u.ns.eadminsvision.net.daraz.com^
 ||u.photopipe.app^
 ||u.salony.com^
-||u.serversnag.com^
 ||u.strike.bz^
 ||u.tourde.cloud^
 ||u.trylle.com^
@@ -136320,6 +136328,7 @@
 ||uitgesproken.net.daraz.com^
 ||uitn02.oig.tt.omtrdc.net^
 ||uiudience.net.daraz.com^
+||uiusqp.crowdcow.com^
 ||ujaloadlib-ht-1.net.daraz.com^
 ||uji.mboxedge1.tt-qe5.omtrdc.net^
 ||ujrdn.bankforeclosedproperties.ph^
@@ -151603,6 +151612,7 @@
 ||zm8cvtztwkzqsghcpie2.net.daraz.com^
 ||zm8cvtztwkzqszr2pk5kb37ai3yd72.net.daraz.com^
 ||zm8cvtztwkztsbe2.net.daraz.com^
+||zmmrpv.peterglenn.com^
 ||zmr07.net.daraz.com^
 ||znb0hvqxub2x3zgh.net.daraz.com^
 ||znb1hvqxub2x3zghzfp1kxdpa4ksm3e9.net.daraz.com^

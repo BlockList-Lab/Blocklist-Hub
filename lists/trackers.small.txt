@@ -1,8 +1,8 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-14 17:54 UTC
-! Entries: 40890
-! Homepage: https://github.com/BlockList-Lab/Blocklist-hub
+! Last modified: 2026-12-17 22:02 UTC
+! Entries: 40889
+! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0.net.easyjet.com^
 ||07b3.pandasuite.io^
@@ -5015,6 +5015,7 @@
 ||analyse.hinemos.info^
 ||analysis.prod.joyfru.jiji.com^
 ||analysis.sooplive.co.kr^
+||analystic.365av.net^
 ||analytic-client.adult-chess.com^
 ||analytic-client.blitzmightyparty.com^
 ||analytic-client.chickgoddess.com^
@@ -6827,6 +6828,7 @@
 ||attendchase.com^
 ||atticassets.com^
 ||attivoconsulting.actonservice.com^
+||attn.tv^
 ||attr.appsflyersdk.com^
 ||attractionbanana.com^
 ||attractivecap.com^
@@ -7373,6 +7375,7 @@
 ||bigdata.clarin.com^
 ||bigfishapparel.com^
 ||biggerbling.com^
+||bighornbasin.net^
 ||bigpicframing.com^
 ||bigworldfashion.com^
 ||bijkep.hotelesestelar.com^
@@ -7386,7 +7389,6 @@
 ||billowybelief.com^
 ||billtable.com^
 ||biminibliss.rwbimini.com^
-||binarycrest.com^
 ||binarykite.com^
 ||binocule21c.merriam-webster.com^
 ||binspiredtees.com^
@@ -7397,6 +7399,7 @@
 ||biologylog.com^
 ||biophysicsgroup.actonservice.com^
 ||birthdaybelief.com^
+||biscuitbox.net^
 ||bisko.mall.tv^
 ||bismetrics.experian.com^
 ||bison.actonservice.com^
@@ -7541,6 +7544,7 @@
 ||booking.getwaitnot.com^
 ||books-analytics-events.news.apple-dns.net^
 ||boomboomcloud.com^
+||boomerang.dell.com^
 ||boostbehavior.com^
 ||bopmkf.lolahome.es^
 ||boqufs.2nn.jp^
@@ -8378,6 +8382,7 @@
 ||cjlekm.correiodopovo.com.br^
 ||cjnbqe.glamira.com.mx^
 ||cjulor.marimekko.jp^
+||ckies.net^
 ||ckpxtt.justfly.com^
 ||cksfgh.jaycar.com.au^
 ||ckygge.mohd.it^
@@ -9039,7 +9044,6 @@
 ||consulting.mcgladrey.com^
 ||consumer.equifax.com^
 ||consumer.inform.equifax.com^
-||consumerknowhow.com^
 ||consumerzero.com^
 ||contact-us.adp.ca^
 ||contact.abc-companies.com^
@@ -9066,7 +9070,6 @@
 ||contactecs.arrow.com^
 ||contacto.lecleire.com.gt^
 ||contactus.53.com^
-||contadores.miarroba.com^
 ||contadores.miarroba.es^
 ||containers.dsp.solta.io^
 ||content.4teamwork.ch^
@@ -10626,6 +10629,7 @@
 ||dialogue.nl.mazda.be^
 ||diamages.carte-gr.total.fr^
 ||diboji.class101.net^
+||dicecandies.com^
 ||didzrr.nutraholic.com^
 ||difficultfog.com^
 ||digestiondrawer.com^
@@ -11121,7 +11125,6 @@
 ||dsp-adcreative.mobshark.net^
 ||dsp-service.admatic.de^
 ||dsp-track-global.zmaticoo.com^
-||dsp.groupminteraction.ru^
 ||dsptrack.mobshark.net^
 ||dst05lp2.net.mydays.de^
 ||dsvmgu.snipes.it^
@@ -12670,7 +12673,6 @@
 ||exwvpm.misumi-ec.com^
 ||exxwhi.jmty.jp^
 ||eyc-marketing.eyc.com^
-||eye.rd.services^
 ||eyenox.eschuhe.de^
 ||eyfygb.yourfirm.de^
 ||eylnhf.jobhouse.jp^
@@ -12901,6 +12903,8 @@
 ||firstpac.actonservice.com^
 ||firstparty.alloyio.com^
 ||firstparty1.dentsplysirona.com^
+||firstpartycookie.gettyimages.com^
+||firstpartycookie.istockphoto.com^
 ||firstscreenshot.com^
 ||firurx.invia.hu^
 ||fishersfinds.com^
@@ -13498,7 +13502,6 @@
 ||get.lu.gg^
 ||get.mastersapp.com^
 ||get.medifi.com^
-||get.megastarfinancial.com^
 ||get.miso.kr^
 ||get.mistplay.com^
 ||get.mndbdy.ly^
@@ -13626,7 +13629,6 @@
 ||giddycoat.com^
 ||gif1.gifi.fr^
 ||giftplanning.westmont.edu^
-||gigkarma.com^
 ||ginmon.efscle.com^
 ||giojhm.finya.de^
 ||gistbecause.com^
@@ -16482,7 +16484,6 @@
 ||installtracker.com^
 ||installtracker.unityads.unity3d.com^
 ||instantfox.co^
-||insulatech.com^
 ||insurance.alliant.com^
 ||insurance.caainsurancecompany.com^
 ||insurance.leads360.com^
@@ -18609,7 +18610,6 @@
 ||log.hypebeast.com^
 ||log.idnes.cz^
 ||log.intellimize.co^
-||log.isnssdk.com^
 ||log.kinolights.com^
 ||log.mediacategory.com^
 ||log.mmstat.com^
@@ -22156,7 +22156,6 @@
 ||metrics.scottrade.com^
 ||metrics.scribblelive.com^
 ||metrics.sdcvisit.com^
-||metrics.sdkbox.com^
 ||metrics.seabourn.com^
 ||metrics.seawheeze.com^
 ||metrics.seb.se^
@@ -22589,7 +22588,6 @@
 ||mirvso.boggi.com^
 ||miscjewelry.com^
 ||miscreantmoon.com^
-||missionrewards.com^
 ||missionrs.actonservice.com^
 ||missvent.com^
 ||mistertees.net^
@@ -22754,7 +22752,6 @@
 ||momyjw.jobninja.com^
 ||mon.domdog.io^
 ||mon.ingservices.nl^
-||mon.isnssdk.com^
 ||money.clerkie.io^
 ||monitor-api.blackcrow.ai^
 ||monitor.agenedia.com^
@@ -24363,6 +24360,7 @@
 ||pbcs.nypost.com^
 ||pbcs.pagesix.com^
 ||pbecrm.aquanet.ru^
+||pbjs-stream.bydata.com^
 ||pbm-email.rightwayhealthcare.com^
 ||pbox.no.photobox.com^
 ||pbox.photobox.at^
@@ -24936,7 +24934,6 @@
 ||priceypies.com^
 ||pricklyplant.com^
 ||pricklypollution.com^
-||prideproms.com^
 ||primary-app.hotdoc.com.au^
 ||primary.hasegawa.jp^
 ||primavera.actonservice.com^
@@ -25061,7 +25058,6 @@
 ||propertypotato.com^
 ||prophet.heise-academy.de^
 ||prophet.heise.de^
-||propsynergy.com^
 ||prospex.actonservice.com^
 ||protapes.actonservice.com^
 ||protected-api.branch.io^
@@ -27707,6 +27703,7 @@
 ||services.sdiapi.com^
 ||servicing.business.hsbc.com^
 ||servicing.unitedautocredit.net^
+||sesehj110.sbs^
 ||session.bugsnag.kindle.amazon.dev^
 ||session.timecommerce.net^
 ||sessions.embeddables.com^
@@ -31643,6 +31640,7 @@
 ||spc.personalcreations.com^
 ||spec-sensors.actonservice.com^
 ||specialevent.informaengage.com^
+||specialreview.net^
 ||specialscissors.com^
 ||specialtypin.com^
 ||speedmethod.com^
@@ -34774,6 +34772,7 @@
 ||telemetry-eastus.trafficmanager.inmobi.com^
 ||telemetry.adsninja.ca^
 ||telemetry.boxt.co.uk^
+||telemetry.bydata.com^
 ||telemetry.chrobinson.com^
 ||telemetry.codefusion.technology^
 ||telemetry.commonspirit.org^
@@ -35761,6 +35760,7 @@
 ||tr.info.comparadordeprestamos.es^
 ||tr.info.conexancemd.com^
 ||tr.info.conso-expert.fr^
+||tr.info.covid-resistance-bretagne.fr^
 ||tr.info.dentexelans.com^
 ||tr.info.e-leclerc.com^
 ||tr.info.easyviaggio.com^
@@ -37384,7 +37384,6 @@
 ||trck.www4.paze.com^
 ||trck.www4.zellepay.com^
 ||trck02.magaseek.com^
-||trck222.com^
 ||trcka8.orobianco-jp.com^
 ||trcka8net.bestlens.jp^
 ||trcka8net.glens.jp^
