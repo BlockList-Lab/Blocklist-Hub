@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - trackers.large
 ! Description: Tracking, analytics, CNAME-cloaked trackers [large]
-! Last modified: 2026-12-17 22:02 UTC
-! Entries: 152584
+! Last modified: 2026-12-19 03:08 UTC
+! Entries: 152582
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0--skitch--0.tt.omtrdc.net^
@@ -24880,7 +24880,6 @@
 ||bqhkix.mosmexa.ru^
 ||bqnhx6kz0ecdbdi1.net.daraz.com^
 ||bquizbucket-car21.net.daraz.com^
-||bqvndd.ifood.com.br^
 ||bqvy3xaorb7ovgb6.net.daraz.com^
 ||br-bangkokranch.actonservice.com^
 ||br-staging-bollyshare.net.daraz.com^
@@ -66401,7 +66400,6 @@
 ||go.vue.com^
 ||go.wanna.com^
 ||go.washland.ae^
-||go.webtoons.com^
 ||go.weecare.co^
 ||go.werbleapp.com^
 ||go.west.com^
@@ -97568,7 +97566,6 @@
 ||metrics.hackney.app^
 ||metrics.hbogola.com^
 ||metrics.hollandamerica.com^
-||metrics.insurancesaver.com^
 ||metrics.investmentnews.com^
 ||metrics.iossc.rbs.co.uk^
 ||metrics.ivivva.com^
@@ -115672,6 +115669,7 @@
 ||priv.062elbeyohabt.pvn.rewe.de^
 ||priv.autumn.net.daraz.com^
 ||privacy-api.9gag.com^
+||privacy.reverso.net^
 ||private-cdn2.tt-qe2.omtrdc.net^
 ||private-cloudfrontcar31.net.daraz.com^
 ||private-devcar10.net.daraz.com^

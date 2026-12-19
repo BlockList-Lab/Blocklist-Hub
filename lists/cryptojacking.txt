@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - cryptojacking
 ! Description: Browser crypto-miners
-! Last modified: 2026-12-17 22:02 UTC
-! Entries: 263
+! Last modified: 2026-12-19 03:08 UTC
+! Entries: 262
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||1q2w3.fun^
@@ -13,7 +13,6 @@
 ||analytics.blue^
 ||andlache.com^
 ||anybest.pw^
-||api.browsermine.com^
 ||api.inwemo.com^
 ||as.cfcdist.loan^
 ||ashgrrwt.click^
@@ -42,6 +41,7 @@
 ||bmnr.pw^
 ||bmst.pw^
 ||brominer.com^
+||browsermine.com^
 ||cashbeet.com^
 ||cdn.adless.io^
 ||cdn.cloudcoins.co^
@@ -74,7 +74,6 @@
 ||depttake.ga^
 ||dev.cryptobara.com^
 ||digger.cryptobara.com^
-||dl.browsermine.com^
 ||dronml.ml^
 ||eth-pocket.com^
 ||eth-pocket.de^

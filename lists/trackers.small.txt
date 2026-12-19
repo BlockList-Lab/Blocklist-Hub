@@ -1,6 +1,6 @@
 ! Title: Blocklist Hub - trackers.small
 ! Description: Tracking, analytics, CNAME-cloaked trackers [small]
-! Last modified: 2026-12-17 22:02 UTC
+! Last modified: 2026-12-19 03:08 UTC
 ! Entries: 40889
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
@@ -18518,7 +18518,6 @@
 ||lk.vrstories.com^
 ||lkhrtf.beveragefactory.com^
 ||lkj23jlkajsa.realestate.help^
-||lklfwu-inapps.appsflyersdk.com^
 ||lkluoz.saraceniwines.com^
 ||lknqfn.furla.com^
 ||lkvkgk.levis.com.tr^
@@ -24954,6 +24953,7 @@
 ||privacy-api.9gag.com^
 ||privacy-sandbox.appsflyersdk.com^
 ||privacy.outdoorsg.com^
+||privacy.reverso.net^
 ||privacyfriendly.netlify.app^
 ||private.cervicalcancer-risk.com^
 ||private.roche.com^
@@ -32847,6 +32847,7 @@
 ||stats.fishersci.de^
 ||stats.fishersci.it^
 ||stats.flightsphere.com^
+||stats.flixhq.live^
 ||stats.florianfritz.net^
 ||stats.flowphantom.com^
 ||stats.fomo.com^
@@ -37382,7 +37383,6 @@
 ||trck.stefany.co.jp^
 ||trck.www4.earlywarning.com^
 ||trck.www4.paze.com^
-||trck.www4.zellepay.com^
 ||trck02.magaseek.com^
 ||trcka8.orobianco-jp.com^
 ||trcka8net.bestlens.jp^

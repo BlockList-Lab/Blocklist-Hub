@@ -1,7 +1,7 @@
 ! Title: Blocklist Hub - adult.small
 ! Description: Adult content [small]
-! Last modified: 2026-12-17 22:02 UTC
-! Entries: 48187
+! Last modified: 2026-12-19 03:08 UTC
+! Entries: 48188
 ! Homepage: https://github.com/BlockList-Lab/Blocklist-Hub
 !
 ||0.oldgyhogola.com^
@@ -10917,7 +10917,6 @@
 ||filmepornoanal.com^
 ||filmepornoarabe.com^
 ||filmepornocuvedete.top^
-||filmepornoerotico.com^
 ||filmepornogratis.live^
 ||filmepornogratis.ro^
 ||filmepornohd.xxx^
@@ -11372,6 +11371,7 @@
 ||fr.chinaporn245.com^
 ||fr.domashneporno.com^
 ||fr.filmepornocuparoase.com^
+||fr.filmepornoerotico.com^
 ||fr.filmpornononne.com^
 ||fr.filmpornopelose.com^
 ||fr.maduritasespanolas.com^
@@ -12374,6 +12374,7 @@
 ||fuckmatureporntube.com^
 ||fuckmaturewhore.com^
 ||fuckmeblack.com^
+||fuckmebook.com^
 ||fuckmegrandpa.com^
 ||fuckmehd.pro^
 ||fuckmelikethereisnotomorrow.com^
